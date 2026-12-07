@@ -6,7 +6,7 @@
 
 ## Role / Project & Target Lens
 
-- **Role:** Data Engineering Contractor (8-month internship), PwC Canada — Montreal, QC (`May 2026 – December 2026`)
+- **Role:** Cloud, Data, & AI Contractor (8-month internship), PwC Canada — Montreal, QC (`May 2026 – December 2026`)
 - **Target Lens:** **Forward-Deployed Engineer (FDE)** (primary interest), plus **AI Engineer** and **Full-Stack SWE** internships — emphasizing fast, constraint-driven execution over pure Data Engineering.
 
 ---
