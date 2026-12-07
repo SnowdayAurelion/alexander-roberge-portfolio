@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T20:38:00Z",
+  "title": "Design System: Alexander Roberge Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "signal-cyan": {
+        "role": "primary",
+        "displayName": "Signal Cyan",
+        "canonical": "#00BCD4",
+        "tonalRamp": ["#052A30", "#08444E", "#0B5F6D", "#0E7A8C", "#009BAE", "#00BCD4", "#4DD0E1", "#B2EBF2"]
+      },
+      "signal-cyan-bright": {
+        "role": "primary",
+        "displayName": "Bright Cyan",
+        "canonical": "#33D6EB",
+        "tonalRamp": ["#072D33", "#0C4852", "#116472", "#178193", "#1CA1B6", "#33D6EB", "#72E3F2", "#C4F4FA"]
+      },
+      "active-gold": {
+        "role": "secondary",
+        "displayName": "Active Gold",
+        "canonical": "#FFD700",
+        "tonalRamp": ["#332B00", "#594B00", "#806C00", "#A68C00", "#CCA900", "#FFD700", "#FFE44D", "#FFF5B8"]
+      },
+      "ground-obsidian": {
+        "role": "neutral",
+        "displayName": "Ground Obsidian",
+        "canonical": "#0B0E11",
+        "tonalRamp": ["#06080A", "#0B0E11", "#14191F", "#1F262E", "#333D47", "#596673", "#9AA8B2", "#E6ECEF"]
+      },
+      "surface-chassis": {
+        "role": "neutral",
+        "displayName": "Surface Chassis",
+        "canonical": "#14191F",
+        "tonalRamp": ["#0B0E11", "#14191F", "#1A2028", "#252E38", "#3B4754", "#617080", "#9AA8B2", "#E6ECEF"]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Primary Ink",
+        "canonical": "#E6ECEF",
+        "tonalRamp": ["#1C2226", "#364047", "#536069", "#74838E", "#9AA8B2", "#C2CCD3", "#E6ECEF", "#F5F8FA"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display Hero", "purpose": "Hero name headline only." },
+      "headline": { "displayName": "Section Headline", "purpose": "Numbered portfolio section headers." },
+      "title": { "displayName": "Module Title", "purpose": "Role, degree, and project card headings." },
+      "body": { "displayName": "Body Copy", "purpose": "Bullets, paragraphs, and narrative descriptions." },
+      "label": { "displayName": "Coordinate Label", "purpose": "Prefixes, dates, skill chips, and code tokens." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Snappy button, nav, and image hover transitions." },
+      { "name": "trace-pulse", "value": "6s linear infinite", "purpose": "Signal pulse traveling along hero-to-experience SVG wire traces (disabled under prefers-reduced-motion)." }
+    ],
+    "breakpoints": [
+      { "name": "mobile-narrow", "value": "420px" },
+      { "name": "mobile", "value": "768px" },
+      { "name": "tablet", "value": "960px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary gold CTA pill used for hero contact and high-priority actions.",
+      "html": "<a href=\"#contact\" class=\"ds-btn-primary\">Let's connect</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 9px 18px; border-radius: 999px; background: #FFD700; color: #0B0E11; border: 1px solid #FFD700; font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 0.92rem; text-decoration: none; transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: #FFE44D; border-color: #FFE44D; } .ds-btn-primary:focus-visible { outline: 2px solid #FFD700; outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Action Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary chassis button for external project, GitHub, and club links.",
+      "html": "<a href=\"#bio\" class=\"ds-btn-secondary\">Read full bio</a>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 9px 18px; border-radius: 999px; background: #1A2028; color: #E6ECEF; border: 1px solid rgba(0, 188, 212, 0.78); font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 0.92rem; text-decoration: none; transition: background-color 0.18s, color 0.18s, border-color 0.18s; } .ds-btn-secondary:hover { background: #00BCD4; border-color: #00BCD4; color: #0B0E11; } .ds-btn-secondary:focus-visible { outline: 2px solid #FFD700; outline-offset: 3px; }"
+    },
+    {
+      "name": "Coordinate Nav Pill",
+      "kind": "nav",
+      "refersTo": "nav-pill-active",
+      "description": "Top coordinate bus navigation item with active gold highlight.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#experience\" class=\"ds-nav-link is-active\"><span class=\"ds-num\">01</span><span>Experience</span></a><a href=\"#education\" class=\"ds-nav-link\"><span class=\"ds-num\">02</span><span>Education</span></a></nav>",
+      "css": ".ds-nav { display: flex; gap: 6px; background: #0B0E11; padding: 8px; } .ds-nav-link { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 7px 14px; border-radius: 999px; color: #E6ECEF; font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 0.9rem; text-transform: uppercase; text-decoration: none; border: 1px solid transparent; } .ds-nav-link .ds-num { font-family: 'Azeret Mono', monospace; font-size: 0.78rem; color: #00BCD4; } .ds-nav-link:hover { border-color: rgba(0, 188, 212, 0.78); background: rgba(0, 188, 212, 0.1); } .ds-nav-link.is-active { background: #FFD700; color: #0B0E11; border-color: #FFD700; } .ds-nav-link.is-active .ds-num { color: #0B0E11; }"
+    },
+    {
+      "name": "Skill Chip",
+      "kind": "chip",
+      "description": "Sharp monospace technical skill tag displayed in card footers and the skills band.",
+      "html": "<span class=\"ds-chip\">TypeScript</span>",
+      "css": ".ds-chip { display: inline-block; font-family: 'Azeret Mono', monospace; font-size: 0.76rem; letter-spacing: 0.04em; text-transform: uppercase; color: #33D6EB; background: #0B0E11; border: 1px solid rgba(0, 188, 212, 0.36); padding: 4px 9px; border-radius: 2px; }"
+    },
+    {
+      "name": "Pin-Terminated Schematic Card",
+      "kind": "card",
+      "refersTo": "card-panel",
+      "description": "Core portfolio module with 1px cyan frame and four square corner pin terminals.",
+      "html": "<div class=\"ds-card\"><span class=\"ds-pin ds-tl\"></span><span class=\"ds-pin ds-tr\"></span><span class=\"ds-pin ds-bl\"></span><span class=\"ds-pin ds-br\"></span><div class=\"ds-card-title\"><span class=\"ds-prefix\">01 //</span>PwC Canada</div><div class=\"ds-card-sub\">Cloud, Data, &amp; AI Contractor Internship</div></div>",
+      "css": ".ds-card { position: relative; background: #14191F; border: 1px solid rgba(0, 188, 212, 0.78); border-radius: 2px; padding: 24px; color: #E6ECEF; font-family: 'Work Sans', sans-serif; } .ds-pin { position: absolute; width: 7px; height: 7px; background: #0B0E11; border: 1.5px solid #00BCD4; } .ds-tl { top: -4px; left: -4px; } .ds-tr { top: -4px; right: -4px; } .ds-bl { bottom: -4px; left: -4px; } .ds-br { bottom: -4px; right: -4px; } .ds-card-title { font-family: 'Chakra Petch', sans-serif; font-size: 1.45rem; font-weight: 700; } .ds-prefix { font-family: 'Azeret Mono', monospace; color: #00BCD4; margin-right: 6px; } .ds-card-sub { color: #9AA8B2; margin-top: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Signal Grid Schematic",
+    "overview": "This portfolio pairs a deep obsidian engineering chassis with razor-thin cyan schematic traces and active gold telemetry markers. Every module sits inside a pin-terminated frame wired from a top coordinate bus, putting real engineering work and verifiable artifacts ahead of decorative chrome.\n\nInstead of soft rounded SaaS cards or glowing neon gradients, structure comes from strict 1px borders, square corner terminals, and crisp geometric display headings balanced by clean body prose across mobile and desktop screens.",
+    "keyCharacteristics": [
+      "Dark charcoal ground with subtle stepped slate chassis surfaces",
+      "Orthogonal 1px cyan wiring connecting the header bus, hero portrait frame, and lead experience modules",
+      "Active gold reserved strictly for primary actions, current navigation state, and key outcome badges",
+      "Zero horizontal overflow with fluid typography and touch-safe controls from 320px phones to 1440px desktops"
+    ],
+    "rules": [
+      { "name": "The Dark-Ink-On-Gold Rule", "body": "Gold (#FFD700) carries high luminance; whenever gold fills a pill, button, or badge, text inside it must use Ground Obsidian (#0B0E11), never light ink or cyan.", "section": "colors" },
+      { "name": "The Trace Restraint Rule", "body": "Orthogonal cyan traces wire only the opening coordinate bus, hero frame, and lead experience modules on viewports wider than 768px so lower sections stay calm and scannable.", "section": "colors" },
+      { "name": "The Real-Metric Monospace Rule", "body": "Reserve Azeret Mono for coordinate indices, dates, technical skill tags, and inline code tokens rather than prose paragraphs.", "section": "typography" },
+      { "name": "The Zero-Shadow Rule", "body": "Never add heavy blur shadows or hard offset block shadows (4px 4px 0) to cards or buttons; border brightness and surface step carry hierarchy.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep html, body { overflow-x: clip; max-width: 100%; } and min-width: 0 on flex/grid containers so narrow mobile screens (320px) never drift or lock pinch-zoom.",
+      "Do use native <dialog> buttons instead of hover-only popups for image previews so touch and keyboard users have equal access.",
+      "Do keep font-variant-numeric: tabular-nums on coordinate prefixes, dates, and metric badges."
+    ],
+    "donts": [
+      "Don't apply box-shadow: 4px 4px 0 offset shadows or gradient text fills anywhere in the system.",
+      "Don't set user-scalable=no or maximum-scale=1 in the viewport meta tag.",
+      "Don't allow generic anchor :hover rules to override button contrast (#FFD700 text over #00BCD4 or #FFD700 backgrounds)."
+    ]
+  }
+}

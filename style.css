@@ -1,1022 +1,1323 @@
-/* --- CSS Variables --- */
-:root {
-    /* Dark Mode Base Colors */
-    --dark-background: #121212; /* Very dark gray */
-    --dark-surface: #1A1A1A; /* Slightly lighter dark gray for elements */
-    --light-text: #E0E0E0; /* Soft white for general text */
-    --muted-text: #A0A0A0; /* Muted light gray for secondary text */
-
-    /* Cyan & Gold Theme Colors */
-    --primary-cyan: #00BCD4; /* Vibrant Cyan */
-    --accent-gold: #FFD700; /* Bright Gold */
-    
-    /* Mesh Gradient Colors */
-    --grad-1: #4DD0E1; /* Light Cyan */
-    --grad-2: #FFEB3B; /* Lighter Gold */
-    --grad-3: #80DEEA; /* Another light Cyan */
-    --text-gradient: linear-gradient(90deg, var(--primary-cyan), var(--accent-gold));
+/* --- Self-Hosted Typography (Chakra Petch, Work Sans, Azeret Mono) --- */
+@font-face {
+    font-family: "Chakra Petch";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("assets/fonts/chakra-petch-400-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: "Chakra Petch";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("assets/fonts/chakra-petch-400-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "Chakra Petch";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("assets/fonts/chakra-petch-600-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: "Chakra Petch";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("assets/fonts/chakra-petch-600-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "Chakra Petch";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("assets/fonts/chakra-petch-700-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: "Chakra Petch";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("assets/fonts/chakra-petch-700-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "Work Sans";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("assets/fonts/work-sans-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: "Work Sans";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("assets/fonts/work-sans-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "Azeret Mono";
+    font-style: normal;
+    font-weight: 400 600;
+    font-display: swap;
+    src: url("assets/fonts/azeret-mono-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: "Azeret Mono";
+    font-style: normal;
+    font-weight: 400 600;
+    font-display: swap;
+    src: url("assets/fonts/azeret-mono-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* --- General & Reset --- */
-* {
+/* --- Design Tokens --- */
+:root {
+    --ground: #0B0E11;
+    --surface: #14191F;
+    --surface-raised: #1A2028;
+    --ink: #E6ECEF;
+    --ink-muted: #9AA8B2;
+    --ink-dark: #0B0E11;
+
+    --cyan: #00BCD4;
+    --cyan-bright: #33D6EB;
+    --cyan-line: rgba(0, 188, 212, 0.36);
+    --cyan-line-strong: rgba(0, 188, 212, 0.78);
+    --cyan-tint: rgba(0, 188, 212, 0.1);
+
+    --gold: #FFD700;
+    --gold-dim: rgba(255, 215, 0, 0.16);
+    --gold-line: rgba(255, 215, 0, 0.55);
+
+    --font-display: "Chakra Petch", sans-serif;
+    --font-body: "Work Sans", sans-serif;
+    --font-mono: "Azeret Mono", monospace;
+
+    --header-h: 64px;
+    --container-max: 1240px;
+    --radius-card: 2px;
+    --radius-pill: 999px;
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --- Reset & Mobile Overflow Lock --- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-h) + 20px);
+    overflow-x: clip;
+    max-width: 100%;
+    background-color: var(--ground);
+    color-scheme: dark;
+    scrollbar-color: var(--cyan) var(--ground);
+    scrollbar-width: thin;
 }
 
 body {
-    background-color: var(--dark-background);
-    font-family: 'Work Sans', sans-serif;
-    color: var(--light-text);
-    overflow-x: hidden; /* Prevent horizontal scroll from skewed tags */
+    overflow-x: clip;
+    max-width: 100%;
+    background-color: var(--ground);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+    caret-color: var(--gold);
 }
 
-/* --- Typography --- */
-h1, h2, .logo, .hero-title { /* Added .hero-title here for clarity, though h1 already covers it */
-    font-family: 'Rubik', sans-serif;
+/* Browser Surface Theming */
+::selection {
+    background-color: var(--gold);
+    color: var(--ink-dark);
 }
 
-/* --- Header & Navigation --- */
-.profile-picture-wrapper {
-    position: relative;
+::-webkit-scrollbar {
+    width: 8px;
 }
 
-.profile-img {
-    width: 440px;  /* Made face ~4x larger (area) */
-    height: 440px; /* Made face ~4x larger (area) */
-    border-radius: 50%; /* Make it circular */
-    object-fit: cover;
-    border: 8px solid var(--primary-cyan); /* Scaled border */
-    box-shadow: 15px 15px 0 var(--accent-gold); /* Scaled shadow */
+::-webkit-scrollbar-track {
+    background: var(--ground);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--cyan-line-strong);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--cyan);
+}
+
+:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
+a,
+button,
+summary {
+    cursor: pointer;
+}
+
+img,
+svg,
+iframe,
+video {
+    max-width: 100%;
     display: block;
-    margin: 0 auto; /* Center the image within its wrapper */
-    position: relative; /* Ensure it's on top of tags */
-    z-index: 2;
-    animation: profile-float 6s ease-in-out infinite; /* Subtle float animation */
-    transform: scaleX(-1); /* Flip the image horizontally */
 }
 
-.header-nav {
-    position: absolute; /* Move to corner */
-    top: 2rem;
-    right: 2rem;
-    display: flex;
-    flex-wrap: wrap; /* Allow wrapping if screen is narrow */
-    gap: 1rem;
+img {
+    height: auto;
 }
 
-.nav-pill {
-    display: inline-block;
-    padding: 0.75rem 1.5rem;
-    border-radius: 999px;
+/* Prevent flex/grid children from forcing horizontal scroll on mobile */
+main,
+section,
+article,
+header,
+footer,
+div,
+ul,
+li,
+h1,
+h2,
+h3,
+h4,
+p {
+    min-width: 0;
+}
+
+p,
+li,
+a,
+code {
+    overflow-wrap: break-word;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 999;
+    padding: 0.75rem 1.25rem;
+    background: var(--gold);
+    color: var(--ink-dark);
+    font-family: var(--font-display);
+    font-weight: 700;
     text-decoration: none;
-    font-weight: 700; /* Bolder for better contrast */
-    color: var(--dark-background); /* Dark text on light pill */
-    background: 
-        radial-gradient(circle at 10% 20%, var(--grad-1), transparent 40%),
-        radial-gradient(circle at 80% 90%, var(--grad-2), transparent 40%),
-        radial-gradient(circle at 50% 50%, var(--grad-3), transparent 40%),
-        var(--light-text); /* Base color for the pill */
-    border: 2px solid var(--primary-cyan);
-    box-shadow: 4px 4px 0 var(--primary-cyan);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.nav-pill:hover {
-    transform: translate(-2px, -2px);
-    box-shadow: 6px 6px 0 var(--accent-gold);
+.skip-link:focus {
+    left: 1rem;
+    top: 1rem;
 }
 
-/* Smaller version of nav-pill for inline use */
-.small-nav-pill {
-    padding: 0.3rem 0.8rem; /* Smaller padding */
-    font-size: 0.7rem; /* Smaller font */
-    margin-left: 0.5rem; /* Space from the text */
-    vertical-align: middle; /* Align with text */
-    box-shadow: 2px 2px 0 var(--primary-cyan); /* Smaller shadow */
-    border-width: 1px; /* Thinner border */
+/* --- Coordinate Header & Perimeter Bus --- */
+.bus-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(11, 14, 17, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--cyan-line-strong);
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
 }
 
-.small-nav-pill:hover {
-    transform: translate(-1px, -1px); /* Smaller hover shift */
-    box-shadow: 3px 3px 0 var(--accent-gold); /* Smaller hover shadow */
+.bus-header-inner {
+    max-width: calc(var(--container-max) + 64px);
+    margin: 0 auto;
+    min-height: var(--header-h);
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0 1.25rem;
 }
 
-/* --- Hero Section --- */
-.hero {
-    position: relative;
-    /* padding: 4rem; Padding is now handled by hero-viewport and bio-text margins */
-    text-align: center;
+.bus-id {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.5rem 1rem 0.5rem 0;
+    border-right: 1px solid var(--cyan-line);
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    white-space: nowrap;
+    min-height: 44px;
 }
 
-.hero-viewport {
-    min-height: 100vh;
+.bus-id-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--cyan);
+    flex-shrink: 0;
+}
+
+.bus-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+}
+
+.bus-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    padding: 0.45rem 0.9rem;
+    border-radius: var(--radius-pill);
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--ink);
+    border: 1px solid transparent;
+    transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out);
+}
+
+.bus-nav-num {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--cyan);
+    font-variant-numeric: tabular-nums;
+}
+
+@media (hover: hover) {
+    .bus-nav-link:hover {
+        border-color: var(--cyan-line-strong);
+        background-color: var(--cyan-tint);
+    }
+}
+
+.bus-nav-link.is-active {
+    background-color: var(--gold);
+    color: var(--ink-dark);
+    border-color: var(--gold);
+}
+
+.bus-nav-link.is-active .bus-nav-num {
+    color: var(--ink-dark);
+}
+
+.bus-menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.5rem 0.85rem;
+    margin: 0.5rem 0;
+    background-color: var(--surface);
+    border: 1px solid var(--cyan-line-strong);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.mobile-drawer {
+    display: none;
+    border-top: 1px solid var(--cyan-line);
+    background-color: var(--surface);
+    padding: 0.5rem 1.25rem 1rem;
+}
+
+.mobile-drawer.is-open {
+    display: block;
+}
+
+.mobile-drawer-nav {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    gap: 0.25rem;
+}
+
+.mobile-drawer-link {
+    display: flex;
     align-items: center;
-    position: relative; /* For nav positioning */
-    padding: 2rem; /* Some padding so content isn't at edges */
-    gap: 1.5rem;
+    gap: 0.75rem;
+    min-height: 48px;
+    padding: 0.65rem 0.85rem;
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border: 1px solid var(--cyan-line);
+    background-color: var(--ground);
+}
+
+.mobile-drawer-link.is-active {
+    background-color: var(--gold);
+    color: var(--ink-dark);
+    border-color: var(--gold);
+}
+
+.mobile-drawer-link.is-active .bus-nav-num {
+    color: var(--ink-dark);
+}
+
+/* --- Main Schematic Stage & Orthogonal SVG Bus --- */
+.page-shell {
+    max-width: calc(var(--container-max) + 64px);
+    margin: 0 auto;
+    padding: 2.25rem 2rem 4rem;
+    padding-left: max(2rem, env(safe-area-inset-left));
+    padding-right: max(2rem, env(safe-area-inset-right));
+}
+
+.schematic-stage {
+    position: relative;
+}
+
+.schematic-wires {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: visible;
+}
+
+.wire-trace {
+    fill: none;
+    stroke: var(--cyan);
+    stroke-width: 1.5;
+    opacity: 0.72;
+}
+
+.wire-trace--pulse {
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 1.75;
+    stroke-dasharray: 12 220;
+    opacity: 0.85;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .wire-trace--pulse {
+        animation: trace-pulse 6s linear infinite;
+    }
+}
+
+@keyframes trace-pulse {
+    from {
+        stroke-dashoffset: 232;
+    }
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+/* --- Pin-Terminated Frame --- */
+.pin-frame {
+    position: relative;
+    z-index: 1;
+    background-color: var(--surface);
+    border: 1px solid var(--cyan-line-strong);
+    border-radius: var(--radius-card);
+}
+
+.pin-node {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    background-color: var(--ground);
+    border: 1.5px solid var(--cyan);
+    pointer-events: none;
+}
+
+.pin-node--tl { top: -4px; left: -4px; }
+.pin-node--tr { top: -4px; right: -4px; }
+.pin-node--bl { bottom: -4px; left: -4px; }
+.pin-node--br { bottom: -4px; right: -4px; }
+
+/* --- Hero Split Module (Matches Option 2 Comp) --- */
+.hero-frame {
+    display: grid;
+    grid-template-columns: minmax(220px, 340px) minmax(0, 1fr);
+    gap: 2.25rem;
+    align-items: center;
+    padding: 1.75rem 2.25rem;
+    margin-bottom: 2.5rem;
+}
+
+.portrait-viewfinder {
+    position: relative;
+    padding: 0.65rem;
+    background-color: var(--ground);
+    border: 1px solid var(--cyan-line);
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.portrait-corner {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-color: var(--cyan);
+    border-style: solid;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.portrait-corner--tl { top: 8px; left: 8px; border-width: 2px 0 0 2px; }
+.portrait-corner--tr { top: 8px; right: 8px; border-width: 2px 2px 0 0; }
+.portrait-corner--bl { bottom: 8px; left: 8px; border-width: 0 0 2px 2px; }
+.portrait-corner--br { bottom: 8px; right: 8px; border-width: 0 2px 2px 0; }
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.hero-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
 }
 
 .hero-title {
-    font-size: clamp(3rem, 8vw, 12rem); /* Adjusted for better fitting on smaller screens */
-    color: var(--primary-cyan);
-    line-height: 0.9;
-    white-space: nowrap; /* Prevent the name from wrapping to a new line */
-    /* Refined 3D effect: multiple layered shadows for a smoother, extruded look */
-    text-shadow:
-        1px 1px 0 var(--dark-surface),
-        2px 2px 0 var(--dark-surface),
-        3px 3px 0 var(--dark-surface),
-        4px 4px 0 var(--dark-surface),
-        5px 5px 0 var(--dark-surface),
-        6px 6px 0 var(--dark-surface),
-        7px 7px 0 var(--dark-surface),
-        8px 8px 0 var(--dark-surface),
-        9px 9px 0 var(--dark-surface),
-        10px 10px 0 var(--dark-surface),
-        11px 11px 0 var(--dark-surface),
-        12px 12px 0 var(--dark-surface),
-        13px 13px 0 var(--dark-surface),
-        14px 14px 0 var(--dark-surface),
-        15px 15px 0 var(--dark-surface),
-        16px 16px 0 var(--dark-surface),
-        17px 17px 0 var(--dark-surface),
-        18px 18px 0 var(--dark-surface),
-        19px 19px 0 var(--dark-surface),
-        20px 20px 0 var(--dark-surface), /* Creates the main extrusion depth */
-        22px 22px 10px rgba(0, 0, 0, 0.7); /* A final, softer, blurred shadow for overall depth and professionalism */
-    -webkit-text-stroke: 2px var(--accent-gold); /* Increased thickness for a more prominent outline */
+    font-family: var(--font-display);
+    font-size: clamp(2.35rem, 4.5vw, 3.75rem);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    color: var(--ink);
 }
 
-.subtitle {
-    font-family: 'Work Sans', sans-serif;
-    font-size: clamp(1.2rem, 3vw, 2rem);
-    color: var(--accent-gold);
-    margin-top: 1rem;
+.hero-subtitle {
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 2vw, 1.45rem);
+    font-weight: 600;
+    color: var(--cyan-bright);
+    letter-spacing: 0.01em;
 }
 
-/* Pseudo-element for the background oval blur with gritty grain */
-.hero-title::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 120%; /* Large horizontal oval */
-    height: 60%; /* Large horizontal oval */
-    background-color: var(--accent-gold);
-    border-radius: 50%;
-    transform: translate(-50%, -50%); /* Center the pseudo-element */
-    filter: blur(80px); /* Initial blur */
-    opacity: 0.15; /* Initial subtlety */
-    z-index: -1; /* Behind the text */
-    animation: background-glow-flicker 5s ease-in-out infinite alternate; /* Apply flicker animation */
-
-    /* Gritty grain effect using repeating-radial-gradient */
-    background-image: repeating-radial-gradient(
-        circle at center,
-        rgba(0,0,0,0.1) 0%,
-        rgba(0,0,0,0.1) 1px,
-        transparent 1px,
-        transparent 100%
-    );
-    background-size: 4px 4px; /* Adjust for desired grain density */
-    background-blend-mode: overlay; /* Blend the grain with the gold color */
+.hero-lead {
+    color: var(--ink);
+    font-size: 1rem;
+    max-width: 65ch;
 }
 
-/* Keyframes for the background glow animation */
-@keyframes background-glow-flicker {
-    0% { transform: translate(-50%, -50%) scale(1); opacity: 0.15; filter: blur(80px); }
-    25% { transform: translate(-48%, -52%) scale(1.02); opacity: 0.18; filter: blur(85px); }
-    50% { transform: translate(-51%, -49%) scale(0.98); opacity: 0.12; filter: blur(75px); }
-    75% { transform: translate(-49%, -51%) scale(1.01); opacity: 0.17; filter: blur(82px); }
-    100% { transform: translate(-50%, -50%) scale(1); opacity: 0.15; filter: blur(80px); }
-}
-
-/* --- Marquee Section (Skills Ticker) --- */
-.marquee-section {
-    background-color: var(--dark-surface); /* Dark background for contrast */
-    padding: 1rem 0;
-    overflow: hidden; /* Hide content outside the marquee, but allow inner scroll */
-    border-top: 2px solid var(--primary-cyan); /* Consistent with grid-section borders */
-    border-bottom: 2px solid var(--primary-cyan);
-    margin: 6rem 0; /* Spacing above and below the marquee */
-}
-
-.marquee-content {
+.hero-actions {
     display: flex;
-    white-space: nowrap; /* Keep all items on a single line */
-    animation: marquee-scroll 60s linear infinite; /* Keep for the main marquee */
-    width: fit-content;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.35rem;
 }
 
-.marquee-content:hover {
-    animation-play-state: paused;
+/* --- Lead Two-Column Experience Modules (First Viewport) --- */
+.lead-experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem;
+    align-items: stretch;
 }
 
-.marquee-item-group { /* This class is for the main marquee, not the mini-marquee */
+.experience-card {
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.card-main-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(180px, 260px);
+    gap: 1.75rem;
+    align-items: start;
+}
+
+.card-main-split--text-only {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.card-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding-bottom: 0.85rem;
+    border-bottom: 1px solid var(--cyan-line);
+}
+
+.card-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.45rem, 2.2vw, 1.75rem);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+}
+
+.coord-prefix {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    color: var(--cyan);
+    margin-right: 0.35rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.card-role {
+    font-family: var(--font-body);
+    font-size: 1.02rem;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.experience-date {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.highlight-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.55rem;
+}
+
+.gold-badge {
     display: inline-flex;
     align-items: center;
-    padding: 0 2rem; /* Spacing between duplicated groups */
+    padding: 0.28rem 0.65rem;
+    background-color: var(--gold);
+    color: var(--ink-dark);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    font-variant-numeric: tabular-nums;
 }
 
-.marquee-item-group span {
-    font-family: 'Work Sans', sans-serif; /* Dark-gray sans-serif font */
-    color: var(--muted-text); /* Muted light gray color */
-    font-size: 1.2rem;
-    margin-right: 1.5rem; /* Space between skill names */
-    text-transform: uppercase; /* Optional: make skills uppercase */
-    letter-spacing: 0.05em;
-    background-image: var(--text-gradient); /* Apply the gradient */
-    -webkit-background-clip: text; /* Clip background to text */
-    -webkit-text-fill-color: transparent; /* Make text transparent to show gradient */
-}
-
-/* Keyframes for the infinite scrolling animation */
-/* This keyframe block is for the main marquee, not the mini-marquee */
-@keyframes marquee-scroll {
-    0% {
-        transform: translateX(0%);
-    }
-    100% {
-        transform: translateX(-50%); /* Scrolls exactly one group's width for seamless loop */
-    }
-}
-
-/* Keyframes for the profile image float effect */
-@keyframes profile-float {
-    0% { transform: translateY(0px) scaleX(-1); }
-    50% { transform: translateY(-10px) scaleX(-1); }
-    100% { transform: translateY(0px) scaleX(-1); }
-}
-
-/* Styling for section headers placed outside the grid */
-/* This class is intended for main section titles like "My Projects" and "My Experience" */
-.section-title-outside-grid {
-    text-align: center;
-    font-family: 'Rubik', sans-serif;
-    font-size: clamp(2.5rem, 6vw, 4rem); /* Make them prominent */
-    color: var(--primary-cyan);
-    margin-top: 1rem; /* Keep space above the title */
-    margin-bottom: 0.25rem; /* Reduced space below the title */
-    text-shadow: 3px 3px 0 var(--dark-surface);
-}
-
-/* --- Modular Grid Section --- */
-.grid-section {
-    display: grid;
-    grid-template-columns: 1fr; /* Panels will now stack vertically */
-    gap: 2px; /* Gap remains black for separation */
-    background-color: var(--dark-background); /* Background for the gaps */
-    /* Removed border-top and border-bottom from grid-section, individual items will have borders */
-    padding: 4rem; /* Increased padding for more dominance */
-    margin: 0.5rem 0 10rem 0; /* Further reduced top margin */
-    /* Removed overflow: hidden; to allow hover-popup to display outside its bounds */
-}
-
-/* Remove gap between Experience and Projects sections */
-#experience {
-    /* These specific margin overrides are no longer necessary as grid-section now handles vertical stacking */
-    /* and the default margins will apply consistently. */
-    /* margin-top: 0; */
-    /* margin-bottom: 0; */
-}
-
-#projects {
-    margin-top: 0;
-}
-
-.grid-item {
-    background-color: var(--dark-surface);
-    padding: 3rem; /* Keep padding for the whole item */
-    border: 2px solid var(--primary-cyan); /* Each grid item now has its own border */
+/* --- Lists, Links, Inline Code --- */
+.card-body {
     display: flex;
-    flex-direction: row-reverse; /* Image on the right, text on the left */
-    align-items: stretch; /* Ensure children stretch to fill height */
-    /* Removed overflow: hidden; to allow hover-popup to display outside its bounds */
-    gap: 2rem; /* Gap between image and text content */
+    flex-direction: column;
+    gap: 0.9rem;
 }
- 
-/* Container for the image within a grid item */
-.grid-image-container {
-    flex: 1; /* Takes 1/3 of the space */
-    min-width: 0; /* Allow shrinking */
+
+.bullet-list {
+    list-style: none;
     display: flex;
-    flex-direction: column; /* Stack video and subtext vertically */
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.bullet-list > li {
+    position: relative;
+    padding-left: 1.25rem;
+    color: var(--ink);
+    line-height: 1.58;
+    max-width: 72ch;
+}
+
+.bullet-list > li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 6px;
+    height: 6px;
+    background-color: var(--cyan);
+}
+
+.nested-list {
+    list-style: disc;
+    padding-left: 1.35rem;
+    margin-top: 0.4rem;
+    color: var(--ink-muted);
+}
+
+.nested-list li {
+    margin-bottom: 0.25rem;
+}
+
+.nested-list li::marker {
+    color: var(--gold);
+}
+
+.card-body a:not(.action-btn):not(.action-btn--inline),
+.bio-panel a:not(.action-btn) {
+    color: var(--cyan-bright);
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 0.22em;
+    text-decoration-color: var(--cyan);
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+@media (hover: hover) {
+    .card-body a:not(.action-btn):not(.action-btn--inline):hover,
+    .bio-panel a:not(.action-btn):hover {
+        color: var(--gold);
+        text-decoration-color: var(--gold);
+    }
+}
+
+.card-body code {
+    font-family: var(--font-mono);
+    font-size: 0.86em;
+    background-color: var(--ground);
+    border: 1px solid var(--cyan-line);
+    color: var(--gold);
+    padding: 0.08em 0.35em;
+    border-radius: 2px;
+}
+
+.card-body strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* --- Action Pills & Links --- */
+.action-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 0.4rem;
+}
+
+.action-btn {
+    display: inline-flex;
+    align-items: center;
     justify-content: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    padding: 0.55rem 1.15rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--cyan-line-strong);
+    background-color: var(--surface-raised);
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    transition: background-color 0.18s var(--ease-out), color 0.18s var(--ease-out), border-color 0.18s var(--ease-out);
 }
 
-/* Container for the text content within a grid item */
-.grid-text-content {
-    flex: 2; /* Takes 2/3 of the space */
+.action-btn--primary {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: var(--ink-dark);
+}
+
+.action-btn--inline {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0.2rem 0.7rem;
+    margin-left: 0.35rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--cyan-line-strong);
+    background-color: var(--cyan-tint);
+    color: var(--cyan-bright);
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    vertical-align: middle;
+}
+
+@media (hover: hover) {
+    .action-btn:hover {
+        background-color: var(--cyan);
+        border-color: var(--cyan);
+        color: var(--ink-dark);
+    }
+
+    .action-btn--primary:hover {
+        background-color: #ffe44d;
+        border-color: #ffe44d;
+    }
+
+    .action-btn--inline:hover {
+        background-color: var(--gold);
+        border-color: var(--gold);
+        color: var(--ink-dark);
+    }
+}
+
+/* --- Media Frames --- */
+.media-panel {
     display: flex;
     flex-direction: column;
-    justify-content: center; /* Center content vertically */
-    min-width: 0; /* Allow shrinking */
+    gap: 0.5rem;
+    background-color: var(--ground);
+    border: 1px solid var(--cyan-line);
+    padding: 0.5rem;
 }
 
-/* Styling for images within grid items (general) */
-.grid-item-img {
-    max-width: 100%;
-    max-height: 100%; /* Ensure image doesn't overflow container vertically */
-    object-fit: contain; /* Contain the image within its bounds */
-    border-radius: 8px; /* Slightly rounded corners */
-    border: 2px solid var(--primary-cyan); /* Consistent border style */
-    box-shadow: 4px 4px 0 var(--accent-gold); /* Consistent shadow style */
-    display: block; /* Ensure it takes its own line */
-    margin: auto; /* Center the image within its container */
+.media-img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+    margin: 0 auto;
 }
 
-/* New styles for video projects to match image styling and responsiveness */
-.video-and-subtext-container { /* New container for the video block (video + subtext) */
-    display: flex;
-    flex-direction: column;
-    align-items: center; /* Center the video and subtext horizontally within this container */
-    width: 100%; /* Take full width of its parent (grid-image-container) */
-    border-radius: 8px; /* Apply visual styles here, now for the video block only */
-    border: 2px solid var(--primary-cyan);
-    box-shadow: 4px 4px 0 var(--accent-gold);
-    /* No overflow: hidden here, so subtext is visible */
+.media-img--cover {
+    object-fit: cover;
+    aspect-ratio: 4 / 3;
 }
 
-.video-aspect-ratio-wrapper { /* This will hold the iframe and aspect ratio */
+.lead-experience-grid .media-img {
+    max-height: 195px;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+#rollingcards-card .media-img {
+    object-fit: contain;
+    background-color: #101438;
+}
+
+.media-caption {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+    text-align: center;
+}
+
+.video-embed-box {
     position: relative;
     width: 100%;
-    padding-bottom: 56.25%; /* 16:9 Aspect Ratio (height / width * 100) */
-    height: 0;
+    aspect-ratio: 16 / 9;
+    background-color: var(--ground);
+    border: 1px solid var(--cyan-line);
     overflow: hidden;
-    /* border-radius: 8px 8px 0 0; Removed, parent .video-and-subtext-container handles rounding */
-    /* No border/shadow here, they are on the parent .video-and-subtext-container */
 }
 
-.video-aspect-ratio-wrapper iframe {
+.video-embed-box iframe {
     position: absolute;
-    top: 0;
-    left: 0;
+    inset: 0;
     width: 100%;
     height: 100%;
-    border: 0; /* Remove default iframe border */
+    border: 0;
 }
 
-.video-link-subtext {
-    font-size: 0.8rem; /* Re-added for subtext styling */
-    color: var(--muted-text); /* Re-added for subtext styling */
-    text-align: center; /* Re-added for subtext styling */
-    margin-top: 0.5rem; /* Space between video frame and subtext */
-    padding: 0.5rem 1rem; /* Add padding for visual separation from the container's edges */
-    box-sizing: border-box; /* Include padding in width calculation */
+/* --- Skill Tags Strip inside Cards (No gradient text) --- */
+.tag-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 0.6rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--cyan-line);
+    margin-top: auto;
 }
 
-/* Adjustments for text within grid items to accommodate new structure */
-.grid-text-content ul {
-    list-style: none; /* Remove default bullet points */
-    padding-left: 0; /* Remove default padding */
-    margin-top: 0.5rem;
+.skill-chip {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--cyan-bright);
+    background-color: var(--ground);
+    border: 1px solid var(--cyan-line);
+    padding: 0.24rem 0.55rem;
 }
 
-/* Adjustments for text within grid items to accommodate new structure */
-.grid-item h3 {
-    color: var(--primary-cyan); /* Keep consistent with other titles */
-    margin-bottom: 0.5rem; /* Space below the main title */
-    font-size: 1.5rem; /* Slightly larger for main education title */
+/* --- Section Headings & Spacing --- */
+.section-block {
+    margin-top: 3.5rem;
 }
 
-.grid-item p.experience-date {
-    color: var(--muted-text); /* Muted text for dates */
-    font-size: 0.95rem;
-    margin-bottom: 1.5rem; /* More space after date before highlights */
-}
- 
-.grid-text-content h4 {
-    color: var(--accent-gold); /* Make subheadings stand out */
-    margin-top: 1.5rem; /* Space above the subheading */
-    margin-bottom: 0.8rem; /* Space below the subheading */
-    font-size: 1.1rem;
+.section-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 3.4vw, 2.4rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 1px solid var(--cyan-line-strong);
 }
 
-/* Ensure list items have relative positioning for custom bullets */
-.grid-text-content li {
-    position: relative;
+.section-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    margin-top: 1.75rem;
+}
+
+/* --- Adaptability / Bio Panel --- */
+.bio-panel {
+    margin-top: 2.5rem;
+    padding: 1.75rem;
+}
+
+.bio-panel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem;
+    align-items: start;
+}
+
+.bio-heading {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 0.75rem;
+}
+
+.bio-panel p + p,
+.bio-panel ul + p {
+    margin-top: 0.85rem;
+}
+
+/* --- Skills Index Band (Static, Fully Scannable) --- */
+.skills-band {
+    margin-top: 2.5rem;
+    padding: 1.5rem 1.75rem;
+}
+
+.skills-band-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--cyan-line);
+}
+
+.skills-band-title {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.skills-band-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 0.55rem;
+}
+
+/* --- Evidence Button Triggers (Touch + Keyboard Safe Modal) --- */
+.evidence-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    background: none;
+    border: 0;
+    border-bottom: 1px dotted var(--gold);
+    padding: 0.15rem 0;
+    font: inherit;
+    color: var(--gold);
+    text-align: left;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+@media (hover: hover) {
+    .evidence-trigger:hover {
+        color: var(--cyan-bright);
+        border-bottom-color: var(--cyan-bright);
+    }
+}
+
+.evidence-icon {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.8;
+}
+
+/* --- Coursework Details Accordions --- */
+.coursework-heading {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--gold);
+    margin-top: 0.85rem;
     margin-bottom: 0.5rem;
-    padding-left: 1.5rem; /* Indent for custom bullet */
-    color: var(--light-text); /* Ensure text color is correct */
-    line-height: 1.4;
 }
 
-.grid-text-content li::before {
-    content: '•'; /* Custom bullet point */
-    color: var(--primary-cyan); /* Color the bullet */
-    font-size: 1.2em;
-    position: absolute;
-    left: 0;
-    top: 0;
-}
-
-/* Style for hyperlinks within grid item list items */
-.grid-text-content li a {
-    color: var(--accent-gold); /* Make the link yellow */
-    color: var(--primary-cyan); /* Make the link blue by default */
-    text-decoration: underline dotted; /* Add a dotted underline for clarity */
-    text-decoration-color: var(--primary-cyan); /* Make the dotted line blue */
-    transition: color 0.2s ease, text-decoration-color 0.2s ease; /* Smooth transition for color changes */
-}
-
-.grid-text-content li a:hover {
-    color: var(--accent-gold); /* Turn yellow on hover */
-    text-decoration-color: var(--accent-gold); /* Make the dotted line yellow on hover */
-}
-
-/* New styles for nested lists in project descriptions */
-.grid-text-content .nested-list {
-    list-style: disc;
-    padding-left: 2rem; /* Indent a bit more */
-    margin-top: 0.5rem;
-    margin-bottom: 0.5rem;
-    color: var(--muted-text);
-}
-
-.grid-text-content .nested-list li {
-    padding-left: 0; /* reset padding */
-    margin-bottom: 0.25rem;
-    position: static; /* reset position */
-    color: var(--muted-text); /* Lighter text for sub-points */
-    line-height: 1.3;
-}
-
-.grid-text-content .nested-list li::before {
-    content: ''; /* remove custom bullet */
-}
-
-.grid-text-content .nested-list li::marker {
-    color: var(--accent-gold); /* color the disc */
-}
-
-/* Style for inline code snippets */
-.grid-text-content code {
-    font-family: 'Courier New', Courier, monospace;
-    background-color: var(--dark-background);
-    padding: 0.1em 0.3em;
-    border-radius: 4px;
-    font-size: 0.9em;
-    color: var(--accent-gold);
-}
-
-/* Override link styling for small-nav-pill buttons within list items */
-.grid-text-content li .small-nav-pill {
-    color: var(--dark-background); /* Ensure button text is dark */
-    text-decoration: none; /* Remove underline */
-    border-bottom: none; /* Remove any dashed border */
-}
-
-.grid-text-content li .small-nav-pill:hover {
-    color: var(--dark-background); /* Keep text dark on hover */
-    text-decoration-color: transparent; /* Ensure no underline on hover */
-}
-
-/* --- Coursework List Styling --- */
-/* This is the nested list of courses */
 .course-list {
     list-style: none;
-    padding-left: 0; /* We'll add custom bullets/indentation */
-    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
 }
 
-/* Each course item in the list */
-.course-list > li {
-    padding-left: 1.5rem; /* Indent for custom bullet */
-    margin-bottom: 0.25rem; /* Space between courses */
-    position: relative;
-}
-
-/* Custom bullet for each course's <details> block */
-.course-list > li::before {
-    content: '•'; /* Use the same bullet as other list items */
-    color: var(--primary-cyan);
-    font-size: 1.2em;
-    position: absolute;
-    left: 0;
-    top: 0.1em; /* Fine-tune vertical alignment */
-}
-
-.course-list strong {
-    color: var(--accent-gold);
+.skills-details {
+    border: 1px solid var(--cyan-line);
+    background-color: var(--ground);
+    padding: 0.35rem 0.75rem;
 }
 
 .skills-details summary {
-    cursor: pointer;
-    list-style: none; /* Hide default marker */
-    outline: none; /* Remove focus outline */
-    display: inline-flex; /* Align arrow and text on one line */
-    align-items: center; /* Vertically center arrow and text */
-    color: var(--light-text); /* Ensure text color is consistent */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 40px;
+    list-style: none;
+    font-weight: 500;
+    color: var(--ink);
 }
 
 .skills-details summary::-webkit-details-marker {
-    display: none; /* Hide default marker in WebKit */
+    display: none;
 }
 
-/* The interactive arrow is a pseudo-element of the summary */
-.skills-details summary::before {
-    content: ''; /* Using borders to create a chevron */
-    transition: transform 0.2s ease-in-out, border-color 0.2s ease-in-out;
-    margin-right: 0.5rem; /* Space between arrow and text */
-    display: inline-block; /* Needed for transform to work */
-    width: 0.45em; /* Size of the chevron */
-    height: 0.45em;
-    border-top: 2px solid var(--primary-cyan);
-    border-right: 2px solid var(--primary-cyan);
-    transform: rotate(45deg); /* Pointing right */
+.skills-details summary::after {
+    content: "+";
+    font-family: var(--font-mono);
+    color: var(--cyan);
+    font-size: 1.05rem;
+    flex-shrink: 0;
 }
 
-.skills-details[open] > summary::before {
-    transform: rotate(135deg); /* Pointing down */
+.skills-details[open] summary::after {
+    content: "−";
+    color: var(--gold);
 }
 
-.skills-details summary:hover::before {
-    border-color: var(--accent-gold);
+.skills-details strong {
+    color: var(--gold);
 }
 
-/* The list of skills that appears when expanded */
 .skills-details ul {
     list-style: disc;
-    padding-left: 2.5rem; /* Indent skills under the course title */
-    font-size: 0.9rem;
-    color: var(--muted-text);
-
-    /* Animation properties */
-    /* --- Animation Properties --- */
-    /* Initial (collapsed) state */
-    overflow: hidden;
-    max-height: 0;
-    margin-top: 0;
-    opacity: 0;
-    transition: max-height 0.4s ease-in-out, margin-top 0.4s ease-in-out, opacity 0.2s ease-in-out;
-    visibility: hidden;
-    /* Smooth transition for expand/collapse */
-    transition: max-height 0.35s ease-in-out, opacity 0.35s ease-in-out, margin-top 0.35s ease-in-out, visibility 0.35s;
+    padding: 0.4rem 0 0.5rem 1.35rem;
+    color: var(--ink-muted);
+    font-size: 0.94rem;
+    border-top: 1px solid var(--cyan-line);
+    margin-top: 0.35rem;
 }
 
-.skills-details[open] > ul {
-    /* Expanded state */
-    max-height: 10rem; /* A value larger than any expected content height */
-    margin-top: 0.5rem;
-    opacity: 1;
-    visibility: visible;
-}
-
-.skills-details ul li {
-    padding-left: 0;
-    margin-bottom: 0.35rem;
-    position: static; /* Reset position */
-}
-
-.skills-details ul li::before {
-    content: ''; /* Use the default disc from list-style */
-}
-.bio-text {
-    text-align: left; /* Align bio text to the left */
-    max-width: 800px; /* Optional: constrain width for readability */
-    margin: 2rem auto; /* Center the bio text if max-width is set, and add top margin */
-    line-height: 1.6;
-}
-
-.bio-text p {
-    margin-bottom: 1rem; /* Space between paragraphs */
-}
-
-/* Styling for hyperlinks within the bio text */
-.bio-text a {
-    color: var(--primary-cyan); /* Make the link blue by default */
-    text-decoration: underline dotted; /* Add a dotted underline for clarity */
-    text-decoration-color: var(--primary-cyan); /* Make the dotted line blue */
-    transition: color 0.2s ease, text-decoration-color 0.2s ease; /* Smooth transition for color changes */
-}
-
-.bio-text a:hover {
-    color: var(--accent-gold); /* Turn yellow on hover */
-    text-decoration-color: var(--accent-gold); /* Make the dotted line yellow on hover */
-}
-
-/* Force specific dimensions for the Concordia University image */
-#concordia-main-img {
-    width: 400px; /* Set a larger, fixed width for the image */
-    height: 300px; /* Set a larger, fixed height for the image */
-    /* Override responsive properties from .grid-item-img */
-    /* max-width and max-height are kept to ensure it scales down if its container is smaller than these dimensions */
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: cover; /* This will crop the image to fit the dimensions while maintaining aspect ratio */
-}
-
-/* New styles for the photography grid */
+/* --- Photography 2x2 Grid & Press Links --- */
 .photography-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 columns, equal width */
-    grid-template-rows: repeat(2, 1fr); /* 2 rows, equal height */
-    gap: 10px; /* Spacing between images */
-    width: 100%; /* Fill the container */
-    height: 100%; /* Fill the container */
-    /* The grid-image-container already centers its content, so this grid will be centered */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
 }
 
-.photography-grid-img {
+.photo-thumb-btn {
+    padding: 0;
+    border: 1px solid var(--cyan-line);
+    background: var(--ground);
+    overflow: hidden;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+}
+
+.photo-thumb-btn img {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Crop to fill the grid cell, maintaining aspect ratio */
-    border-radius: 8px; /* Consistent with other images */
-    border: 2px solid var(--primary-cyan); /* Consistent border style */
-    box-shadow: 4px 4px 0 var(--accent-gold); /* Consistent shadow style */
-    display: block; /* Remove any extra space below images */
+    object-fit: cover;
+    transition: transform 0.25s var(--ease-out);
 }
 
-/* Responsive adjustments for the photography grid */
-@media (max-width: 768px) {
-    .photography-grid {
-        gap: 5px; /* Smaller gap on smaller screens */
+@media (hover: hover) {
+    .photo-thumb-btn:hover img {
+        transform: scale(1.03);
     }
 }
 
-.bio-text ul {
-    list-style: disc; /* Display default bullet points */
-    padding-left: 1.5rem; /* Add padding for the bullet points */
-    margin-bottom: 1rem; /* Space after the list */
+.press-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.45rem 1.5rem;
+    list-style: none;
 }
 
-.bio-text ul li::marker {
-    color: var(--primary-cyan); /* Make the bullet points blue */
+.press-links-grid li {
+    position: relative;
+    padding-left: 1.15rem;
 }
 
-.grid-item.large {
-    grid-column: span 2;
+.press-links-grid li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.65em;
+    width: 5px;
+    height: 5px;
+    background-color: var(--cyan);
 }
 
-/* --- Project Links --- */
-.project-links-group {
+/* --- Interactive Figma Embed Block --- */
+.figma-block {
+    border-top: 1px solid var(--cyan-line);
+    padding-top: 1.15rem;
     display: flex;
-    flex-wrap: wrap; /* Allows links to wrap to the next line if space is limited */
-    gap: 0.8rem; /* Small horizontal and vertical gap between links */
+    flex-direction: column;
+    gap: 0.75rem;
 }
 
-.project-link {
-    margin-top: 1rem;
-}
-
-/* --- Footer --- */
-.site-footer {
-    text-align: center;
-    padding: 4rem;
-    background-color: var(--dark-background); /* Consistent dark background */
-}
-
-.site-footer p {
-    font-family: 'Work Sans', sans-serif; /* Changed to match general body font */
-    margin-bottom: 1rem;
-    color: var(--primary-cyan);
-    font-size: 2rem; /* Made the font larger */
-}
-
-.contact-link {
-    font-family: 'Work Sans', sans-serif;
+.figma-heading {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
     font-weight: 600;
-    font-size: 1.5rem;
-    color: var(--light-text);
-    text-decoration: none;
-    border-bottom: 2px solid var(--primary-cyan);
-    padding-bottom: 4px;
-    transition: color 0.2s, border-color 0.2s;
+    color: var(--gold);
 }
 
-.contact-link:hover {
-    color: var(--accent-gold);
-    border-color: var(--accent-gold);
+/* --- Accessible Evidence Lightbox Dialog --- */
+.evidence-dialog {
+    margin: auto;
+    width: min(calc(100vw - 2rem), 880px);
+    max-width: 880px;
+    max-height: 90vh;
+    background-color: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--gold);
+    padding: 1.1rem;
 }
 
-/* --- Social Links in Footer --- */
-.social-links {
-    margin-top: 1.5rem;
+.evidence-dialog::backdrop {
+    background-color: rgba(5, 7, 9, 0.85);
+}
+
+.evidence-dialog-header {
     display: flex;
-    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.75rem;
+    margin-bottom: 0.9rem;
+    border-bottom: 1px solid var(--cyan-line);
+}
+
+.evidence-dialog-title {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.evidence-dialog-close {
+    flex-shrink: 0;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.4rem 0.9rem;
+    background-color: var(--ground);
+    border: 1px solid var(--cyan-line-strong);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+}
+
+.evidence-dialog-img {
+    max-height: 65vh;
+    width: auto;
+    margin: 0 auto;
+    border: 1px solid var(--cyan-line);
+}
+
+.evidence-dialog-actions {
+    margin-top: 0.85rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* --- Footer / Contact --- */
+.site-footer {
+    border-top: 1px solid var(--cyan-line-strong);
+    background-color: var(--surface);
+    padding: 3rem 2rem;
+    padding-bottom: max(3rem, env(safe-area-inset-bottom));
+    text-align: center;
+}
+
+.site-footer-inner {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     gap: 1rem;
 }
 
-/* --- Responsive Adjustments --- */
+.footer-heading {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    color: var(--cyan-bright);
+}
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-family: var(--font-mono);
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 2px solid var(--cyan);
+    padding: 0.25rem 0.35rem;
+}
+
+@media (hover: hover) {
+    .contact-link:hover {
+        color: var(--gold);
+        border-bottom-color: var(--gold);
+    }
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.85rem;
+    margin-top: 0.5rem;
+}
+
+/* --- Tablet Breakpoint (<= 960px) --- */
+@media (max-width: 960px) {
+    .hero-frame {
+        grid-template-columns: minmax(190px, 260px) minmax(0, 1fr);
+        gap: 1.5rem;
+        padding: 1.5rem;
+    }
+
+    .lead-experience-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .card-main-split {
+        grid-template-columns: minmax(0, 1fr) minmax(160px, 220px);
+        gap: 1.25rem;
+    }
+
+    .bio-panel-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* --- Mobile Breakpoint (<= 768px) --- */
 @media (max-width: 768px) {
-    .profile-img {
-        width: 250px; /* Adjusted size for tablet */
-        height: 250px;
-        border-width: 5px;
-        box-shadow: 8px 8px 0 var(--accent-gold);
+    .bus-header-inner {
+        padding: 0 1rem;
     }
 
-    .header-nav {
-        position: static; /* Return nav to normal flow */
-        justify-content: center; /* Center the nav pills */
-        gap: 0.8rem;
+    .bus-id {
+        border-right: 0;
+        padding-right: 0;
     }
 
+    .bus-nav {
+        display: none;
+    }
+
+    .bus-menu-toggle {
+        display: inline-flex;
+    }
+
+    .page-shell {
+        padding: 1.25rem 1rem 3rem;
+        padding-left: max(1rem, env(safe-area-inset-left));
+        padding-right: max(1rem, env(safe-area-inset-right));
+    }
+
+    .schematic-wires {
+        display: none;
+    }
+
+    .hero-frame {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 1.25rem;
+        gap: 1.25rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .portrait-viewfinder {
+        max-width: 280px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .card-main-split {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.25rem;
+    }
+
+    .media-panel {
+        order: -1;
+    }
+
+    .experience-card,
+    .bio-panel,
+    .skills-band {
+        padding: 1.25rem;
+    }
+
+    .press-links-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .figma-embed-desktop {
+        display: none;
+    }
+}
+
+/* --- Narrow Mobile Breakpoint (<= 420px) --- */
+@media (max-width: 420px) {
     .hero-title {
-        /* Simplified shadow for mobile performance */
-        text-shadow: 3px 3px 0 var(--dark-surface); /* Slightly smaller shadow for mobile */
-        -webkit-text-stroke: 1px var(--accent-gold);
-        /* No specific filter adjustment needed for pseudo-element on mobile, it will scale with parent */
-        white-space: normal; /* Allow name to wrap on smaller screens */
-    }
-    .hero-title span {
-        display: block; /* Stack first and last name on smaller screens */
+        font-size: 1.9rem;
     }
 
-    .nav-pill {
-        padding: 0.5rem 1rem;
-        font-size: 0.9rem;
+    .section-heading {
+        font-size: 1.45rem;
     }
 
-    .marquee-item-group span {
-        font-size: 1rem; /* Smaller font for skills on mobile */
-        margin-right: 1.2rem; /* Reduced margin to fit more skills */
+    .action-btn {
+        width: 100%;
     }
-
-    .grid-section {
-        /* grid-template-columns: 1fr; - Now handled globally */
-        padding: 2rem;
-        /* gap: 0; - Now handled globally with 2px gap */
-        margin: 0.5rem 0 6rem 0; /* Further adjusted top margin for tablet */
-    }
-
-    /* Remove gap between Experience and Projects sections on tablet */
-    #experience {
-        margin-top: 0; /* Keep these overrides for specific sections */
-        margin-bottom: 0; /* Keep these overrides for specific sections */
-    }
-    #projects {
-        margin-top: 0; /* Keep these overrides for specific sections */
-    }
-    
-    #education {
-        margin-top: 0; /* Keep these overrides for specific sections */
-        margin-bottom: 0; /* Keep these overrides for specific sections */
-    }
-    #interests {
-        margin-top: 0;
-    }
-
-    .grid-item {
-        flex-direction: column; /* Stack image and text vertically */
-        padding: 2.5rem; /* Adjusted padding for tablet grid items */
-        gap: 1.5rem; /* Adjust gap for vertical stacking */
-    }
-
-    .grid-image-container {
-        flex: none; /* Remove flex sizing */
-        width: 100%; /* Take full width */
-        padding: 0; /* No padding here, grid-item padding handles it */
-    }
-
-    .grid-text-content {
-        flex: none; /* Remove flex sizing */
-        width: 100%; /* Take full width */
-        padding: 0; /* No padding here, grid-item padding handles it */
-    }
-
-    .grid-item-img {
-        max-height: 200px; /* Limit height of image when stacked vertically */
-        object-fit: contain;
-        /* Border styles are now handled globally */
-    }
-
-    .grid-item.large {
-        /* grid-column: span 1; - No longer needed as grid is always 1 column */
-    }
-}
-
-@media (max-width: 480px) {
-    .section-title-outside-grid {
-        font-size: clamp(2rem, 5vw, 3rem); /* Adjust size for tablets */
-        margin-top: 3rem; /* Keep space above the title */
-        margin-bottom: 0.1rem; /* Further reduced for mobile */
-    }
-    .profile-img {
-        width: 180px; /* Adjusted size for mobile */
-        height: 180px;
-    }
-
-    .header-nav {
-        position: static; /* Ensure it's in flow on mobile */
-        flex-direction: column; /* Stack nav items vertically on very small screens */
-        gap: 0.5rem;
-        width: 100%; /* Take full width to center pills properly */
-    }
-    .header-nav .nav-pill {
-        width: 80%; /* Make nav pills take up more width */
-        margin: 0 auto; /* Center them */
-    }
-
-}
-
-/* --- Hover Trigger and Popup for Grid Items --- */
-.hover-trigger {
-    position: relative; /* For positioning the popup */
-    display: inline-block; /* Allows padding/margin and relative positioning */
-    cursor: pointer; /* Indicate interactivity */
-    color: var(--accent-gold); /* Yellow by default */
-    text-decoration: underline dotted; /* Use text-decoration for a dotted line */
-    text-decoration-color: var(--accent-gold); /* Yellow dotted line by default */
-    transition: color 0.2s ease, text-decoration-color 0.2s ease;
-}
-
-.hover-trigger:hover {
-    color: var(--primary-cyan); /* Blue on hover */
-    text-decoration-color: var(--primary-cyan); /* Blue dotted line on hover */
-}
-
-.hover-popup {
-    position: fixed; /* Changed to fixed for screen centering */
-    bottom: 20px; /* Position from bottom */
-    right: 20px; /* Position from right */
-    /* Removed top, left, and transform for centering */
-    background-color: var(--dark-surface); /* Background for the popup */
-    border: 2px solid var(--accent-gold);
-    box-shadow: 4px 4px 0 var(--primary-cyan);
-    border-radius: 8px;
-    padding: 1rem;
-    width: 800px; /* Increased width for the popup */
-    max-width: 90vw; /* Ensure it doesn't overflow on very small screens */
-    text-align: center;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.3s ease, visibility 0.3s ease; /* Removed transform from transition */
-    z-index: 100; /* Ensure it's on top of other content */
-    pointer-events: none; /* Allow clicks to pass through when hidden */
-    max-height: 90vh; /* Limit height to viewport */
-    overflow-y: auto; /* Enable scrolling if content exceeds max-height */
-    /* Removed transform: translate(-50%, -50%); to allow bottom/right positioning */
-}
-
-/* --- Mini Marquee Section for Grid Items --- */
-.mini-marquee-section {
-    /* This container now holds a wrapping list of skills instead of a scrolling marquee. */
-    border-top: 1px solid var(--primary-cyan); /* Thinner border */
-    padding-top: 1rem; /* Space between the border and the skills list */
-    margin-top: 1.5rem; /* Space between the main content and this skills section */
-}
-
-.mini-marquee-content {
-    display: flex;
-    flex-wrap: wrap; /* Allow skills to wrap onto multiple lines */
-    justify-content: flex-start; /* Align items to the start */
-    align-items: center;
-    gap: 0.5rem 1.5rem; /* 0.5rem vertical gap, 1.5rem horizontal gap */
-}
-
-/* New wrapper for each skill + star pair */
-.mini-marquee-skill-item {
-    display: flex;
-    align-items: center;
-    /* flex-shrink: 0; is removed to allow items to wrap correctly. */
-}
-
-.mini-marquee-skill-item span { /* Adjusted for no stars */
-    font-family: 'Work Sans', sans-serif;
-    color: var(--muted-text);
-    font-size: 0.9rem; /* Smaller font size */
-    margin-right: 0; /* No margin needed as gap on parent handles spacing */
-    text-transform: uppercase;
-    letter-spacing: 0.03em; /* Slightly less letter spacing */
-    background-image: var(--text-gradient); /* Apply the gradient */
-    -webkit-background-clip: text; /* Clip background to text */
-    -webkit-text-fill-color: transparent; /* Make text transparent to show gradient */
-}
-
-/* New styles for grid items containing a mini-marquee */
-.grid-item.experience-item {
-    flex-direction: column; /* Stack main content and marquee vertically */
-    /* The padding of 3rem from .grid-item will apply to both main content and marquee */
-}
- 
-.grid-item-main-content {
-    display: flex;
-    flex-direction: row-reverse; /* Image on the right, text on the left */
-    align-items: stretch;
-    gap: 2rem;
-    flex-grow: 1; /* Allow main content to grow and take available space */
-}
-
-/* Responsive adjustments for the new structure */
-@media (max-width: 768px) {
-    .grid-item-main-content {
-        flex-direction: column; /* Stack image and text vertically */
-    }
-}
-
-.hover-trigger:hover .hover-popup {
-    opacity: 1;
-    visibility: visible;
-    /* transform: translateX(-50%) translateY(-5px); Removed, as popup is fixed and centered */
-    pointer-events: auto; /* Enable interaction when visible */
-}
-
-.popup-img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 4px;
-    cursor: zoom-in; /* Indicate that the image is clickable for expansion */
-    margin-bottom: 0.5rem;
-    border: 1px solid var(--primary-cyan);
-}
-
-.video-link-subtext a {
-    color: var(--primary-cyan);
-    text-decoration: underline dotted;
-    text-decoration-color: var(--primary-cyan);
-    transition: color 0.2s ease, text-decoration-color 0.2s ease;
-}
-
-/* Specific adjustment for the photography grid item to share space equally */
-.photography-item .grid-image-container {
-    flex: 1; /* Already 1, but explicitly setting for clarity */
-}
-.photography-item .grid-text-content {
-    flex: 1; /* Make text content take equal space as the image container */
-}
-
-.popup-caption {
-    font-size: 0.9rem;
-    color: var(--light-text);
-}
-
-/* New frame for embedded content */
-.project-iframe-frame {
-    background-color: var(--dark-surface);
-    padding: 0; /* Removed padding to make the border hug the embedded content */
-    border: 2px solid var(--primary-cyan);
-    box-shadow: 4px 4px 0 var(--accent-gold);
-    border-radius: 8px;
-    margin-top: 2rem; /* Space from the main content above */
-    display: flex;
-    flex-direction: column;
-    align-items: center; /* Center content horizontally */
-}
-
-.project-iframe-frame .video-and-subtext-container {
-    width: 100%;
-    border: none; /* Remove border/shadow from this inner container as it's on the frame */
-    box-shadow: none;
-}
-
-.project-iframe-frame .video-aspect-ratio-wrapper {
-    width: 100%;
-    /* max-width: 800px; Removed to allow iframe to fill available width */
-    margin: 0 auto; /* Center the video within the frame */
-}
-
-.project-iframe-frame .video-link-subtext {
-    /* This rule is no longer needed as the .video-link-subtext is moved outside the frame */
-    /* margin-top: 1rem; */
-}
-
-/* Styling for the Figma prototype link when it's outside the iframe frame */
-.project-link-after-iframe {
-    margin-top: 1rem; /* Space from the frame above */
-    margin-bottom: 1rem; /* Space from the mini-marquee below */
-    padding: 0; /* Remove padding that was applied when it was inside the frame */
-}
-
-/* Specific styling for the Study App project grid item */
-.grid-item.study-app-project {
-    flex-direction: column; /* Stack main content, iframe frame, and mini-marquee vertically */
-}
-
-@media (max-width: 768px) {
-    .project-iframe-frame {
-        padding: 0; /* Removed padding for smaller screens */
-        margin-top: 1.5rem;
-        display: none; /* Hide the iframe frame on mobile */
-    }
-    .project-link-after-iframe {
-        display: none; /* Hide the Figma prototype link on mobile */
-    }
-    .grid-item.study-app-project h4 {
-        display: none; /* Hide the Figma Prototype header on mobile */
-    }
-    .project-iframe-frame .video-aspect-ratio-wrapper {
-        max-width: 100%; /* Allow it to take full width on smaller screens */
-    }
-}
-
-/* Styling for the Figma Prototype sub-header */
-.grid-item.study-app-project h4 {
-    text-align: center;
-    color: var(--accent-gold); /* Consistent with other subheadings */
-    margin: 2rem 0 1rem 0; /* Top, Right/Left, Bottom margin */
-}
-
-/* Specific styling for the charity volunteer image to make it smaller */
-#charity-volunteer-img {
-    max-width: 370px; /* Make the image 20% smaller than previous 250px */
-    max-height: 370px; /* Adjust height accordingly (20% smaller than previous 200px) */
 }

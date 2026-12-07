@@ -3,846 +3,1039 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description"
+        content="Alexander Roberge: Computer Engineering student at Concordia University. Portfolio covering PwC Canada, Rollingcards, Nergica, PolyAI, and software/AI projects.">
     <title>Alexander Roberge | Portfolio</title>
-    <link rel="icon" type="image/jpeg" href="websiteicon.png">
+    <link rel="icon" type="image/png" href="websiteicon.png">
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;700&family=Work+Sans:wght@400;600&display=swap"
-        rel="stylesheet">
 </head>
 
 <body>
-    <main>
-        <section id="hero" class="hero">
-            <div class="hero-viewport">
-                <div class="profile-picture-wrapper">
-                    <img src="image.jpg" alt="Alexander Roberge" class="profile-img">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header class="bus-header">
+        <div class="bus-header-inner">
+            <a href="#hero" class="bus-id">
+                <span class="bus-id-dot" aria-hidden="true"></span>
+                <span>SYS // AR-01</span>
+            </a>
+
+            <nav class="bus-nav" aria-label="Primary navigation">
+                <a href="#experience" class="bus-nav-link is-active">
+                    <span class="bus-nav-num">01</span>
+                    <span>Experience</span>
+                </a>
+                <a href="#education" class="bus-nav-link">
+                    <span class="bus-nav-num">02</span>
+                    <span>Education</span>
+                </a>
+                <a href="#projects" class="bus-nav-link">
+                    <span class="bus-nav-num">03</span>
+                    <span>Projects</span>
+                </a>
+                <a href="#interests" class="bus-nav-link">
+                    <span class="bus-nav-num">04</span>
+                    <span>Interests</span>
+                </a>
+                <a href="#contact" class="bus-nav-link">
+                    <span class="bus-nav-num">05</span>
+                    <span>Contact</span>
+                </a>
+            </nav>
+
+            <button type="button" id="bus-menu-toggle" class="bus-menu-toggle" aria-expanded="false"
+                aria-controls="mobile-nav-drawer">
+                <span>Menu</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M2 4H14M2 8H14M2 12H14" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-nav-drawer" class="mobile-drawer">
+            <nav class="mobile-drawer-nav" aria-label="Mobile navigation">
+                <a href="#experience" class="mobile-drawer-link is-active">
+                    <span class="bus-nav-num">01</span>
+                    <span>Experience</span>
+                </a>
+                <a href="#education" class="mobile-drawer-link">
+                    <span class="bus-nav-num">02</span>
+                    <span>Education</span>
+                </a>
+                <a href="#projects" class="mobile-drawer-link">
+                    <span class="bus-nav-num">03</span>
+                    <span>Projects</span>
+                </a>
+                <a href="#interests" class="mobile-drawer-link">
+                    <span class="bus-nav-num">04</span>
+                    <span>Interests</span>
+                </a>
+                <a href="#contact" class="mobile-drawer-link">
+                    <span class="bus-nav-num">05</span>
+                    <span>Contact</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="page-shell">
+        <div id="schematic-stage" class="schematic-stage">
+            <svg id="schematic-wires" class="schematic-wires" aria-hidden="true"></svg>
+
+            <section id="hero" aria-label="Introduction">
+                <div id="hero-frame" class="pin-frame hero-frame">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="portrait-viewfinder">
+                        <span class="portrait-corner portrait-corner--tl" aria-hidden="true"></span>
+                        <span class="portrait-corner portrait-corner--tr" aria-hidden="true"></span>
+                        <span class="portrait-corner portrait-corner--bl" aria-hidden="true"></span>
+                        <span class="portrait-corner portrait-corner--br" aria-hidden="true"></span>
+                        <img src="image.jpg" alt="Alexander Roberge" width="400" height="300" fetchpriority="high"
+                            class="profile-img">
+                    </div>
+
+                    <div class="hero-copy">
+                        <h1 class="hero-title">Alexander Roberge</h1>
+                        <p class="hero-subtitle">Computer Engineering Student</p>
+                        <p class="hero-lead">The world of work is constantly changing. Therefore, adaptability is the
+                            key
+                            for 2026. And the A in my name does not stand for Alexander, it stands for Adaptability.</p>
+                        <div class="hero-actions">
+                            <a href="#contact" class="action-btn action-btn--primary">Let's connect</a>
+                            <a href="#bio" class="action-btn">Read full bio</a>
+                        </div>
+                    </div>
                 </div>
-                <nav class="header-nav">
-                    <a href="#experience" class="nav-pill">Experience</a>
-                    <a href="#projects" class="nav-pill">Projects</a>
-                    <a href="#education" class="nav-pill">Education</a>
-                    <a href="#contact" class="nav-pill">Contact</a>
-                </nav>
-                <h1 class="hero-title">
-                    <span>ALEXANDER</span>
-                    <span>ROBERGE</span>
-                </h1>
-                <p class="subtitle">Computer Engineering Student</p>
-            </div>
-            <div class="bio-text content-section">
-                <p>The world of work is constantly changing. Therefore, adaptability is the key for 2026. And the A in
-                    my name does not stand for Alexander, it stands for Adaptability:</p>
-                <ul>
-                    <li>When I entered university, my goal was simple: get high grades. So I spent the first two years
-                        learning how to learn. Work smarter, not harder.</li>
-                    <li>Like many students, my peers and I had to apply to hundreds of jobs. To automate the process, I
-                        built a solution: <a href="#coverforge-project">CoverForge</a>, a product where AI meets a
-                        Google Sheets job tracker.</li>
-                    <li>I had to create a <a href="#hackathon-checkin-app-project">check-in app</a> for a hackathon
-                        event. I learned n8n and built it successfully in one week.</li>
-                </ul>
-                <p>For my background, I grew up in a small coastal town near the ocean called Chandler (near Gaspé
-                    Peninsula), where my love for nature and mindfulness originated. Three years ago, I moved to
-                    Montreal for university, and quickly embraced the energy of a new city by meeting people and
-                    exploring opportunities. I enjoy hiking, producing music, and exploring the city.</p>
-                <p>If you’re building something interesting, tackling a tough problem, or see an opportunity to
-                    collaborate, <a href="#contact">let’s connect</a> 😉</p>
+            </section>
+
+            <section id="experience" data-nav-section="experience" aria-labelledby="heading-experience">
+                <h2 id="heading-experience" class="sr-only">Experience</h2>
+
+                <div class="lead-experience-grid">
+                    <article id="pwc-card" class="pin-frame experience-card">
+                        <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                        <div class="card-header">
+                            <h3 class="card-title"><span class="coord-prefix">01 //</span>PwC Canada</h3>
+                            <p class="card-role">Cloud, Data, &amp; AI Contractor Internship</p>
+                            <p class="experience-date">Montreal, QC | May 2026 – December 2026</p>
+                            <div class="highlight-badges">
+                                <span class="gold-badge">15m to 1 min Python GUI</span>
+                                <span class="gold-badge">Partner-Approved Client Demo</span>
+                            </div>
+                        </div>
+
+                        <div class="media-panel">
+                            <img src="pwc-experience.jpg" alt="Alexander Roberge at PwC Canada" width="1024"
+                                height="472" class="media-img">
+                        </div>
+
+                        <div class="card-body">
+                            <ul class="bullet-list">
+                                <li>Cut manual PowerPoint reporting from 10–15 minutes to ~1 minute per deck with a
+                                    local <strong>Python</strong> GUI (<strong>Tkinter</strong>,
+                                    <strong>python-pptx</strong>, <strong>JSON</strong>, <strong>Regex</strong>) and
+                                    <strong>Microsoft Copilot</strong>, built in 2 days when client security blocked
+                                    external LLM APIs.
+                                </li>
+                                <li>Delivered a full login and dashboard UI redesign in ~15 hours by prototyping in
+                                    plain <strong>HTML</strong> before <strong>React</strong> and writing a
+                                    <strong>Bash</strong> and <strong>Git worktree</strong> script to run 3 parallel
+                                    <strong>Claude AI</strong> agents in separate <strong>VS Code</strong> windows.
+                                </li>
+                                <li>Improved the node visualizer's user experience on a 4-person team by adding node
+                                    pinning, dependency views, and image export, and recorded my part for a 2-minute
+                                    team demo approved by 2 directors and a partner that led a major public-sector
+                                    client to request customization.</li>
+                                <li>Split branded PowerPoint creation between <strong>Claude Code</strong> (initial
+                                    decks) and a custom <strong>Microsoft Copilot</strong> agent (follow-up edits on a
+                                    separate token plan) after testing showed even small slide tweaks forced Claude to
+                                    rebuild the entire deck multiple times.</li>
+                                <li>Reduced multi-workbook data mapping from ~3–4 hours to 30–60 minutes on same-day
+                                    deadlines by building reusable multi-sheet <strong>Excel</strong> lookup formulas
+                                    with <strong>Microsoft Copilot</strong> that passed client spot-checks.</li>
+                                <li>Initiated and prototyped an <strong>AI</strong>-searchable intern onboarding app
+                                    matching past intern and coach tips to active tasks, using spec-first
+                                    <strong>Claude</strong> engineering with <a
+                                        href="https://github.com/mattpocock/skills" target="_blank"
+                                        rel="noopener noreferrer">mattpocock/skills</a> (<code>/to-spec</code>,
+                                    <code>/grill-me</code>) and refining the design from associate feedback.
+                                </li>
+                                <li>Verified initial work with clients before completing tasks, and remained coachable
+                                    by aligning with a mentor's UI vision quickly and staying on path delivering
+                                    high-quality work.</li>
+                                <li>Used <strong>Obsidian</strong> to build a local task and coffee-chat relationship
+                                    system for managing deadlines and practitioner advice, and set it up for coworkers
+                                    interested in my system.</li>
+                            </ul>
+                        </div>
+
+                        <div class="tag-strip">
+                            <span class="skill-chip">Python</span>
+                            <span class="skill-chip">Tkinter</span>
+                            <span class="skill-chip">python-pptx</span>
+                            <span class="skill-chip">JSON</span>
+                            <span class="skill-chip">Regex</span>
+                            <span class="skill-chip">Microsoft Copilot</span>
+                            <span class="skill-chip">Claude Code</span>
+                            <span class="skill-chip">Git Worktrees</span>
+                            <span class="skill-chip">Bash</span>
+                            <span class="skill-chip">React</span>
+                            <span class="skill-chip">HTML/CSS</span>
+                            <span class="skill-chip">Excel</span>
+                            <span class="skill-chip">Git</span>
+                            <span class="skill-chip">Obsidian</span>
+                            <span class="skill-chip">UI/UX Design</span>
+                            <span class="skill-chip">Technical Communication</span>
+                        </div>
+                    </article>
+
+                    <article id="rollingcards-card" class="pin-frame experience-card">
+                        <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                        <div class="card-header">
+                            <h3 class="card-title"><span class="coord-prefix">02 //</span>Rollingcards</h3>
+                            <p class="card-role">Technical Co-Founder</p>
+                            <p class="experience-date">Montreal, QC | November 2026 – Present</p>
+                            <div class="highlight-badges">
+                                <span class="gold-badge">5 Digitized Card Games</span>
+                                <span class="gold-badge">Stripe &amp; QR Ticketing</span>
+                            </div>
+                        </div>
+
+                        <div class="media-panel">
+                            <img src="rollingcards-experience.jpg" alt="Rollingcards Online Version Card Games"
+                                width="1024" height="478" class="media-img">
+                        </div>
+
+                        <div class="card-body">
+                            <ul class="bullet-list">
+                                <li>Built and deployed 5 bilingual web apps under <a href="https://www.rollingcards.ca/"
+                                        target="_blank" rel="noopener noreferrer">rollingcards.ca</a>: a
+                                    <strong>React</strong>/<strong>Vite</strong> storefront and 4 live card games using
+                                    <strong>Supabase Realtime</strong> multiplayer lobbies,
+                                    <strong>Three.js</strong> WebGL animations, or plain <strong>HTML/CSS/JS</strong>
+                                    depending on what each game needed.
+                                </li>
+                                <li>Built custom <strong>Stripe Checkout</strong>, <strong>PDF/QR</strong> ticketing,
+                                    and mobile door check-in on <strong>Supabase PostgreSQL</strong> with 30-minute
+                                    ticket holds, retry-safe webhook handling, and refund voiding so seats cannot be
+                                    oversold or double-scanned. Verified with a live $1 test event.</li>
+                                <li>Fixed mobile host views and mobile back-button handling the same night a bar
+                                    playtest with ~10 friends broke phone QR layouts and wiped lobbies in mobile Chrome.
+                                    Also split desktop modal and mobile new-tab PDF views after a mobile production
+                                    break.
+                                </li>
+                                <li>Turned my co-founder's hand-drawn <strong>SVG</strong> brand boards and written game
+                                    rules into tabletop UIs, using <code>/grill-me</code> spec checks and
+                                    <strong>HTML</strong> layout variants before coding. Built an offline Demo Mode with
+                                    mock players to verify every game phase solo.
+                                </li>
+                                <li>Built an authenticated <code>/admin</code> and mobile QR <code>/scan</code> staff
+                                    portal, wired <strong>Zoho SMTP</strong> ticket delivery with rate-limit
+                                    protection, and automated deploys with <strong>GitHub Actions</strong>.</li>
+                                <li>Built a 60 FPS <strong>Playwright</strong> and <strong>Remotion</strong> script to
+                                    render Instagram Reel promos directly from the live game UI.</li>
+                            </ul>
+
+                            <div class="action-group">
+                                <a href="https://www.rollingcards.ca/" class="action-btn" target="_blank"
+                                    rel="noopener noreferrer">Visit Rollingcards</a>
+                            </div>
+                        </div>
+
+                        <div class="tag-strip">
+                            <span class="skill-chip">JavaScript</span>
+                            <span class="skill-chip">TypeScript</span>
+                            <span class="skill-chip">React</span>
+                            <span class="skill-chip">Vite</span>
+                            <span class="skill-chip">Three.js</span>
+                            <span class="skill-chip">PostgreSQL</span>
+                            <span class="skill-chip">Supabase</span>
+                            <span class="skill-chip">Stripe API</span>
+                            <span class="skill-chip">Vercel Serverless</span>
+                            <span class="skill-chip">Node.js</span>
+                            <span class="skill-chip">Playwright</span>
+                            <span class="skill-chip">Remotion</span>
+                            <span class="skill-chip">GitHub Actions</span>
+                            <span class="skill-chip">Bilingual i18n</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-stack">
+                    <article class="pin-frame experience-card">
+                        <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                        <div class="card-main-split">
+                            <div class="card-body">
+                                <div class="card-header">
+                                    <h3 class="card-title"><span class="coord-prefix">03 //</span>Nergica</h3>
+                                    <p class="card-role">Data Analyst Internship</p>
+                                    <p class="experience-date">Gaspé, QC | September 2022 – May 2023</p>
+                                </div>
+                                <ul class="bullet-list">
+                                    <li>Translated structured text code from PLC systems into detailed flowcharts using
+                                        Microsoft Visio</li>
+                                    <li>Developed Python scripts to process data from large CSV datasets (2-3 GBs) for
+                                        solar/diesel/battery hybrid systems using Pandas.</li>
+                                    <li>Used HDFs file to handle large amounts of data</li>
+                                    <li>Database tasks included cleaning and sorting, computing interval-based
+                                        statistical metrics, and identifying and filling missing timestamps with
+                                        placeholder values.</li>
+                                    <li>
+                                        <button type="button" class="evidence-trigger"
+                                            data-preview-src="nergicaexample.png"
+                                            data-preview-alt="Data visualizations for Nergica">
+                                            <span>Created data visualizations using Matplotlib and Plotly based on
+                                                requirements for client reports.</span>
+                                            <svg class="evidence-icon" viewBox="0 0 16 16" aria-hidden="true">
+                                                <rect x="2" y="3" width="12" height="10" rx="1" />
+                                                <path d="M5 10l2-2 2 2 3-3" />
+                                            </svg>
+                                        </button>
+                                    </li>
+                                    <li>Managed multiple simultaneous projects in a predominantly French-speaking
+                                        technical environment</li>
+                                    <li>Worked with other engineers</li>
+                                </ul>
+                            </div>
+
+                            <div class="media-panel">
+                                <img src="nergicaphoto.png" alt="Nergica Logo" width="1536" height="864"
+                                    class="media-img" loading="lazy">
+                            </div>
+                        </div>
+
+                        <div class="tag-strip">
+                            <span class="skill-chip">Python</span>
+                            <span class="skill-chip">Data Analysis</span>
+                            <span class="skill-chip">Data Visualization</span>
+                            <span class="skill-chip">Pandas</span>
+                            <span class="skill-chip">Matplotlib</span>
+                            <span class="skill-chip">Plotly</span>
+                            <span class="skill-chip">Microsoft Visio</span>
+                            <span class="skill-chip">Technical Communication</span>
+                            <span class="skill-chip">Excel</span>
+                            <span class="skill-chip">French</span>
+                        </div>
+                    </article>
+
+                    <article class="pin-frame experience-card">
+                        <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                        <div class="card-main-split">
+                            <div class="card-body">
+                                <div class="card-header">
+                                    <h3 class="card-title"><span class="coord-prefix">04 //</span>Polytechnique Montréal
+                                        University Club</h3>
+                                    <p class="card-role">PolyAI Vice President Operations</p>
+                                    <p class="experience-date">July 2024 – Present</p>
+                                </div>
+                                <ul class="bullet-list">
+                                    <li>Created a check-in app for 200+ members at a Hackathon in under a week (<a
+                                            href="http://codeml.ca/" target="_blank"
+                                            rel="noopener noreferrer">CodeML</a>)
+                                        <a href="#hackathon-checkin-app-project" class="action-btn--inline">View
+                                            Project</a>
+                                    </li>
+                                    <li>Weekly French update meeting with the team</li>
+                                    <li>Set up ClickUp organization to streamline workflows between club's departments
+                                    </li>
+                                    <li>Created automations using n8n to extend ClickUp's functionality</li>
+                                    <li>Created Discord servers for a workshop and Hackathon</li>
+                                    <li>Organized club members in a SQL database to streamline automations</li>
+                                </ul>
+                                <div class="action-group">
+                                    <a href="https://polyai.ca/" class="action-btn" target="_blank"
+                                        rel="noopener noreferrer">Visit Club Website</a>
+                                </div>
+                            </div>
+
+                            <div class="media-panel">
+                                <img src="polyai.JPG" alt="PolyAI Logo" width="1560" height="876" class="media-img"
+                                    loading="lazy">
+                            </div>
+                        </div>
+
+                        <div class="tag-strip">
+                            <span class="skill-chip">ClickUp</span>
+                            <span class="skill-chip">Technical Communication</span>
+                            <span class="skill-chip">Systems Optimization</span>
+                            <span class="skill-chip">Time-Sensitive Coordination</span>
+                            <span class="skill-chip">French</span>
+                        </div>
+                    </article>
+
+                    <article class="pin-frame experience-card">
+                        <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                        <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                        <div class="card-main-split">
+                            <div class="card-body">
+                                <div class="card-header">
+                                    <h3 class="card-title"><span class="coord-prefix">05 //</span>Share the Warmth</h3>
+                                    <p class="card-role">Charity Volunteer</p>
+                                    <p class="experience-date">February 2026</p>
+                                </div>
+                                <ul class="bullet-list">
+                                    <li>Volunteered at a <a href="https://qrco.de/bgVfLy" target="_blank"
+                                            rel="noopener noreferrer">Share the Warmth</a> event.</li>
+                                    <li>Helped the chef in the kitchen prepare meals.</li>
+                                    <li>Worked with a team of dedicated volunteers.</li>
+                                    <li>Cooked for a free community dinner for the less fortunate.</li>
+                                    <li>Contributed to the charity's mission.</li>
+                                    <li>Was fun to work with.</li>
+                                </ul>
+                            </div>
+
+                            <div class="media-panel">
+                                <img src="charity.jpg" alt="Share the Warmth Volunteering" width="921" height="929"
+                                    class="media-img" loading="lazy">
+                            </div>
+                        </div>
+
+                        <div class="tag-strip">
+                            <span class="skill-chip">Teamwork</span>
+                            <span class="skill-chip">Community Service</span>
+                            <span class="skill-chip">Collaboration</span>
+                            <span class="skill-chip">Cooking</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <section id="bio" class="pin-frame bio-panel" aria-labelledby="heading-bio">
+            <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+            <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+            <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+            <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+            <h2 id="heading-bio" class="bio-heading"><span class="coord-prefix">//</span>Adaptability &amp; Background
+            </h2>
+            <div class="bio-panel-grid">
+                <div>
+                    <ul class="bullet-list">
+                        <li>When I entered university, my goal was simple: get high grades. So I spent the first two
+                            years learning how to learn. Work smarter, not harder.</li>
+                        <li>Like many students, my peers and I had to apply to hundreds of jobs. To automate the
+                            process, I built a solution: <a href="#coverforge-project">CoverForge</a>, a product where
+                            AI meets a Google Sheets job tracker.</li>
+                        <li>I had to create a <a href="#hackathon-checkin-app-project">check-in app</a> for a hackathon
+                            event. I learned n8n and built it successfully in one week.</li>
+                    </ul>
+                </div>
+                <div>
+                    <p>For my background, I grew up in a small coastal town near the ocean called Chandler (near Gaspé
+                        Peninsula), where my love for nature and mindfulness originated. Three years ago, I moved to
+                        Montreal for university, and quickly embraced the energy of a new city by meeting people and
+                        exploring opportunities. I enjoy hiking, producing music, and exploring the city.</p>
+                    <p>If you’re building something interesting, tackling a tough problem, or see an opportunity to
+                        collaborate, <a href="#contact">let’s connect</a> 😉</p>
+                </div>
             </div>
         </section>
 
-        <!-- New Marquee Section -->
-        <section class="marquee-section">
-            <div class="marquee-content">
-                <!-- Duplicate this group for seamless looping -->
-                <div class="marquee-item-group">
-                    <span>A* Algorithm</span>
-                    <span>AI</span>
-                    <span>Algorithm Design</span>
-                    <span>Algorithm Tuning</span>
-                    <span>Applying Feedback</span>
-                    <span>AppScript</span>
-                    <span>ChatGPT APIs</span>
-                    <span>Cleaning Data</span>
-                    <span>ClickUp</span>
-                    <span>Collaboration</span>
-                    <span>Community Service</span>
-                    <span>Cooking</span>
-                    <span>Data Analysis</span>
-                    <span>Data Visualization</span>
-                    <span>DAX</span>
-                    <span>Electron</span>
-                    <span>ETL</span>
-                    <span>Excel</span>
-                    <span>Figma</span>
-                    <span>Flowcharts</span>
-                    <span>French</span>
-                    <span>GitHub</span>
-                    <span>Google APIs</span>
-                    <span>Google Sheets</span>
-                    <span>HTML/CSS</span>
-                    <span>JavaScript</span>
-                    <span>Matplotlib</span>
-                    <span>Microsoft Visio</span>
-                    <span>n8n</span>
-                    <span>Obsidian</span>
-                    <span>OOP</span>
-                    <span>Pandas</span>
-                    <span>Performance Benchmarking</span>
-                    <span>Plotly</span>
-                    <span>Power BI</span>
-                    <span>Project Management</span>
-                    <span>Python</span>
-                    <span>SaaS</span>
-                    <span>Solution Architecture</span>
-                    <span>SQL</span>
-                    <span>SQLite</span>
-                    <span>SupaBase</span>
-                    <span>Systems Optimization</span>
-                    <span>Table Modeling</span>
-                    <span>Teamwork</span>
-                    <span>Technical Communication</span>
-                    <span>Technical Documentation</span>
-                    <span>Time-Sensitive Coordination</span>
-                    <span>User Experience</span>
-                    <span>Version Control</span>
-                    <span>Webhooks</span>
-                    <span>Workflow Automation</span>
-                </div>
-                <!-- Duplicate content starts here -->
-                <div class="marquee-item-group">
-                    <span>A* Algorithm</span>
-                    <span>AI</span>
-                    <span>Algorithm Design</span>
-                    <span>Algorithm Tuning</span>
-                    <span>Applying Feedback</span>
-                    <span>AppScript</span>
-                    <span>ChatGPT APIs</span>
-                    <span>Cleaning Data</span>
-                    <span>ClickUp</span>
-                    <span>Collaboration</span>
-                    <span>Community Service</span>
-                    <span>Cooking</span>
-                    <span>Data Analysis</span>
-                    <span>Data Visualization</span>
-                    <span>DAX</span>
-                    <span>Electron</span>
-                    <span>ETL</span>
-                    <span>Excel</span>
-                    <span>Figma</span>
-                    <span>Flowcharts</span>
-                    <span>French</span>
-                    <span>GitHub</span>
-                    <span>Google APIs</span>
-                    <span>Google Sheets</span>
-                    <span>HTML/CSS</span>
-                    <span>JavaScript</span>
-                    <span>Matplotlib</span>
-                    <span>Microsoft Visio</span>
-                    <span>n8n</span>
-                    <span>Obsidian</span>
-                    <span>OOP</span>
-                    <span>Pandas</span>
-                    <span>Performance Benchmarking</span>
-                    <span>Plotly</span>
-                    <span>Power BI</span>
-                    <span>Project Management</span>
-                    <span>Python</span>
-                    <span>SaaS</span>
-                    <span>Solution Architecture</span>
-                    <span>SQL</span>
-                    <span>SQLite</span>
-                    <span>SupaBase</span>
-                    <span>Systems Optimization</span>
-                    <span>Table Modeling</span>
-                    <span>Teamwork</span>
-                    <span>Technical Communication</span>
-                    <span>Technical Documentation</span>
-                    <span>Time-Sensitive Coordination</span>
-                    <span>User Experience</span>
-                    <span>Version Control</span>
-                    <span>Webhooks</span>
-                    <span>Workflow Automation</span>
-                </div>
+        <section id="skills-matrix" class="pin-frame skills-band" aria-labelledby="heading-skills">
+            <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+            <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+            <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+            <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+            <div class="skills-band-header">
+                <h2 id="heading-skills" class="skills-band-title"><span class="coord-prefix">//</span>Technical Skills
+                    &amp;
+                    Tools</h2>
+            </div>
+
+            <div class="skills-band-list">
+                <span class="skill-chip">A* Algorithm</span>
+                <span class="skill-chip">AI</span>
+                <span class="skill-chip">Algorithm Design</span>
+                <span class="skill-chip">Algorithm Tuning</span>
+                <span class="skill-chip">Applying Feedback</span>
+                <span class="skill-chip">AppScript</span>
+                <span class="skill-chip">Bash</span>
+                <span class="skill-chip">Bilingual i18n</span>
+                <span class="skill-chip">ChatGPT APIs</span>
+                <span class="skill-chip">Claude Code</span>
+                <span class="skill-chip">Cleaning Data</span>
+                <span class="skill-chip">ClickUp</span>
+                <span class="skill-chip">Collaboration</span>
+                <span class="skill-chip">Community Service</span>
+                <span class="skill-chip">Cooking</span>
+                <span class="skill-chip">Data Analysis</span>
+                <span class="skill-chip">Data Visualization</span>
+                <span class="skill-chip">DAX</span>
+                <span class="skill-chip">Electron</span>
+                <span class="skill-chip">ETL</span>
+                <span class="skill-chip">Excel</span>
+                <span class="skill-chip">Figma</span>
+                <span class="skill-chip">Flowcharts</span>
+                <span class="skill-chip">French</span>
+                <span class="skill-chip">Git</span>
+                <span class="skill-chip">GitHub Actions</span>
+                <span class="skill-chip">Git Worktrees</span>
+                <span class="skill-chip">Google APIs</span>
+                <span class="skill-chip">Google Sheets</span>
+                <span class="skill-chip">HTML/CSS</span>
+                <span class="skill-chip">JavaScript</span>
+                <span class="skill-chip">JSON</span>
+                <span class="skill-chip">Matplotlib</span>
+                <span class="skill-chip">Microsoft Copilot</span>
+                <span class="skill-chip">Microsoft Visio</span>
+                <span class="skill-chip">n8n</span>
+                <span class="skill-chip">Node.js</span>
+                <span class="skill-chip">Obsidian</span>
+                <span class="skill-chip">OOP</span>
+                <span class="skill-chip">Pandas</span>
+                <span class="skill-chip">Performance Benchmarking</span>
+                <span class="skill-chip">Playwright</span>
+                <span class="skill-chip">Plotly</span>
+                <span class="skill-chip">PostgreSQL</span>
+                <span class="skill-chip">Power BI</span>
+                <span class="skill-chip">Project Management</span>
+                <span class="skill-chip">Python</span>
+                <span class="skill-chip">python-pptx</span>
+                <span class="skill-chip">React</span>
+                <span class="skill-chip">Regex</span>
+                <span class="skill-chip">Remotion</span>
+                <span class="skill-chip">SaaS</span>
+                <span class="skill-chip">Solution Architecture</span>
+                <span class="skill-chip">SQL</span>
+                <span class="skill-chip">SQLite</span>
+                <span class="skill-chip">Stripe API</span>
+                <span class="skill-chip">Supabase</span>
+                <span class="skill-chip">Systems Optimization</span>
+                <span class="skill-chip">Table Modeling</span>
+                <span class="skill-chip">Teamwork</span>
+                <span class="skill-chip">Technical Communication</span>
+                <span class="skill-chip">Technical Documentation</span>
+                <span class="skill-chip">Three.js</span>
+                <span class="skill-chip">Time-Sensitive Coordination</span>
+                <span class="skill-chip">Tkinter</span>
+                <span class="skill-chip">TypeScript</span>
+                <span class="skill-chip">UI/UX Design</span>
+                <span class="skill-chip">User Experience</span>
+                <span class="skill-chip">Vercel Serverless</span>
+                <span class="skill-chip">Version Control</span>
+                <span class="skill-chip">Vite</span>
+                <span class="skill-chip">Webhooks</span>
+                <span class="skill-chip">Workflow Automation</span>
             </div>
         </section>
-        <!-- End New Marquee Section -->
 
-        <h2 class="section-title-outside-grid">Education</h2>
-        <section id="education" class="content-section grid-section">
-            <div class="grid-item">
-                <div class="grid-image-container">
-                    <!-- Replace 'path/to/concordia-logo.jpg' with the actual path to your Concordia University logo/image -->
-                    <img src="concordiaimage.jpg" alt="Concordia University Logo" class="grid-item-img"
-                        id="concordia-main-img">
-                </div>
-                <div class="grid-text-content">
-                    <h3>Bachelor of Computer Engineering (3rd Year)</h3>
-                    <h4>Concordia University</h4>
-                    <p class="experience-date">Montreal, QC | 2023 – 2027 (Expected)</p>
-                    <ul>
-                        <li>Learned how to work and communicate with other engineers</li>
-                        <li>
-                            <span class="hover-trigger">
-                                Won Third Place Award for Autonomous Hovercraft Design
-                                <div class="hover-popup">
-                                    <a href="hovercraft-award-photo.jpg" target="_blank"
-                                        title="Click to view full image"><img src="hovercraft-award-photo.jpg"
-                                            alt="Autonomous Hovercraft Design Award" class="popup-img"></a>
-                                </div>
-                            </span>
-                        </li>
-                        <li>Learned how to learn information efficiently, participated in the <a
-                                href="https://www.icanstudy.com/" target="_blank"
-                                rel="noopener noreferrer">iCanStudy</a> program for 2 years</li>
-                        <li>Developed strong time management and discipline skills.
-                            <span class="hover-trigger">
-                                Photo of my Google Calendar.
-                                <div class="hover-popup">
-                                    <a href="calendar_example.png" target="_blank" title="Click to view full image"><img
-                                            src="calendar_example.png" alt="Google Calendar Example"
-                                            class="popup-img"></a>
-                                </div>
-                            </span>
-                        </li>
-                        <li>
-                            Relevant Coursework:
-                            <ul class="course-list">
+        <section id="education" class="section-block" data-nav-section="education" aria-labelledby="heading-education">
+            <h2 id="heading-education" class="section-heading">
+                <span class="coord-prefix">02 //</span>Education
+            </h2>
+
+            <div class="section-stack">
+                <article class="pin-frame experience-card">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="card-main-split">
+                        <div class="card-body">
+                            <div class="card-header">
+                                <h3 class="card-title">Bachelor of Computer Engineering (3rd Year)</h3>
+                                <p class="card-role">Concordia University</p>
+                                <p class="experience-date">Montreal, QC | 2023 – 2027 (Expected)</p>
+                            </div>
+
+                            <ul class="bullet-list">
+                                <li>Learned how to work and communicate with other engineers</li>
                                 <li>
-                                    <details class="skills-details" open>
-                                        <summary><span>Data Structures & Algorithms: <strong>A</strong></span></summary>
-                                        <ul>
-                                            <li>Algorithm complexity, lists, stacks, queues, and trees</li>
-                                            <li>Hashing and sorting</li>
-                                            <li>Greedy algorithms, divide and conquer, recursion, backtracking</li>
-                                        </ul>
-                                    </details>
+                                    <button type="button" class="evidence-trigger"
+                                        data-preview-src="hovercraft-award-photo.jpg"
+                                        data-preview-alt="Autonomous Hovercraft Design Award">
+                                        <span>Won Third Place Award for Autonomous Hovercraft Design</span>
+                                        <svg class="evidence-icon" viewBox="0 0 16 16" aria-hidden="true">
+                                            <rect x="2" y="3" width="12" height="10" rx="1" />
+                                            <path d="M5 10l2-2 2 2 3-3" />
+                                        </svg>
+                                    </button>
                                 </li>
-                                <li>
-                                    <details class="skills-details">
-                                        <summary><span>Basic Circuit Analysis: <strong>A-</strong></span></summary>
-                                        <ul>
-                                            <li>Ohm's Law, KVL, KCL, Thevenin's & Norton's Theorems</li>
-                                            <li>Ideal operational amplifier circuits</li>
-                                            <li>Transient response of RLC circuits & steady-state AC analysis</li>
-                                        </ul>
-                                    </details>
-                                </li>
-                                <li>
-                                    <details class="skills-details">
-                                        <summary><span>Applied Advanced Calculus: <strong>A-</strong></span></summary>
-                                        <ul>
-                                            <li>Multivariable functions, partial derivatives, gradients</li>
-                                            <li>Double/triple integrals in various coordinate systems</li>
-                                            <li>Vector calculus: divergence, curl, line/surface integrals, Stokes'
-                                                theorem</li>
-                                        </ul>
-                                    </details>
-                                </li>
-                                <li>
-                                    <details class="skills-details">
-                                        <summary><span>C++ Programming Methodology I: <strong>B+</strong></span>
-                                        </summary>
-                                        <ul>
-                                            <li>Fundamentals: flow control, loops, recursion, pointers, lambda
-                                                expressions</li>
-                                            <li>Basic OOP: user-defined classes, objects, UML diagrams</li>
-                                            <li>Data Structures: arrays, vectors, sorting, searching</li>
-                                        </ul>
-                                    </details>
-                                </li>
-                                <li>
-                                    <details class="skills-details">
-                                        <summary><span>C++ Programming Methodology II: <strong>B+</strong></span>
-                                        </summary>
-                                        <ul>
-                                            <li>Advanced OOP: inheritance, polymorphism, virtual functions</li>
-                                            <li>Advanced C++ Features: operator overloading, templates, exception
-                                                handling</li>
-                                            <li>I/O and STL: file streams, sequence containers, STL algorithms</li>
-                                        </ul>
-                                    </details>
-                                </li>
-                                <li>
-                                    <details class="skills-details">
-                                        <summary><span>Probability and Statistics: <strong>B+</strong></span></summary>
-                                        <ul>
-                                            <li>Axioms of probability, conditional probability, Bayes theorem</li>
-                                            <li>Discrete and continuous probability density functions</li>
-                                            <li>Statistics sampling distributions & hypothesis testing</li>
-                                        </ul>
-                                    </details>
-                                </li>
-                                <li>
-                                    <details class="skills-details">
-                                        <summary><span>Fundamentals of Control Systems: <strong>B+</strong></span>
-                                        </summary>
-                                        <ul>
-                                            <li>Performance and stability of linear feedback control systems</li>
-                                            <li>Root-locus and frequency response methods</li>
-                                            <li>Design and compensation of feedback control systems</li>
-                                        </ul>
-                                    </details>
-                                </li>
-                                <li>
-                                    <details class="skills-details">
-                                        <summary><span>Continuous-Time Signals & Systems: <strong>B</strong></span>
-                                        </summary>
-                                        <ul>
-                                            <li>Linear time-invariant (LTI) systems & differential equations</li>
-                                            <li>Fourier series, Fourier transform, Laplace transform</li>
-                                            <li>Transfer functions & block diagram representation in MATLAB</li>
-                                        </ul>
-                                    </details>
-                                </li>
-                                <li>
-                                    <details class="skills-details">
-                                        <summary><span>Microprocessor Based Systems: <strong>B</strong></span></summary>
-                                        <ul>
-                                            <li>Microprocessor architecture, instruction sets, memory interfacing</li>
-                                            <li>GPIOs for peripherals: LEDs, switches, timers, LCDs, sensors</li>
-                                            <li>Serial communication protocols & Direct Memory Access (DMA)</li>
-                                        </ul>
-                                    </details>
+                                <li>Learned how to learn information efficiently, participated in the <a
+                                        href="https://www.icanstudy.com/" target="_blank"
+                                        rel="noopener noreferrer">iCanStudy</a> program for 2 years</li>
+                                <li>Developed strong time management and discipline skills.
+                                    <button type="button" class="evidence-trigger"
+                                        data-preview-src="calendar_example.png"
+                                        data-preview-alt="Google Calendar Example">
+                                        <span>Photo of my Google Calendar.</span>
+                                        <svg class="evidence-icon" viewBox="0 0 16 16" aria-hidden="true">
+                                            <rect x="2" y="3" width="12" height="10" rx="1" />
+                                            <path d="M5 10l2-2 2 2 3-3" />
+                                        </svg>
+                                    </button>
                                 </li>
                             </ul>
-                    </ul>
-                </div>
-            </div>
-            <div class="grid-item">
-                <div class="grid-image-container">
-                    <!-- Replace 'path/to/cegep-logo.jpg' with the actual path to your Cégep de la Gaspésie et des Îles logo/image -->
-                    <img src="gaspephoto.png" alt="Cégep de la Gaspésie et des Îles Logo" class="grid-item-img">
-                </div>
-                <div class="grid-text-content">
-                    <h3>Diplôme d'études collégiales in Natural Sciences</h3>
-                    <h4>Cégep de la Gaspésie et des Îles</h4>
-                    <p class="experience-date">Gaspé, QC | 2020 – 2023</p>
-                    <ul>
-                        <li>
-                            <span class="hover-trigger">
-                                Effort and Determination in Mathematics Award (2023)
-                                <div class="hover-popup">
-                                    <a href="mathreward.jpg" target="_blank" title="Click to view full image"><img
-                                            src="mathreward.jpg" alt="Effort and Determination in Mathematics Award"
-                                            class="popup-img"></a>
-                                </div>
-                            </span>
-                        </li>
-                        <li><a href="https://cegepgim.ca/actualites/le-campus-de-gaspe-celebre-ses-130-finissants-et-finissantes-lors-de-son-gala-annuel/"
-                                target="_blank" rel="noopener noreferrer">$500 Research Bursary from Nergica</a></li>
-                        <li>
-                            <a href="https://www.youtube.com/watch?v=JwgihdtXuXc&pp=ygUNZ2FzcGUgY29sbGVnZQ%3D%3D"
-                                target="_blank" rel="noopener noreferrer">Interviewed for the introduction video for the
-                                Natural Science program</a>
-                        </li>
-                        <li><a href="https://cegepgim.ca/actualites/le-campus-de-gaspe-celebre-ses-130-finissants-et-finissantes-lors-de-son-gala-annuel/"
-                                target="_blank" rel="noopener noreferrer">$300 Bursary General Education from Fonds
-                                Georges Smith</a></li>
-                    </ul>
-                </div>
+
+                            <div>
+                                <h4 class="coursework-heading">Relevant Coursework</h4>
+                                <ul class="course-list">
+                                    <li>
+                                        <details class="skills-details" open>
+                                            <summary><span>Data Structures &amp; Algorithms: <strong>A</strong></span>
+                                            </summary>
+                                            <ul>
+                                                <li>Algorithm complexity, lists, stacks, queues, and trees</li>
+                                                <li>Hashing and sorting</li>
+                                                <li>Greedy algorithms, divide and conquer, recursion, backtracking</li>
+                                            </ul>
+                                        </details>
+                                    </li>
+                                    <li>
+                                        <details class="skills-details">
+                                            <summary><span>Basic Circuit Analysis: <strong>A-</strong></span></summary>
+                                            <ul>
+                                                <li>Ohm's Law, KVL, KCL, Thevenin's &amp; Norton's Theorems</li>
+                                                <li>Ideal operational amplifier circuits</li>
+                                                <li>Transient response of RLC circuits &amp; steady-state AC analysis
+                                                </li>
+                                            </ul>
+                                        </details>
+                                    </li>
+                                    <li>
+                                        <details class="skills-details">
+                                            <summary><span>Applied Advanced Calculus: <strong>A-</strong></span>
+                                            </summary>
+                                            <ul>
+                                                <li>Multivariable functions, partial derivatives, gradients</li>
+                                                <li>Double/triple integrals in various coordinate systems</li>
+                                                <li>Vector calculus: divergence, curl, line/surface integrals, Stokes'
+                                                    theorem</li>
+                                            </ul>
+                                        </details>
+                                    </li>
+                                    <li>
+                                        <details class="skills-details">
+                                            <summary><span>C++ Programming Methodology I: <strong>B+</strong></span>
+                                            </summary>
+                                            <ul>
+                                                <li>Fundamentals: flow control, loops, recursion, pointers, lambda
+                                                    expressions</li>
+                                                <li>Basic OOP: user-defined classes, objects, UML diagrams</li>
+                                                <li>Data Structures: arrays, vectors, sorting, searching</li>
+                                            </ul>
+                                        </details>
+                                    </li>
+                                    <li>
+                                        <details class="skills-details">
+                                            <summary><span>C++ Programming Methodology II: <strong>B+</strong></span>
+                                            </summary>
+                                            <ul>
+                                                <li>Advanced OOP: inheritance, polymorphism, virtual functions</li>
+                                                <li>Advanced C++ Features: operator overloading, templates, exception
+                                                    handling</li>
+                                                <li>I/O and STL: file streams, sequence containers, STL algorithms</li>
+                                            </ul>
+                                        </details>
+                                    </li>
+                                    <li>
+                                        <details class="skills-details">
+                                            <summary><span>Probability and Statistics: <strong>B+</strong></span>
+                                            </summary>
+                                            <ul>
+                                                <li>Axioms of probability, conditional probability, Bayes theorem</li>
+                                                <li>Discrete and continuous probability density functions</li>
+                                                <li>Statistics sampling distributions &amp; hypothesis testing</li>
+                                            </ul>
+                                        </details>
+                                    </li>
+                                    <li>
+                                        <details class="skills-details">
+                                            <summary><span>Fundamentals of Control Systems: <strong>B+</strong></span>
+                                            </summary>
+                                            <ul>
+                                                <li>Performance and stability of linear feedback control systems</li>
+                                                <li>Root-locus and frequency response methods</li>
+                                                <li>Design and compensation of feedback control systems</li>
+                                            </ul>
+                                        </details>
+                                    </li>
+                                    <li>
+                                        <details class="skills-details">
+                                            <summary><span>Continuous-Time Signals &amp; Systems:
+                                                    <strong>B</strong></span></summary>
+                                            <ul>
+                                                <li>Linear time-invariant (LTI) systems &amp; differential equations
+                                                </li>
+                                                <li>Fourier series, Fourier transform, Laplace transform</li>
+                                                <li>Transfer functions &amp; block diagram representation in MATLAB</li>
+                                            </ul>
+                                        </details>
+                                    </li>
+                                    <li>
+                                        <details class="skills-details">
+                                            <summary><span>Microprocessor Based Systems: <strong>B</strong></span>
+                                            </summary>
+                                            <ul>
+                                                <li>Microprocessor architecture, instruction sets, memory interfacing
+                                                </li>
+                                                <li>GPIOs for peripherals: LEDs, switches, timers, LCDs, sensors</li>
+                                                <li>Serial communication protocols &amp; Direct Memory Access (DMA)</li>
+                                            </ul>
+                                        </details>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="media-panel">
+                            <img src="concordiaimage.jpg" alt="Concordia University Logo" width="1280" height="1396"
+                                class="media-img media-img--cover" loading="lazy">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pin-frame experience-card">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="card-main-split">
+                        <div class="card-body">
+                            <div class="card-header">
+                                <h3 class="card-title">Diplôme d'études collégiales in Natural Sciences</h3>
+                                <p class="card-role">Cégep de la Gaspésie et des Îles</p>
+                                <p class="experience-date">Gaspé, QC | 2020 – 2023</p>
+                            </div>
+                            <ul class="bullet-list">
+                                <li>
+                                    <button type="button" class="evidence-trigger" data-preview-src="mathreward.jpg"
+                                        data-preview-alt="Effort and Determination in Mathematics Award">
+                                        <span>Effort and Determination in Mathematics Award (2023)</span>
+                                        <svg class="evidence-icon" viewBox="0 0 16 16" aria-hidden="true">
+                                            <rect x="2" y="3" width="12" height="10" rx="1" />
+                                            <path d="M5 10l2-2 2 2 3-3" />
+                                        </svg>
+                                    </button>
+                                </li>
+                                <li><a href="https://cegepgim.ca/actualites/le-campus-de-gaspe-celebre-ses-130-finissants-et-finissantes-lors-de-son-gala-annuel/"
+                                        target="_blank" rel="noopener noreferrer">$500 Research Bursary from Nergica</a>
+                                </li>
+                                <li><a href="https://www.youtube.com/watch?v=JwgihdtXuXc&pp=ygUNZ2FzcGUgY29sbGVnZQ%3D%3D"
+                                        target="_blank" rel="noopener noreferrer">Interviewed for the introduction video
+                                        for the Natural Science program</a></li>
+                                <li><a href="https://cegepgim.ca/actualites/le-campus-de-gaspe-celebre-ses-130-finissants-et-finissantes-lors-de-son-gala-annuel/"
+                                        target="_blank" rel="noopener noreferrer">$300 Bursary General Education from
+                                        Fonds Georges Smith</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="media-panel">
+                            <img src="gaspephoto.png" alt="Cégep de la Gaspésie et des Îles Logo" width="1536"
+                                height="864" class="media-img" loading="lazy">
+                        </div>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <h2 class="section-title-outside-grid">Experience</h2>
-        <section id="experience" class="content-section grid-section">
-            <div class="grid-item experience-item">
-                <div class="grid-item-main-content">
-                    <div class="grid-image-container">
-                        <img src="pwc-experience.jpg" alt="Alexander Roberge at PwC Canada" class="grid-item-img">
-                    </div>
-                    <div class="grid-text-content">
-                        <h3>Cloud, Data, & AI Contractor Internship</h3>
-                        <h4>PwC Canada</h4>
-                        <p class="experience-date">Montreal, QC | May 2026 – December 2026</p>
-                        <ul>
-                            <li>Cut manual PowerPoint reporting from 10–15 minutes to ~1 minute per deck with a local
-                                <strong>Python</strong> GUI (<strong>Tkinter</strong>, <strong>python-pptx</strong>,
-                                <strong>JSON</strong>, <strong>Regex</strong>) and <strong>Microsoft Copilot</strong>,
-                                built in 2 days when client security blocked external LLM APIs.
-                            </li>
-                            <li>Delivered a full login and dashboard UI redesign in ~15 hours by prototyping in plain
-                                <strong>HTML</strong> before <strong>React</strong> and writing a <strong>Bash</strong>
-                                and <strong>Git worktree</strong> script to run 3 parallel <strong>Claude AI</strong>
-                                agents in separate <strong>VS Code</strong> windows.
-                            </li>
-                            <li>Improved the node visualizer's user experience on a 4-person team by adding node
-                                pinning,
-                                dependency views, and image export, and recorded my part for a 2-minute team demo
-                                approved by 2 directors and a partner that led a major public-sector client to request
-                                customization.</li>
-                            <li>Split branded PowerPoint creation between <strong>Claude Code</strong> (initial decks)
-                                and a custom <strong>Microsoft Copilot</strong> agent (follow-up edits on a separate
-                                token plan) after testing showed even small slide tweaks forced Claude to rebuild the
-                                entire deck multiple times.</li>
-                            <li>Reduced multi-workbook data mapping from ~3–4 hours to 30–60 minutes on same-day
-                                deadlines by building reusable multi-sheet <strong>Excel</strong> lookup formulas with
-                                <strong>Microsoft Copilot</strong> that passed client spot-checks.
-                            </li>
-                            <li>Initiated and prototyped an <strong>AI</strong>-searchable intern onboarding app
-                                matching
-                                past intern and coach tips to active tasks, using spec-first <strong>Claude</strong>
-                                engineering with <a href="https://github.com/mattpocock/skills" target="_blank"
-                                    rel="noopener noreferrer">mattpocock/skills</a> (<code>/to-spec</code>,
-                                <code>/grill-me</code>) and refining the design from associate feedback.
-                            </li>
-                            <li>Verified initial work with clients before completing tasks, and remained coachable by
-                                aligning with a mentor's UI vision quickly and staying on path delivering high-quality
-                                work.
-                            </li>
-                            <li>Used <strong>Obsidian</strong> to build a local task and coffee-chat relationship system
-                                for managing deadlines and practitioner advice, and set it up for coworkers interested
-                                in
-                                my system.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="mini-marquee-section">
-                    <div class="mini-marquee-content">
-                        <div class="mini-marquee-skill-item"><span>Python</span></div>
-                        <div class="mini-marquee-skill-item"><span>Tkinter</span></div>
-                        <div class="mini-marquee-skill-item"><span>python-pptx</span></div>
-                        <div class="mini-marquee-skill-item"><span>JSON</span></div>
-                        <div class="mini-marquee-skill-item"><span>Regex</span></div>
-                        <div class="mini-marquee-skill-item"><span>Microsoft Copilot</span></div>
-                        <div class="mini-marquee-skill-item"><span>Claude Code</span></div>
-                        <div class="mini-marquee-skill-item"><span>Git Worktrees</span></div>
-                        <div class="mini-marquee-skill-item"><span>Bash</span></div>
-                        <div class="mini-marquee-skill-item"><span>React</span></div>
-                        <div class="mini-marquee-skill-item"><span>HTML/CSS</span></div>
-                        <div class="mini-marquee-skill-item"><span>Excel</span></div>
-                        <div class="mini-marquee-skill-item"><span>Git</span></div>
-                        <div class="mini-marquee-skill-item"><span>Obsidian</span></div>
-                        <div class="mini-marquee-skill-item"><span>UI/UX Design</span></div>
-                        <div class="mini-marquee-skill-item"><span>Technical Communication</span></div>
-                    </div>
-                </div>
-            </div>
-            <div class="grid-item experience-item" id="rollingcards-experience">
-                <div class="grid-item-main-content">
-                    <!-- Add a Rollingcards image inside a .grid-image-container when ready -->
-                    <div class="grid-text-content">
-                        <h3>Co-Founder & Sole Developer</h3>
-                        <h4>Rollingcards</h4>
-                        <p class="experience-date">Montreal, QC | November 2026 – Present</p>
-                        <ul>
-                            <li>Built and deployed 5 bilingual web apps under
-                                <a href="https://www.rollingcards.ca/" target="_blank"
-                                    rel="noopener noreferrer">rollingcards.ca</a>: a
-                                <strong>React</strong>/<strong>Vite</strong>
-                                storefront and 4 live card games using <strong>Supabase Realtime</strong> multiplayer
-                                lobbies, <strong>Three.js</strong> WebGL animations, or plain
-                                <strong>HTML/CSS/JS</strong> depending on what each game needed.
-                            </li>
-                            <li>Built custom <strong>Stripe Checkout</strong>, <strong>PDF/QR</strong> ticketing, and
-                                mobile door check-in on <strong>Supabase PostgreSQL</strong> with 30-minute ticket
-                                holds, retry-safe webhook handling, and refund voiding so seats cannot be oversold or
-                                double-scanned. Verified with 5 <code>node --test</code> suites and a live $1 test
-                                event.</li>
-                            <li>Fixed mobile host views and added <strong>History API</strong>
-                                (<code>pushState</code>/<code>popstate</code>) guards the same night a bar playtest
-                                with ~10 friends broke phone QR layouts and wiped lobbies on Chrome back taps. Also
-                                split
-                                desktop modal and mobile new-tab PDF views after a mobile production break.</li>
-                            <li>Turned my co-founder's hand-drawn <strong>SVG</strong> brand boards and written game
-                                rules into tabletop UIs, using <code>/grill-me</code> spec checks and
-                                <strong>HTML</strong> layout variants before coding. Built an offline Demo Mode with
-                                mock players to verify every game phase solo.
-                            </li>
-                            <li>Built an authenticated <code>/admin</code> and mobile QR <code>/scan</code> staff
-                                portal, wired <strong>Zoho SMTP</strong> ticket delivery with rate-limit
-                                protection, and automated deploys with <strong>GitHub Actions</strong>.</li>
-                            <li>Built a 60 FPS <strong>Playwright</strong> and <strong>Remotion</strong> script to
-                                render Instagram Reel promos directly from the live game UI.</li>
-                        </ul>
-                        <div class="project-links-group">
-                            <a href="https://www.rollingcards.ca/" class="nav-pill project-link" target="_blank"
-                                rel="noopener noreferrer">Visit Rollingcards</a>
+        <section id="projects" class="section-block" data-nav-section="projects" aria-labelledby="heading-projects">
+            <h2 id="heading-projects" class="section-heading">
+                <span class="coord-prefix">03 //</span>Projects
+            </h2>
+
+            <div class="section-stack">
+                <article id="coverforge-project" class="pin-frame experience-card">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="card-main-split">
+                        <div class="card-body">
+                            <div class="card-header">
+                                <h3 class="card-title"><span class="coord-prefix">01 //</span>CoverForge</h3>
+                                <p class="experience-date">October 2025 – Present</p>
+                            </div>
+                            <ul class="bullet-list">
+                                <li>AI-powered SaaS job tracker using Google Sheets to auto-generate cover letters for
+                                    university students.</li>
+                                <li>Learned n8n in September and made the SaaS distributable by January, demonstrating
+                                    learning ability.</li>
+                                <li>n8n with APIs &amp; webhooks used as backend; SupaBase SQL used for database; Google
+                                    Sheets as frontend.</li>
+                                <li>Uses sequential AI agents via ChatGPT APIs to generate each cover letter paragraph
+                                    individually.</li>
+                                <li>Marketed the service by creating ad, promoting the free trail before paid monthly
+                                    service, gaining 300+ views.</li>
+                                <li>Gained the attention of the CEO of Tail’ed, who advocated for CoverForge.</li>
+                            </ul>
                         </div>
-                    </div>
-                </div>
-                <div class="mini-marquee-section">
-                    <div class="mini-marquee-content">
-                        <div class="mini-marquee-skill-item"><span>JavaScript</span></div>
-                        <div class="mini-marquee-skill-item"><span>TypeScript</span></div>
-                        <div class="mini-marquee-skill-item"><span>React</span></div>
-                        <div class="mini-marquee-skill-item"><span>Vite</span></div>
-                        <div class="mini-marquee-skill-item"><span>Three.js</span></div>
-                        <div class="mini-marquee-skill-item"><span>PostgreSQL</span></div>
-                        <div class="mini-marquee-skill-item"><span>Supabase</span></div>
-                        <div class="mini-marquee-skill-item"><span>Stripe API</span></div>
-                        <div class="mini-marquee-skill-item"><span>Vercel Serverless</span></div>
-                        <div class="mini-marquee-skill-item"><span>Node.js</span></div>
-                        <div class="mini-marquee-skill-item"><span>Playwright</span></div>
-                        <div class="mini-marquee-skill-item"><span>Remotion</span></div>
-                        <div class="mini-marquee-skill-item"><span>GitHub Actions</span></div>
-                        <div class="mini-marquee-skill-item"><span>Bilingual i18n</span></div>
-                    </div>
-                </div>
-            </div>
-            <div class="grid-item experience-item">
-                <div class="grid-item-main-content">
-                    <div class="grid-image-container">
-                        <!-- Placeholder image for Nergica experience -->
-                        <img src="nergicaphoto.png" alt="Nergica Logo" class="grid-item-img">
-                    </div>
-                    <div class="grid-text-content">
-                        <h3>Data Analyst Internship</h3>
-                        <h4>Nergica</h4>
-                        <p class="experience-date">Gaspé, QC | September 2022 – May 2023</p>
-                        <ul>
-                            <li>Translated structured text code from PLC systems into detailed flowcharts using
-                                Microsoft Visio</li>
-                            <li>Developed Python scripts to process data from large CSV datasets (2-3 GBs) for
-                                solar/diesel/battery hybrid systems using Pandas.
-                            <li> Used HDFs file to handle large amounts of data </li>
-                            <li> Database tasks included cleaning and sorting, computing interval-based statistical
-                                metrics, and identifying and filling missing timestamps with placeholder values.</li>
-                            <li><span class="hover-trigger">Created data visualizations using Matplotlib and Plotly
-                                    based on requirements for client reports.
-                                    <div class="hover-popup">
-                                        <a href="nergicaexample.png" target="_blank"
-                                            title="Click to view full image"><img src="nergicaexample.png"
-                                                alt="Data visualizations for Nergica" class="popup-img"></a>
 
-                                    </div>
-                                </span>
-                            </li>
-                            <li>Managed multiple simultaneous projects in a predominantly French-speaking technical
-                                environment</li>
-                            <li>Worked with other engineers</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="mini-marquee-section">
-                    <div class="mini-marquee-content">
-                        <div class="mini-marquee-skill-item"><span>Python</span></div>
-                        <div class="mini-marquee-skill-item"><span>Data Analysis</span></div>
-                        <div class="mini-marquee-skill-item"><span>Data Visualization</span></div>
-                        <div class="mini-marquee-skill-item"><span>Pandas</span></div>
-                        <div class="mini-marquee-skill-item"><span>Matplotlib</span></div>
-                        <div class="mini-marquee-skill-item"><span>Plotly</span></div>
-                        <div class="mini-marquee-skill-item"><span>Microsoft Visio</span></div>
-                        <div class="mini-marquee-skill-item"><span>Technical Communication</span></div>
-                        <div class="mini-marquee-skill-item"><span>Excel</span></div>
-                        <div class="mini-marquee-skill-item"><span>French</span></div>
-                    </div>
-                </div>
-            </div>
-            <div class="grid-item experience-item">
-                <div class="grid-item-main-content">
-                    <div class="grid-image-container">
-                        <!-- Placeholder image for PolyAI project -->
-                        <img src="polyai.JPG" alt="PolyAI Logo" class="grid-item-img">
-                    </div>
-                    <div class="grid-text-content">
-                        <h3>PolyAI Vice President Operations</h3>
-                        <h4>Polytechnique Montréal University Club</h4>
-                        <p class="experience-date">July 2024 – Present</p>
-                        <ul>
-                            <li>Created a check-in app for 200+ members at a Hackathon in under a week (<a
-                                    href="http://codeml.ca/" target="_blank" rel="noopener noreferrer">CodeML</a>)
-                                <a href="#hackathon-checkin-app-project" class="nav-pill small-nav-pill">View
-                                    Project</a>
-                            </li>
-                            <li>Weekly French update meeting with the team</li>
-                            <li>Set up ClickUp organization to streamline workflows between club's departments</li>
-                            <li>Created automations using n8n to extend ClickUp's functionality</li>
-                            <li>Created Discord servers for a workshop and Hackathon
-                            </li>
-                            <li>Organized club members in a SQL database to streamline automations</li>
-
-                        </ul>
-                        <div class="project-links-group">
-                            <a href="https://polyai.ca/" class="nav-pill project-link" target="_blank"
-                                rel="noopener noreferrer">Visit Club Website</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="mini-marquee-section">
-                    <div class="mini-marquee-content">
-                        <div class="mini-marquee-skill-item"><span>ClickUp</span></div>
-                        <div class="mini-marquee-skill-item"><span>Technical Communication</span></div>
-                        <div class="mini-marquee-skill-item"><span>Systems Optimization</span></div>
-                        <div class="mini-marquee-skill-item"><span>Time-Sensitive Coordination</span></div>
-                        <div class="mini-marquee-skill-item"><span>French</span></div>
-                    </div>
-                </div>
-            </div>
-            <div class="grid-item experience-item">
-                <div class="grid-item-main-content">
-                    <div class="grid-image-container">
-                        <img src="charity.jpg" alt="Share the Warmth Volunteering" class="grid-item-img"
-                            id="charity-volunteer-img">
-                    </div>
-                    <div class="grid-text-content">
-                        <h3>Charity Volunteer</h3>
-                        <h4>Share the Warmth</h4>
-                        <p class="experience-date">February 2026</p>
-                        <ul>
-                            <li>Volunteered at a <a href="https://qrco.de/bgVfLy" target="_blank"
-                                    rel="noopener noreferrer">Share the Warmth</a> event.</li>
-                            <li>Helped the chef in the kitchen prepare meals.</li>
-                            <li>Worked with a team of dedicated volunteers.</li>
-                            <li>Cooked for a free community dinner for the less fortunate.</li>
-                            <li>Contributed to the charity's mission.</li>
-                            <li>Was fun to work with.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="mini-marquee-section">
-                    <div class="mini-marquee-content">
-                        <div class="mini-marquee-skill-item"><span>Teamwork</span></div>
-                        <div class="mini-marquee-skill-item"><span>Community Service</span></div>
-                        <div class="mini-marquee-skill-item"><span>Collaboration</span></div>
-                        <div class="mini-marquee-skill-item"><span>Cooking</span></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <h2 class="section-title-outside-grid">Projects</h2>
-        <section id="projects" class="content-section grid-section">
-            <div class="grid-item experience-item grid-item-video-project">
-                <div class="grid-item-main-content">
-                    <div class="grid-image-container">
-                        <div class="video-and-subtext-container">
-                            <div class="video-aspect-ratio-wrapper">
-                                <iframe title="YouTube video player"
+                        <div class="media-panel">
+                            <div class="video-embed-box">
+                                <iframe title="CoverForge YouTube demo"
                                     src="https://www.youtube.com/embed/V65PfkSadS4?si=UPz0UfHMCjyrXhaQ&amp;start=57"
-                                    frameborder="0"
                                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                                    loading="lazy"></iframe>
                             </div>
-                        </div>
-                        <p class="video-link-subtext">
-                            <a href="https://www.youtube.com/watch?v=V65PfkSadS4&t=57s" target="_blank"
-                                rel="noopener noreferrer">Direct link to video</a>
-                        </p>
-                    </div>
-                    <div class="grid-text-content" id="coverforge-project">
-                        <h3>CoverForge</h3>
-                        <p class="experience-date">October 2025 – Present</p>
-                        <ul>
-                            <li>AI-powered SaaS job tracker using Google Sheets to auto-generate cover letters for
-                                university students.</li>
-                            <li>Learned n8n in September and made the SaaS distributable by January, demonstrating
-                                learning ability.</li>
-                            <li>n8n with APIs & webhooks used as backend; SupaBase SQL used for database; Google Sheets
-                                as frontend.</li>
-                            <li>Uses sequential AI agents via ChatGPT APIs to generate each cover letter paragraph
-                                individually.</li>
-                            <li>Marketed the service by creating ad, promoting the free trail before paid monthly
-                                service, gaining 300+ views.</li>
-                            <li>Gained the attention of the CEO of Tail’ed, who advocated for CoverForge.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="mini-marquee-section">
-                    <div class="mini-marquee-content">
-                        <div class="mini-marquee-skill-item"><span>AI</span></div>
-                        <div class="mini-marquee-skill-item"><span>SaaS</span></div>
-                        <div class="mini-marquee-skill-item"><span>n8n</span></div>
-                        <div class="mini-marquee-skill-item"><span>SupaBase</span></div>
-                        <div class="mini-marquee-skill-item"><span>SQL</span></div>
-                        <div class="mini-marquee-skill-item"><span>Google Sheets</span></div>
-                        <div class="mini-marquee-skill-item"><span>ChatGPT APIs</span></div>
-                        <div class="mini-marquee-skill-item"><span>Webhooks</span></div>
-                        <div class="mini-marquee-skill-item"><span>Workflow Automation</span></div>
-                        <div class="mini-marquee-skill-item"><span>Solution Architecture</span></div>
-                    </div>
-                </div>
-            </div>
-            <div class="grid-item experience-item" id="hackathon-checkin-app-project">
-                <div class="grid-item-main-content">
-                    <div class="grid-image-container">
-                        <!-- Placeholder image for Hackathon Check-In App project -->
-                        <img src="appphoto.JPG" alt="Hackathon Check-In App" class="grid-item-img">
-                    </div>
-                    <div class="grid-text-content">
-                        <h3>Hackathon Check-In App</h3>
-                        <h4>PolyAI</h4>
-                        <p class="experience-date">Fall 2025</p>
-                        <ul>
-                            <li>Created a flawless, functional check-in app under pressure in one week for events with
-                                200+ participants: <a href="https://learnml.ca/" target="_blank"
-                                    rel="noopener noreferrer">LearnML</a> and <a href="http://codeml.ca/"
-                                    target="_blank" rel="noopener noreferrer">CodeML</a> 2025.</li>
-                            <li>Had the app used by 5+ volunteers to scan QR codes of participants simultaneously with
-                                no problems when updating the SQL database.</li>
-                            <li>Created 10+ n8n automation workflows that work in unison as interconnecting multiple
-                                platforms.</li>
-                            <li>Used Apps Script for the front end and n8n for the backend by connecting them through
-                                webhooks.</li>
-                            <li>Synced registrants’ information from a Google Form to an SQL database with their unique
-                                code, and then automatically sent them an invitation email with that code in a QR code.
-                            </li>
-                            <li>Performed data analysis on the participant database to determine how many students
-                                attended and whether there was enough food to save money for next events.</li>
-                            <li><a href="https://photos.app.goo.gl/hiwTkwVDUwAhMwFg9" target="_blank"
-                                    rel="noopener noreferrer">Was the photographer for the event</a></li>
-                            <div class="project-links-group">
-                                <a href="https://www.linkedin.com/posts/alexander-roberge_wow-part-of-another-banger-event-with-the-activity-7384709513662066689-L-fN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                    class="nav-pill project-link" target="_blank" rel="noopener noreferrer">View
-                                    LinkedIn Post for CodeML</a>
-                            </div>
-                            <div class="project-links-group">
-                                <a href="https://www.linkedin.com/posts/alexander-roberge_i-dont-usually-post-but-id-like-to-share-activity-7378881343868409809-Nfbl?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                    class="nav-pill project-link" target="_blank" rel="noopener noreferrer">View
-                                    LinkedIn Post for LearnML</a>
-                            </div>
-                    </div>
-                </div>
-                <div class="mini-marquee-section">
-                    <div class="mini-marquee-content">
-                        <div class="mini-marquee-skill-item"><span>n8n</span></div>
-                        <div class="mini-marquee-skill-item"><span>SQL</span></div>
-                        <div class="mini-marquee-skill-item"><span>AppScript</span></div>
-                        <div class="mini-marquee-skill-item"><span>Google APIs</span></div>
-                        <div class="mini-marquee-skill-item"><span>Webhooks</span></div>
-                        <div class="mini-marquee-skill-item"><span>Systems Optimization</span></div>
-                        <div class="mini-marquee-skill-item"><span>Project Management</span></div>
-                        <div class="mini-marquee-skill-item"><span>Time-Sensitive Coordination<span></div>
-                        <div class="mini-marquee-skill-item"><span>Workflow Automation<span></div>
-                    </div>
-                </div>
-            </div>
-            <div class="grid-item experience-item">
-                <div class="grid-item-main-content">
-                    <div class="grid-image-container">
-                        <div>
-                            <img src="church_profit_blurred.png" alt="Yearly Data Visualization Report"
-                                class="grid-item-img">
-                            <p class="video-link-subtext">Values are redacted for privacy reasons.</p>
+                            <p class="media-caption">
+                                <a href="https://www.youtube.com/watch?v=V65PfkSadS4&t=57s" target="_blank"
+                                    rel="noopener noreferrer">Direct link to video</a>
+                            </p>
                         </div>
                     </div>
-                    <div class="grid-text-content">
-                        <h3>Yearly Data Visualization Report</h3>
-                        <h4>Thrift store</h4>
-                        <p class="experience-date">February 2026</p>
-                        <ul>
-                            <li>
-                                <span class="hover-trigger">
-                                    Created a Google Sheets for client to collect earnings.
-                                    <div class="hover-popup">
-                                        <a href="googlesheets.png" target="_blank" title="Click to view full image"><img
-                                                src="googlesheets.png" alt="Google Sheets for client earnings"
-                                                class="popup-img"></a>
-                                    </div>
-                                </span>
-                            </li>
-                            <li>Used Power BI to transform data from live Google Sheets using sequential filters.
-                                <ul class="nested-list">
-                                    <li>Selected only date-type values.</li>
-                                    <li>Replaced cells with null values.</li>
-                                    <li>Selected relevant range of data</li>
-                                </ul>
-                            </li>
-                            <li>Modelled new tables using DAX code through aggregation (<code>SUMMARIZE</code>,
-                                <code>SUM</code>, <code>FILTER</code>) to create monthly summaries.
-                            </li>
-                            <li>Developed custom time-intelligence logic over Microsoft's default.</li>
-                            <li>Visualized yearly data.
-                                <ul class="nested-list">
-                                    <li>Best performance days</li>
-                                    <li>Top earning months</li>
-                                    <li>Timeline graph with trendline</li>
-                                </ul>
-                            <li>Applied ETL pipeline methodology
-                                <ul class="nested-list">
-                                    <li>Extracted data from Google Sheets through Power BI</li>
-                                    <li>Transformed Sheets through sequential filtering</li>
-                                    <li>Loaded data into a Power BI report</li>
-                                </ul>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="mini-marquee-section">
-                    <div class="mini-marquee-content">
-                        <div class="mini-marquee-skill-item"><span>Power BI</span></div>
-                        <div class="mini-marquee-skill-item"><span>ETL</span></div>
-                        <div class="mini-marquee-skill-item"><span>Cleaning Data</span></div>
-                        <div class="mini-marquee-skill-item"><span>DAX</span></div>
-                        <div class="mini-marquee-skill-item"><span>Google Sheets</span></div>
-                        <div class="mini-marquee-skill-item"><span>Data Analysis</span></div>
-                        <div class="mini-marquee-skill-item"><span>Data Visualization</span></div>
-                        <div class="mini-marquee-skill-item"><span>Table Modeling</span></div>
-                    </div>
-                </div>
-            </div>
-            <div class="grid-item experience-item">
-                <div class="grid-item-main-content">
-                    <div class="grid-image-container">
-                        <!-- Placeholder image for 2D Maze-Solving Agent project -->
-                        <img src="session.gif" alt="2D Maze-Solving Agent" class="grid-item-img">
-                    </div>
-                    <div class="grid-text-content">
-                        <h3>2D Maze-Solving Agent</h3>
-                        <p class="experience-date">May – August 2023</p>
-                        <ul>
-                            <li>Using only Python Object-Oriented Programming, programmed a code from scratch (before
-                                ChatGPT era) that generates 256 unique 16x16 randomized mazes for a pathfinding agent to
-                                traverse.</li>
-                            <li>Created a structured internal database using a Pandas DataFrame, systematically logging
-                                the agent’s belief state, current percept, positions of potential agents, executed
-                                moves, and path cost after each action, enabling detailed analysis of the agent's
-                                decision-making process. Data was used for custom benchmarks.</li>
-                            <li>The agent’s algorithm was based on the A-star algorithm and a heuristic evaluation. My
-                                custom algorithm was 2.5 faster than random brute-force.</li>
-                            <li>Matplotlib was used to visualize, as GIFs were used to animate the agent’s journey.</li>
-                            <li><a href="AgentDocumentation.pdf" target="_blank" rel="noopener noreferrer">Wrote 301
-                                    pages of documentation</a>, including weekly progress video reports, to facilitate
-                                mentorship feedback.</li>
 
-                        </ul>
-                        <div class="project-links-group">
-                            <a href="https://github.com/SnowdayAurelion/Maze-Agent/blob/main/Project%202.py"
-                                class="nav-pill project-link" target="_blank" rel="noopener noreferrer">View Project</a>
+                    <div class="tag-strip">
+                        <span class="skill-chip">AI</span>
+                        <span class="skill-chip">SaaS</span>
+                        <span class="skill-chip">n8n</span>
+                        <span class="skill-chip">SupaBase</span>
+                        <span class="skill-chip">SQL</span>
+                        <span class="skill-chip">Google Sheets</span>
+                        <span class="skill-chip">ChatGPT APIs</span>
+                        <span class="skill-chip">Webhooks</span>
+                        <span class="skill-chip">Workflow Automation</span>
+                        <span class="skill-chip">Solution Architecture</span>
+                    </div>
+                </article>
+
+                <article id="hackathon-checkin-app-project" class="pin-frame experience-card">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="card-main-split">
+                        <div class="card-body">
+                            <div class="card-header">
+                                <h3 class="card-title"><span class="coord-prefix">02 //</span>Hackathon Check-In App
+                                </h3>
+                                <p class="card-role">PolyAI</p>
+                                <p class="experience-date">Fall 2025</p>
+                            </div>
+                            <ul class="bullet-list">
+                                <li>Created a flawless, functional check-in app under pressure in one week for events
+                                    with
+                                    200+ participants: <a href="https://learnml.ca/" target="_blank"
+                                        rel="noopener noreferrer">LearnML</a> and <a href="http://codeml.ca/"
+                                        target="_blank" rel="noopener noreferrer">CodeML</a> 2025.</li>
+                                <li>Had the app used by 5+ volunteers to scan QR codes of participants simultaneously
+                                    with
+                                    no problems when updating the SQL database.</li>
+                                <li>Created 10+ n8n automation workflows that work in unison as interconnecting multiple
+                                    platforms.</li>
+                                <li>Used Apps Script for the front end and n8n for the backend by connecting them
+                                    through webhooks.</li>
+                                <li>Synced registrants’ information from a Google Form to an SQL database with their
+                                    unique code, and then automatically sent them an invitation email with that code in
+                                    a QR code.</li>
+                                <li>Performed data analysis on the participant database to determine how many students
+                                    attended and whether there was enough food to save money for next events.</li>
+                                <li><a href="https://photos.app.goo.gl/hiwTkwVDUwAhMwFg9" target="_blank"
+                                        rel="noopener noreferrer">Was the photographer for the event</a></li>
+                            </ul>
+                            <div class="action-group">
+                                <a href="https://www.linkedin.com/posts/alexander-roberge_wow-part-of-another-banger-event-with-the-activity-7384709513662066689-L-fN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                    class="action-btn" target="_blank" rel="noopener noreferrer">View LinkedIn Post for
+                                    CodeML</a>
+                                <a href="https://www.linkedin.com/posts/alexander-roberge_i-dont-usually-post-but-id-like-to-share-activity-7378881343868409809-Nfbl?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                    class="action-btn" target="_blank" rel="noopener noreferrer">View LinkedIn Post for
+                                    LearnML</a>
+                            </div>
+                        </div>
+
+                        <div class="media-panel">
+                            <img src="appphoto.JPG" alt="Hackathon Check-In App" width="1470" height="825"
+                                class="media-img" loading="lazy">
                         </div>
                     </div>
-                </div>
-                <div class="mini-marquee-section">
-                    <div class="mini-marquee-content">
-                        <div class="mini-marquee-skill-item"><span>Python</span></div>
-                        <div class="mini-marquee-skill-item"><span>OOP</span></div>
-                        <div class="mini-marquee-skill-item"><span>Pandas</span></div>
-                        <div class="mini-marquee-skill-item"><span>A* Algorithm</span></div>
-                        <div class="mini-marquee-skill-item"><span>Matplotlib</span></div>
-                        <div class="mini-marquee-skill-item"><span>Algorithm Design</span></div>
-                        <div class="mini-marquee-skill-item"><span>Performance Benchmarking</span></div>
-                        <div class="mini-marquee-skill-item"><span>Technical Documentation</span></div>
+
+                    <div class="tag-strip">
+                        <span class="skill-chip">n8n</span>
+                        <span class="skill-chip">SQL</span>
+                        <span class="skill-chip">AppScript</span>
+                        <span class="skill-chip">Google APIs</span>
+                        <span class="skill-chip">Webhooks</span>
+                        <span class="skill-chip">Systems Optimization</span>
+                        <span class="skill-chip">Project Management</span>
+                        <span class="skill-chip">Time-Sensitive Coordination</span>
+                        <span class="skill-chip">Workflow Automation</span>
                     </div>
-                </div>
-            </div>
-            <div class="grid-item experience-item">
-                <div class="grid-item experience-item study-app-project">
-                    <div class="grid-item-main-content">
-                        <div class="grid-image-container">
-                            <img src="homepagestudyapp.png" alt="Study Sessions Organization App" class="grid-item-img">
+                </article>
+
+                <article class="pin-frame experience-card">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="card-main-split">
+                        <div class="card-body">
+                            <div class="card-header">
+                                <h3 class="card-title"><span class="coord-prefix">03 //</span>Yearly Data Visualization
+                                    Report</h3>
+                                <p class="card-role">Thrift store</p>
+                                <p class="experience-date">February 2026</p>
+                            </div>
+                            <ul class="bullet-list">
+                                <li>
+                                    <button type="button" class="evidence-trigger" data-preview-src="googlesheets.png"
+                                        data-preview-alt="Google Sheets for client earnings">
+                                        <span>Created a Google Sheets for client to collect earnings.</span>
+                                        <svg class="evidence-icon" viewBox="0 0 16 16" aria-hidden="true">
+                                            <rect x="2" y="3" width="12" height="10" rx="1" />
+                                            <path d="M5 10l2-2 2 2 3-3" />
+                                        </svg>
+                                    </button>
+                                </li>
+                                <li>Used Power BI to transform data from live Google Sheets using sequential filters.
+                                    <ul class="nested-list">
+                                        <li>Selected only date-type values.</li>
+                                        <li>Replaced cells with null values.</li>
+                                        <li>Selected relevant range of data</li>
+                                    </ul>
+                                </li>
+                                <li>Modelled new tables using DAX code through aggregation (<code>SUMMARIZE</code>,
+                                    <code>SUM</code>, <code>FILTER</code>) to create monthly summaries.
+                                </li>
+                                <li>Developed custom time-intelligence logic over Microsoft's default.</li>
+                                <li>Visualized yearly data.
+                                    <ul class="nested-list">
+                                        <li>Best performance days</li>
+                                        <li>Top earning months</li>
+                                        <li>Timeline graph with trendline</li>
+                                    </ul>
+                                </li>
+                                <li>Applied ETL pipeline methodology
+                                    <ul class="nested-list">
+                                        <li>Extracted data from Google Sheets through Power BI</li>
+                                        <li>Transformed Sheets through sequential filtering</li>
+                                        <li>Loaded data into a Power BI report</li>
+                                    </ul>
+                                </li>
+                            </ul>
                         </div>
-                        <div class="grid-text-content">
-                            <h3>Study Sessions Organizer App</h3>
-                            <p class="experience-date">May 2024 – January 2025</p>
-                            <ul>
+
+                        <div class="media-panel">
+                            <img src="church_profit_blurred.png" alt="Yearly Data Visualization Report" width="8000"
+                                height="4563" class="media-img" loading="lazy">
+                            <p class="media-caption">Values are redacted for privacy reasons.</p>
+                        </div>
+                    </div>
+
+                    <div class="tag-strip">
+                        <span class="skill-chip">Power BI</span>
+                        <span class="skill-chip">ETL</span>
+                        <span class="skill-chip">Cleaning Data</span>
+                        <span class="skill-chip">DAX</span>
+                        <span class="skill-chip">Google Sheets</span>
+                        <span class="skill-chip">Data Analysis</span>
+                        <span class="skill-chip">Data Visualization</span>
+                        <span class="skill-chip">Table Modeling</span>
+                    </div>
+                </article>
+
+                <article class="pin-frame experience-card">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="card-main-split">
+                        <div class="card-body">
+                            <div class="card-header">
+                                <h3 class="card-title"><span class="coord-prefix">04 //</span>2D Maze-Solving Agent</h3>
+                                <p class="experience-date">May – August 2023</p>
+                            </div>
+                            <ul class="bullet-list">
+                                <li>Using only Python Object-Oriented Programming, programmed a code from scratch
+                                    (before ChatGPT era) that generates 256 unique 16x16 randomized mazes for a
+                                    pathfinding agent to traverse.</li>
+                                <li>Created a structured internal database using a Pandas DataFrame, systematically
+                                    logging the agent’s belief state, current percept, positions of potential agents,
+                                    executed moves, and path cost after each action, enabling detailed analysis of the
+                                    agent's decision-making process. Data was used for custom benchmarks.</li>
+                                <li>The agent’s algorithm was based on the A-star algorithm and a heuristic evaluation.
+                                    My custom algorithm was 2.5 faster than random brute-force.</li>
+                                <li>Matplotlib was used to visualize, as GIFs were used to animate the agent’s journey.
+                                </li>
+                                <li><a href="AgentDocumentation.pdf" target="_blank" rel="noopener noreferrer">Wrote 301
+                                        pages of documentation</a>, including weekly progress video reports, to
+                                    facilitate mentorship feedback.</li>
+                            </ul>
+                            <div class="action-group">
+                                <a href="https://github.com/SnowdayAurelion/Maze-Agent/blob/main/Project%202.py"
+                                    class="action-btn" target="_blank" rel="noopener noreferrer">View Project</a>
+                            </div>
+                        </div>
+
+                        <div class="media-panel">
+                            <img src="session.gif" alt="2D Maze-Solving Agent" width="600" height="400"
+                                class="media-img" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="tag-strip">
+                        <span class="skill-chip">Python</span>
+                        <span class="skill-chip">OOP</span>
+                        <span class="skill-chip">Pandas</span>
+                        <span class="skill-chip">A* Algorithm</span>
+                        <span class="skill-chip">Matplotlib</span>
+                        <span class="skill-chip">Algorithm Design</span>
+                        <span class="skill-chip">Performance Benchmarking</span>
+                        <span class="skill-chip">Technical Documentation</span>
+                    </div>
+                </article>
+
+                <article class="pin-frame experience-card">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="card-main-split">
+                        <div class="card-body">
+                            <div class="card-header">
+                                <h3 class="card-title"><span class="coord-prefix">05 //</span>Study Sessions Organizer
+                                    App</h3>
+                                <p class="experience-date">May 2024 – January 2025</p>
+                            </div>
+                            <ul class="bullet-list">
                                 <li>Earned certificates over Christmas break in <a
                                         href="https://concordia.udemy.com/certificate/UC-70811b15-9468-42fe-a006-8724a19ec64e/"
                                         target="_blank" rel="noopener noreferrer">JavaScript</a> and <a
                                         href="https://www.udemy.com/certificate/UC-a573d9ab-f562-40e9-af04-f81bcc2772c6/"
                                         target="_blank" rel="noopener noreferrer">HTML/CSS</a>.</li>
                                 <li>
-                                    <span class="hover-trigger">
-                                        Conceptualized the project using flowcharts and interconnected note collection
-                                        in Obsidian.
-                                        <div class="hover-popup">
-                                            <a href="obsidian1.png" target="_blank"
-                                                title="Click to view full image"><img src="obsidian1.png"
-                                                    alt="Obsidian Flowchart" class="popup-img"></a>
-                                        </div>
-                                    </span>
+                                    <button type="button" class="evidence-trigger" data-preview-src="obsidian1.png"
+                                        data-preview-alt="Obsidian Flowchart">
+                                        <span>Conceptualized the project using flowcharts and interconnected note
+                                            collection in Obsidian.</span>
+                                        <svg class="evidence-icon" viewBox="0 0 16 16" aria-hidden="true">
+                                            <rect x="2" y="3" width="12" height="10" rx="1" />
+                                            <path d="M5 10l2-2 2 2 3-3" />
+                                        </svg>
+                                    </button>
                                 </li>
                                 <li><a href="Project Journal.pdf" target="_blank" rel="noopener noreferrer">Documented
                                         my project progress and personal growth.</a></li>
@@ -868,123 +1061,188 @@
                                 <li>Using AI tools (ChatGPT, Copilot) responsibly to enhance productivity.</li>
                             </ul>
                         </div>
-                    </div>
-                    <h4>Figma Prototype (you can interact with the buttons)</h4>
-                    <!-- New frame for the embedded Figma prototype -->
-                    <div class="project-iframe-frame">
-                        <div class="video-and-subtext-container">
-                            <div class="video-aspect-ratio-wrapper">
-                                <iframe
-                                    src="https://embed.figma.com/proto/7DWQvDzfqjc8Uf9DFtzmMJ/Spacing-Table?node-id=1-2&starting-point-node-id=1%3A2&embed-host=share"
-                                    allowfullscreen></iframe>
-                            </div>
+
+                        <div class="media-panel">
+                            <img src="homepagestudyapp.png" alt="Study Sessions Organization App" width="1889"
+                                height="1051" class="media-img" loading="lazy">
                         </div>
                     </div>
-                    <p class="video-link-subtext project-link-after-iframe">
-                        <a href="https://embed.figma.com/proto/7DWQvDzfqjc8Uf9DFtzmMJ/Spacing-Table?node-id=1-2&starting-point-node-id=1%3A2&embed-host=share"
-                            target="_blank" rel="noopener noreferrer">View Figma Prototype</a>
-                </div>
-                <div class="mini-marquee-section">
-                    <div class="mini-marquee-content">
-                        <div class="mini-marquee-skill-item"><span>Electron</span></div>
-                        <div class="mini-marquee-skill-item"><span>JavaScript</span></div>
-                        <div class="mini-marquee-skill-item"><span>HTML/CSS</span></div>
-                        <div class="mini-marquee-skill-item"><span>Python</span></div>
-                        <div class="mini-marquee-skill-item"><span>Plotly</span></div>
-                        <div class="mini-marquee-skill-item"><span>SQLite</span></div>
-                        <div class="mini-marquee-skill-item"><span>Algorithm Tuning</span></div>
-                        <div class="mini-marquee-skill-item"><span>GitHub</span></div>
-                        <div class="mini-marquee-skill-item"><span>Obsidian</span></div>
-                        <div class="mini-marquee-skill-item"><span>Figma</span></div>
-                        <div class="mini-marquee-skill-item"><span>User Experience</span></div>
-                        <div class="mini-marquee-skill-item"><span>Applying Feedback</span></div>
-                        <div class="mini-marquee-skill-item"><span>Flowcharts</span></div>
-                        <div class="mini-marquee-skill-item"><span>Version Control</span></div>
-                        <div class="mini-marquee-skill-item"><span>AI</span></div>
+
+                    <div class="figma-block">
+                        <h4 class="figma-heading">Figma Prototype (you can interact with the buttons)</h4>
+                        <div class="video-embed-box figma-embed-desktop">
+                            <iframe title="Study Sessions Organizer App Figma Prototype"
+                                src="https://embed.figma.com/proto/7DWQvDzfqjc8Uf9DFtzmMJ/Spacing-Table?node-id=1-2&starting-point-node-id=1%3A2&embed-host=share"
+                                allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="action-group">
+                            <a href="https://embed.figma.com/proto/7DWQvDzfqjc8Uf9DFtzmMJ/Spacing-Table?node-id=1-2&starting-point-node-id=1%3A2&embed-host=share"
+                                class="action-btn" target="_blank" rel="noopener noreferrer">View Figma Prototype</a>
+                        </div>
                     </div>
-                </div>
+
+                    <div class="tag-strip">
+                        <span class="skill-chip">Electron</span>
+                        <span class="skill-chip">JavaScript</span>
+                        <span class="skill-chip">HTML/CSS</span>
+                        <span class="skill-chip">Python</span>
+                        <span class="skill-chip">Plotly</span>
+                        <span class="skill-chip">SQLite</span>
+                        <span class="skill-chip">Algorithm Tuning</span>
+                        <span class="skill-chip">GitHub</span>
+                        <span class="skill-chip">Obsidian</span>
+                        <span class="skill-chip">Figma</span>
+                        <span class="skill-chip">User Experience</span>
+                        <span class="skill-chip">Applying Feedback</span>
+                        <span class="skill-chip">Flowcharts</span>
+                        <span class="skill-chip">Version Control</span>
+                        <span class="skill-chip">AI</span>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <h2 class="section-title-outside-grid">Interests</h2>
-        <section id="interests" class="content-section grid-section">
-            <div class="grid-item photography-item">
-                <div class="grid-image-container">
-                    <!-- Photography interest images in a grid -->
-                    <div class="photography-grid">
-                        <img src="img1.JPG" alt="Photography example 1" class="photography-grid-img">
-                        <img src="img4.JPG" alt="Photography example 2" class="photography-grid-img">
-                        <img src="img6.JPG" alt="Photography example 3" class="photography-grid-img">
-                        <img src="img7.JPG" alt="Photography example 4" class="photography-grid-img">
+        <section id="interests" class="section-block" data-nav-section="interests" aria-labelledby="heading-interests">
+            <h2 id="heading-interests" class="section-heading">
+                <span class="coord-prefix">04 //</span>Interests
+            </h2>
+
+            <div class="section-stack">
+                <article class="pin-frame experience-card">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="card-main-split">
+                        <div class="card-body">
+                            <div class="card-header">
+                                <h3 class="card-title"><span class="coord-prefix">01 //</span>Photography</h3>
+                            </div>
+                            <p>I took event at PolyAI’s events. These photos were then used on LinkedIn by these
+                                professionals and for the event’s advertising:</p>
+                            <ul class="press-links-grid">
+                                <li><a href="https://www.linkedin.com/posts/timroch_polyai-codeml-polytechniquemontreal-activity-7384622922176438272-yU22?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Timroch: PolyAI CodeML Polytechnique
+                                        Montreal</a></li>
+                                <li><a href="https://www.linkedin.com/posts/yanis-ould-mahammed-6b8861329_polyai-codeml-hackathon-ugcPost-7384254547189395456-VaxB?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Yanis Ould Mahammed: PolyAI CodeML
+                                        Hackathon</a></li>
+                                <li><a href="https://www.linkedin.com/posts/poly-ai_les-11-et-12-octobre-derniers-ont-marqu%C3%A9-ugcPost-7384301145097248768-enlS?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Poly AI: Les 11 Et 12 Octobre Derniers
+                                        Ont Marqué</a></li>
+                                <li><a href="https://www.linkedin.com/posts/gamaliel-kalefe_hackathon-urbaniq-polyai-ugcPost-7384041320421433344-guPa?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Gamaliel Kalefe: Hackathon Urbaniq
+                                        PolyAI</a></li>
+                                <li><a href="https://www.linkedin.com/posts/younes-benziane-81b839245_ce-week-end-jai-eu-la-chance-de-participer-ugcPost-7384036694855008256-ZGtx?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Younes Benziane: Ce Week End J'ai Eu
+                                        La Chance De Participer</a></li>
+                                <li><a href="https://www.linkedin.com/posts/ayman-fasly-97930825a_hackathon-ai-cybersecurity-ugcPost-7384091270601900032-vCI2?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Ayman Fasly: Hackathon AI
+                                        Cybersecurity</a></li>
+                                <li><a href="https://www.linkedin.com/posts/sidney-gharib-a89346229_im-thrilled-to-have-won-the-polyai-challenge-ugcPost-7383926809383485440-ezfd?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Sidney Gharib: I'm Thrilled To Have
+                                        Won The PolyAI Challenge</a></li>
+                                <li><a href="https://www.linkedin.com/posts/rayane-el-ahmadi-1b26241bb_ce-week-end-jai-particip%C3%A9-%C3%A0-learnml-organis%C3%A9-activity-7376077851453825025-vz0U?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Rayane El Ahmadi: Ce Week End J'ai
+                                        Participé à LearnML Organisé</a></li>
+                                <li><a href="https://www.linkedin.com/posts/yanis-ould-mahammed-6b8861329_ce-week-end-jai-eu-la-chance-de-voir-se-ugcPost-7376095322348965888-nzrM?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Yanis Ould Mahammed: Ce Week End J'ai
+                                        Eu
+                                        La Chance De Voir Se</a></li>
+                                <li><a href="https://www.linkedin.com/posts/patriciagautrin_learnml2025-activity-7376045790600863744-msgj?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Patricia Gautrin: LearnML 2025</a>
+                                </li>
+                                <li><a href="https://www.linkedin.com/posts/ryad-bellit_cette-fin-de-semaine-du-20-septembre-2025-ugcPost-7375963454697943041-c_5j?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Ryad Bellit: Cette Fin De Semaine Du
+                                        20
+                                        Septembre 2025</a></li>
+                                <li><a href="https://www.linkedin.com/posts/aziz-diop-060759209_today-i-had-the-honor-of-giving-a-talk-on-ugcPost-7375692470489341952-jRwK?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
+                                        target="_blank" rel="noopener noreferrer">Aziz Diop: Today I Had The Honor Of
+                                        Giving A Talk On</a></li>
+                            </ul>
+                            <p>I also take photos of nature and the city.</p>
+                        </div>
+
+                        <div class="media-panel">
+                            <div class="photography-grid">
+                                <button type="button" class="photo-thumb-btn" data-preview-src="img1.JPG"
+                                    data-preview-alt="Photography example 1">
+                                    <img src="img1.JPG" alt="Photography example 1" width="1560" height="876"
+                                        loading="lazy">
+                                </button>
+                                <button type="button" class="photo-thumb-btn" data-preview-src="img4.JPG"
+                                    data-preview-alt="Photography example 2">
+                                    <img src="img4.JPG" alt="Photography example 2" width="1367" height="911"
+                                        loading="lazy">
+                                </button>
+                                <button type="button" class="photo-thumb-btn" data-preview-src="img6.JPG"
+                                    data-preview-alt="Photography example 3">
+                                    <img src="img6.JPG" alt="Photography example 3" width="1560" height="881"
+                                        loading="lazy">
+                                </button>
+                                <button type="button" class="photo-thumb-btn" data-preview-src="img7.JPG"
+                                    data-preview-alt="Photography example 4">
+                                    <img src="img7.JPG" alt="Photography example 4" width="1560" height="881"
+                                        loading="lazy">
+                                </button>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                <div class="grid-text-content">
-                    <h3>Photography</h3>
-                    <p>I took event at PolyAI’s events. These photos were then used on LinkedIn by these professionals
-                        and for the event’s advertising:</p>
-                    <ul>
-                        <li><a href="https://www.linkedin.com/posts/timroch_polyai-codeml-polytechniquemontreal-activity-7384622922176438272-yU22?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Timroch: PolyAI CodeML Polytechnique
-                                Montreal</a></li>
-                        <li><a href="https://www.linkedin.com/posts/yanis-ould-mahammed-6b8861329_polyai-codeml-hackathon-ugcPost-7384254547189395456-VaxB?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Yanis Ould Mahammed: PolyAI CodeML
-                                Hackathon</a></li>
-                        <li><a href="https://www.linkedin.com/posts/poly-ai_les-11-et-12-octobre-derniers-ont-marqu%C3%A9-ugcPost-7384301145097248768-enlS?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Poly AI: Les 11 Et 12 Octobre Derniers Ont
-                                Marqué</a></li>
-                        <li><a href="https://www.linkedin.com/posts/gamaliel-kalefe_hackathon-urbaniq-polyai-ugcPost-7384041320421433344-guPa?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Gamaliel Kalefe: Hackathon Urbaniq PolyAI</a>
-                        </li>
-                        <li><a href="https://www.linkedin.com/posts/younes-benziane-81b839245_ce-week-end-jai-eu-la-chance-de-participer-ugcPost-7384036694855008256-ZGtx?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Younes Benziane: Ce Week End J'ai Eu La Chance
-                                De Participer</a></li>
-                        <li><a href="https://www.linkedin.com/posts/ayman-fasly-97930825a_hackathon-ai-cybersecurity-ugcPost-7384091270601900032-vCI2?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Ayman Fasly: Hackathon AI Cybersecurity</a>
-                        </li>
-                        <li><a href="https://www.linkedin.com/posts/sidney-gharib-a89346229_im-thrilled-to-have-won-the-polyai-challenge-ugcPost-7383926809383485440-ezfd?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Sidney Gharib: I'm Thrilled To Have Won The
-                                PolyAI Challenge</a></li>
-                        <li><a href="https://www.linkedin.com/posts/rayane-el-ahmadi-1b26241bb_ce-week-end-jai-particip%C3%A9-%C3%A0-learnml-organis%C3%A9-activity-7376077851453825025-vz0U?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Rayane El Ahmadi: Ce Week End J'ai Participé à
-                                LearnML Organisé</a></li>
-                        <li><a href="https://www.linkedin.com/posts/yanis-ould-mahammed-6b8861329_ce-week-end-jai-eu-la-chance-de-voir-se-ugcPost-7376095322348965888-nzrM?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Yanis Ould Mahammed: Ce Week End J'ai Eu La
-                                Chance De Voir Se</a></li>
-                        <li><a href="https://www.linkedin.com/posts/patriciagautrin_learnml2025-activity-7376045790600863744-msgj?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Patricia Gautrin: LearnML 2025</a></li>
-                        <li><a href="https://www.linkedin.com/posts/ryad-bellit_cette-fin-de-semaine-du-20-septembre-2025-ugcPost-7375963454697943041-c_5j?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Ryad Bellit: Cette Fin De Semaine Du 20
-                                Septembre 2025</a></li>
-                        <li><a href="https://www.linkedin.com/posts/aziz-diop-060759209_today-i-had-the-honor-of-giving-a-talk-on-ugcPost-7375692470489341952-jRwK?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgFxeAB4Vk-Qh4yoD9uCsBjRkQ4F-wbNG4"
-                                target="_blank" rel="noopener noreferrer">Aziz Diop: Today I Had The Honor Of Giving A
-                                Talk On</a></li>
-                    </ul>
-                    <p>I also take photos of nature and the city.</p>
-                </div>
-            </div>
-            <div class="grid-item">
-                <div class="grid-image-container">
-                    <!-- Placeholder image for Music interest -->
-                    <img src="setup.jpg" alt="Music Interest" class="grid-item-img">
-                </div>
-                <div class="grid-text-content">
-                    <h3>Music</h3>
-                    <p>I love listening to music because it helps me express myself and stay focused during school. I
-                        also appreciate songs with lyrics, as they sometimes offer meaningful life advice.</p>
-                </div>
+                </article>
+
+                <article class="pin-frame experience-card">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="card-main-split">
+                        <div class="card-body">
+                            <div class="card-header">
+                                <h3 class="card-title"><span class="coord-prefix">02 //</span>Music</h3>
+                            </div>
+                            <p>I love listening to music because it helps me express myself and stay focused during
+                                school. I also appreciate songs with lyrics, as they sometimes offer meaningful life
+                                advice.</p>
+                        </div>
+
+                        <div class="media-panel">
+                            <img src="setup.jpg" alt="Music Interest" width="1560" height="703" class="media-img"
+                                loading="lazy">
+                        </div>
+                    </div>
+                </article>
             </div>
         </section>
     </main>
 
-    <footer id="contact" class="site-footer">
-        <p>Let's connect!</p>
-        <a href="mailto:80alexanderr@gmail.com" class="contact-link">80alexanderr@gmail.com</a>
-        <div class="social-links">
-            <!-- Placeholder for social links -->
-            <a href="https://linkedin.com/in/alexander-roberge" target="_blank" class="nav-pill">LinkedIn</a>
-            <a href="https://github.com/SnowdayAurelion" target="_blank" class="nav-pill">GitHub</a>
+    <footer id="contact" class="site-footer" data-nav-section="contact">
+        <div class="site-footer-inner">
+            <p class="footer-heading">Let's connect!</p>
+            <a href="mailto:80alexanderr@gmail.com" class="contact-link">80alexanderr@gmail.com</a>
+            <div class="social-links">
+                <a href="https://linkedin.com/in/alexander-roberge" target="_blank" rel="noopener noreferrer"
+                    class="action-btn">LinkedIn</a>
+                <a href="https://github.com/SnowdayAurelion" target="_blank" rel="noopener noreferrer"
+                    class="action-btn">GitHub</a>
+            </div>
         </div>
     </footer>
+
+    <dialog id="evidence-modal" class="evidence-dialog" aria-labelledby="evidence-modal-title">
+        <div class="evidence-dialog-header">
+            <h3 id="evidence-modal-title" class="evidence-dialog-title">Preview</h3>
+            <button type="button" id="evidence-modal-close" class="evidence-dialog-close"
+                aria-label="Close image preview">Close</button>
+        </div>
+        <img id="evidence-modal-img" src="websiteicon.png" alt="" width="455" height="456" class="evidence-dialog-img">
+        <div class="evidence-dialog-actions">
+            <a id="evidence-modal-link" href="#" target="_blank" rel="noopener noreferrer" class="action-btn">Open full
+                image</a>
+        </div>
+    </dialog>
+
     <script src="script.js"></script>
 </body>
 
