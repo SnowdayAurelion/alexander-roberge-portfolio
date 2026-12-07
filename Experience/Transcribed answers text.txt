@@ -1,0 +1,485 @@
+Speaker 1 (00:08)
+All right, for questions 0. The next role I'm looking forward is really just an internship in I guess. Not really, data engineering, maybe although, like the last internship, I did the experience I had was and really data engineering at all.
+
+Speaker 1 (00:27)
+I'm really clicked on data. Although it might have been luck, but Yeah, still, so I get state engineering still is a position I'm interested AI engineering, maybe yeah. Both I mean, fusnakia, I'm down as well, though I really want like Because once again, I'm looking for an internship at different companies, so actually maybe not data engineering, just because I want to try something different, maybe AI engineering, a whole stack swe.
+
+Speaker 1 (01:01)
+But although deputy fde, I would love to try fde for sure. That's the intern for that. But basically You know, I already went to PwC as an internship, and now I'm trying to find what I'm looking for is more Like different opportunities.
+
+Speaker 1 (01:20)
+So honestly, I'm okay with, say anything just want to show I love to execute on school. For example, like Yeah, I love creating I love like any position more like entrepreneur I'm looking for because yeah, I'm smart, I could do any anything I want with solutions so yeah. The Samantha Roosevelt.
+
+Speaker 1 (01:45)
+Question 0I guess the one that most is forward is fte. Just because That's more future proof so I'll say like, if I could find rolling, that would be cool.
+
+Speaker 2 (02:12)
+Please, therefore my song to ramp it up for
+
+Speaker 1 (02:16)
+All right now I'm going to answer a question. One
+
+Speaker 1 (02:38)
+All right, so for question 1.1, that is what I'm answering right now question 1.1. Okay? So basically what was painful before is that Okay, so basically the task is that I had to Ensure that.
+
+Speaker 1 (03:04)
+Data was consistent across the sofa. We're mapping data, and there were like there were like, basically the problem with a lot of lookups, so usually, people here we would have done manual lookups. And if we cough the pace between Like so between different Excel's, and we would use filters manually, but what I decided to do is actually use lookup look and formulas and create custom filters and And copying different cells based on these extra lookups, you know, using extra lookups and Yeah, that allowed me to save time, and I use copilot, and these 2 usually would be dynamically because the task is actually complex, so I would do a couple manly, just to make sure I understood, and then I would use cope powder to automate all of that task.
+
+Speaker 1 (04:14)
+And then eventually I would just have a beef formula that I would use to automatically look auto. All the values I need, which would expand across like multiple Excel's, which would have and they all would have dependency on each other. So yeah I was able to do that and save a lot of time, which allowed me to Execute on complex, really complex task.
+
+Speaker 1 (04:43)
+And get it done by the end of the day at high-quality reliable, with no like human manual error. To make the formulas reusable, it just like Usually the situation they would ask would be similar to the same, so I just would have to change like the name of the Excel file in the formula. So yeah.
+
+Speaker 1 (05:11)
+And also I would use copilot to help redept the formula for different situations, and in the end People who ask me, which were the clients, they all said this high-quality was all good. And they were like, how I got to work done super fast, as they didn't have time to set up all the formulas that they had other, more important work.
+
+Speaker 1 (05:54)
+Okay, now I'm going to answer 1.2. Okay, for a question 1.2. Honestly, the estimate is kind of made up.
+
+Speaker 1 (06:07)
+I would just say like, but like, let me rethink it to be more realistic on how many hours a different before. So like, if I were to do it manually. If I were to do it manually, I'll say
+
+Speaker 3 (06:27)
+Guys belongs to me.
+
+Speaker 1 (06:34)
+If I were to do manly, I'll say it would take at least 3 to 4 hours. Manly, because it's really, you really have to be super precise with what you're doing. And you can't do like a mistake.
+
+Speaker 1 (06:56)
+And Then, when I use the formula, it took like under an hour for sure, like almost 30 minutes, actually, 30 minutes like everybody was fast like So let's just say from 3 to like 3 to 4 hours to like 30 minutes to an hour. So that was the percentage.
+
+Speaker 1 (07:27)
+Okay, now I'm going to answer question 2.1.
+
+Speaker 1 (08:31)
+All right, for a question to One example. Was with a client where I would basically do a task. They gave was I need it, especially what I just said before in a previous question.
+
+Speaker 1 (08:53)
+But It was an Excel It was
+
+Speaker 1 (09:21)
+Yeah, to work that I was given with basically an Excel Where?
+
+Speaker 3 (09:46)
+Pushes him out of
+
+Speaker 1 (09:50)
+Yeah, it was an Excel Task where to? Do some data mapping, and They needed me to get Information from A thesis so dsis, which is I'm not sure what a thesis is, but I'm pretty sure it was like a collection of all the already existing databases and how everything maps together, so how to use that as a reference In order to fill these other Databases or not databases, these other clouds that were from another that were from another company. Because each And so for one company and I'll teach her that there are 2 Or As you founder or not found in Hey uh yeah.
+
+Speaker 1 (11:13)
+Safely, I don't know found in the dieses, so Yeah
+
+Speaker 1 (11:29)
+So yeah, to and usually to test they would require, yeah, Leslie wanted to test so I just eat a formula that would look up in the desis for me and just tell me if the value that existed. The complex abode is likely the complicated part Was how there were multiple? Sheets in the dieces, so do you look for each sheet?
+
+Speaker 1 (12:02)
+So I had to look 3 cheat so that required me to Yeah, that required me to actually Make a more complex formula. And you know, the biggest problems I had was just That's a nerve about that. If it's, you know, that's what it did.
+
+Speaker 1 (12:27)
+And So just work doj, that was like the complicated task, and there was always like, task of that, but like with different variations. 4 question 2.2, what proves the quality is Proof equality was Them, just checking manually a couple of the entries to see if I did well, they would just check a couple of the entries randomly and see if it may sense and they would see yeah, it was done well, so that's my answer for 2.2.
+
+Speaker 3 (13:31)
+Questions, that's, you know. Gods border, don't start in chance, mask hush.
+
+Speaker 1 (13:48)
+All right, for questions,3.1 Basically, I decided to Pretty local, yeah, so basically the reason I had to do this, do it all locally with python. Was because On the client-side We weren't allowed. AI APIs, or anything it was like security concern only was copilot.
+
+Speaker 1 (14:23)
+So based on the tools I had, I was able to create a solution under those constraints. So I made, I used so I made a side on. I made a prototype on internal side where I use small data.
+
+Speaker 1 (14:45)
+And then what's the prototype was working, I was able to use it. On client's side Under the constraints, so yeah, and it was pretty well because on client's side, they didn't have the technology that Internal hair so like what PwC's had? So it was They really appreciated it.
+
+Speaker 1 (15:17)
+Mainly just for him staff. It's like, well like Twitter that I would manually like. It's your actual coffee pasting would take like, let's say, like.
+
+Speaker 1 (15:29)
+Minutes, 1015 minutes, but through my solution, it would take like 1 minute, like literally 1 minute it's not hard. So
+
+Speaker 1 (15:53)
+Okay for a 3.2 numbers or a 3.2.
+
+Speaker 1 (16:33)
+I mean, for a question 3.2 There wasn't really anything that broke because It was, it was a very predictable PowerPoint, like I just had to play toders. I had place holders in the PowerPoint. It did not break at all.
+
+Speaker 1 (16:52)
+It was like if there was information that did not was not found, then it just wouldn't be used. So yeah You know,3.3.
+
+Speaker 3 (17:20)
+Questions that you're
+
+Speaker 1 (17:48)
+For question 3.3, let's say that yeah. With able to use it To help save a lot of time on my work, you said locally. On the client-side, which is really nice, so it just saves a lot of time and just made my work more efficient, and only since the work was kind of niche, not many other clients used it.
+
+Speaker 1 (18:16)
+So But. Yeah, I used to a lot and it just took 2 days so it was a great investment of time. Okay, now question 4.1.
+
+Speaker 3 (20:28)
+Questions.
+
+Speaker 1 (20:42)
+Okay, so for 4.1. There were 2 other developers. While I was working on it with 2 other interns And they're both one lead who was a associate
+
+Speaker 1 (21:24)
+There was one.
+
+Speaker 3 (21:34)
+Cecily yoga.
+
+Speaker 1 (21:41)
+Yeah, there was one When pr did that, we kind of broke the code. But also fix the quota as well. It's like explaining the technical document I had like the full experience.
+
+Speaker 1 (22:08)
+But basically it was like Yeah, basically it was like, yeah, I don't remember the exact details I would explain in the full experience mark down file, but basically it was like I had Had pushed a pr which got accepted And it ended up
+
+Speaker 3 (22:43)
+I know that no one Pushes this musketeer.
+
+Speaker 1 (22:53)
+It ended up like somehow breaking the deployment, like the life deployment. Because there was a issue with how the Asia deploy Pile with syda. Where if there was a file that was larger than like a certain amount of megabytes, it would just break the code, it wouldn't be able to upload, so it would result in error.
+
+Speaker 1 (23:26)
+And there's like another Asia. Third, if you had to use 2 big 3. I forgot exactly what it was, but I ended up like finding it and like setting it up and fixing the issue like wasting, like, like 20 minutes.
+
+Speaker 1 (23:43)
+And then the entire repo and deployment file, which is more optimized and ready So that mistake would happen again. So Yeah, I created a problem, which also What was a solution? I guess.
+
+Speaker 1 (24:30)
+But overall, like, yeah, it was just like a lot of pr. And actually, I guess basically what I learned most of it most from it is like how to test locally, without actually destroying the life deployment or needing to test the live deployment. So I already knew how to just Pretty similarly, what I needed locally.
+
+Speaker 1 (24:56)
+So Yeah, that was good. I guess anyways, that's what I got for 4.1. Not the best answer but whatever.
+
+Speaker 1 (25:10)
+Okay, now I'm on 5.1.
+
+Speaker 1 (25:28)
+For a crushing 5.1 without actually extending an existing internal code base and the stack libraries I personally use was not really personal, was used by AI, but I did the research at the research made like different solutions and find the best fit. So that's something I personally did.
+
+Speaker 1 (26:48)
+Yeah, you know, it's whatever eurota was. The Libraries that were used. I didn't really use editor too much.
+
+Speaker 1 (26:58)
+It's so But did you Yeah, I don't really really think any of them ask you too much, especially, but yeah, there's more we're just coding with, say I of course. Okay, now question 5.2.
+
+Speaker 1 (27:41)
+All right, so yeah, for 5.2. Basically the graph was extremely unoptimized. And I'm Yeah, grassroots are a very, very unoptimized.
+
+Speaker 1 (27:59)
+And So super laggy, when you would see all the nose interact with each other. Uh, so yeah. So basically I optimize this, it was super smooth, too switch to like I think it was neo for JI do switch to Ooh, sober smoother after that.
+
+Speaker 1 (28:30)
+For the trade-off, I mean I think it was just like I had to change the The original infrastructure. But it wasn't that bad, because you know of AI. So Another thing was like The graph information A lot of like random Like you had random details, you didn't need that the client didn't have to know like I think the idea of the node, so I remove that.
+
+Speaker 3 (29:33)
+Yeah, you know.
+
+Speaker 3 (29:45)
+They've got to sue him also recouti, the one
+
+Speaker 1 (30:17)
+Yeah, I'd read a nice feature though. Like Defend, like the Dependency visual, but there wasn't really any trade-off. I just really made it better, so whatever.
+
+Speaker 1 (30:39)
+For a question 5.3, basically, I recorded a demo There was like a like 2 minute demo video of the product. And I had my part recorded as well, I voiced over it. And then when the demo video was showed to potential clients, one of them did take it.
+
+Speaker 1 (31:02)
+And Yeah When the clients do like the product So And yeah, they wanted us to continue it and customize it with the theme. So that was really good. And I'm not sure if you're allowed to fit actual client, but I was just sitting in case But maybe don't write it because it might be confidential, but it was the quebec government.
+
+Speaker 1 (31:41)
+So you know, at the cubic government being inclined is pretty impressive. And can now question 6.1
+
+Speaker 3 (33:29)
+Their viewpoint.
+
+Speaker 3 (33:42)
+Hey, both, we have also put in the wildebe.
+
+Speaker 3 (34:29)
+Ah, wonder.
+
+Speaker 1 (34:51)
+Okay, so basically for the UI. So question 6.1, the mistake I kind of stopped making was Let's say. It was So do you I was like, kind of overcomplicating?
+
+Speaker 1 (35:13)
+The visuals, because I really want to be creative and Make, like cool, fancy visuals that captures user's eye. So basically what I was doing was almost making landing pages. But so like landing pages, I would like, catch a user's attention as soon as they join it, so they stay on it.
+
+Speaker 1 (35:40)
+But. But what my mentor wanted was To just actually have Like a more simple, more professional, like still really cool. But like more professional page, he wanted a more login page just to Allow.
+
+Speaker 1 (36:13)
+Like Our clients to log in into A Yeah, something that feels good professional. So Yeah That was something that was a mistake to kind of break and to learn how to keep it simple and really professional. So yeah
+
+Speaker 1 (36:46)
+Also, not the mistake was, I was trying to recreate the entire UI. And creating the different prototypes and react, which was kind of complicated because you'd have to redeploy. The entire You have to like you have to do mpm, Dev.
+
+Speaker 1 (37:11)
+Run. So just redeploy, the entire UI and react, which is complicated and everything could have just been done with hmml files, which was much lighter. So I just saturational files and it was so much faster for the agent, a useless tokens, and it was so much lighter and easier to run so
+
+Speaker 1 (37:47)
+All right now I'm going to answer questions 7.1
+
+Speaker 3 (38:35)
+Questions, that's, you know.
+
+Speaker 1 (39:00)
+Okay, so for 7.1. Basically what I try to do a thing Yeah, so I was trying to Down a path where it would have like trapoids. Like a cool chaploid pattern that was faded in the background, like a trapoloid grid.
+
+Speaker 1 (39:28)
+And You know, when I did all this, I was Yeah, and I did it because it looked like the company's logo And it was kind of cool because like shifting back-and-forth which I based off like. Like almost, it was like jagged shifting, which are based off almost a clock. And others looked up at the math of a like, I looked at the math Of like phenomena that are similar And yeah clock like the motion of a grandfather clock.
+
+Speaker 1 (40:11)
+Was Or like the emotion of a watch mechanism I forgot I forgot to exact A phenomenon, but either way, I looked at Wikipedia for it anyway, so it doesn't really matter. But basically the vision I had like a cool clock as we pattern. But what he wanted was in the end, like after some iteration, real we realized what he wanted was more like simple like clouds, so we had like a cloud simulation Which looked?
+
+Speaker 1 (40:44)
+The pretty nice and he really liked that so I was trying to do some more complex stuff. Another thing I tried to do was like almost have since the Another thing I try to assist the The service was about like calculating. Cloud costs had it, where there was these floating parallelograms.
+
+Speaker 1 (41:11)
+That we're floating up of like up from the bottom to screen, and then you could like, hover your mouth over, and then it would drop make the pillow gram fall into a bucket, and there's like 4 buckets that I could fall in at the bottom. And like it was just like one was for AI. One was for storage one, with for CPU.
+
+Speaker 1 (41:33)
+So yeah, I'll just amaze something creative like that. But You said yeah, it wasn't a professional. It was more like a game.
+
+Speaker 1 (41:43)
+Although it would be great for heading, but once again that was indivision, so yeah, once understood his vision, then I was able to do a cloud thing more simple designed, and he really loved it. It was really nice. Okay, for 7.2.
+
+Speaker 1 (42:02)
+Okay, yeah, for question 7.2. Yeah, the templus hour is just like a whatever. I just made that shut up, but like I'm just facing it off the time I spent.
+
+Speaker 1 (42:13)
+So let me give a more realistic number. So let's say that. I spend I guess in total iterating.
+
+Speaker 1 (42:28)
+I spent around like, let's say. I mean, like, I guess around like 20. 20 hours, because I have to redo the entire UI.
+
+Speaker 1 (42:48)
+Familiarly, I'm about that seems like a lot, so let's just say, like 15 hours. It's funny, yeah, let's say 15 hours. 15 hours in total.
+
+Speaker 1 (43:00)
+I saved his time, it took like, let's say like
+
+Speaker 1 (43:54)
+Yeah, I don't know. Let's say like it took. Throughout 3:03 hours of work 3 hours of like me trying stuff, not understanding his vision, like me, trying to do the lining page, and then after the other rest of the 15 hours was me actually executing in the way he wanted and being aligned.
+
+Speaker 1 (44:16)
+So I was a coach of both with him like it took like 3 Let's say 2 hours, let's say like 3 no, yeah, let's say like 3 hours to like kind of just teach me like some of me trying to go a certain path then 3 hours would be coachable learning the methods I needed like looking up at YouTube videos finding the best techniques and Also. Yeah, let's say also learning about the doing cloud in parallel. And like Having the agents of parallel I guess what was impressive was that like I was able to upskill myself by like he didn't teach me about like he didn't teach me about Using agents in parallel But let's say it was obscure myself used to be more efficient and save more time, which was cool.
+
+Speaker 1 (45:16)
+That's just like another thing to mention, honestly like it was more. I was really proactive, trying to save time. And still get high-quality But like him teaching, like the method, he uses to do UI since he's really trained, and you've been doing it for a while, I reapply, he took like 3 hours around to teach in like 3 hours of like me trying myself, and then, and then after that In like, the 3 hours also included Me trying to do more of a landing page rather than A Rather than a homepage, whatever a login page Okay, now I'm going to answer 8.1.
+
+Speaker 1 (46:10)
+Yeah, here it was. Just like Yeah, the specific design is what I explained for with the parallelograms. Just was it was Too fancy it was like almost too distracting, because I wanted to capture the attention of people who land on a page, but once again it wasn't about landing so Yeah, through that way, and I did something more simple, like gradients and clouds, so I once again another thing I didn't mention, but like you know, I redesigned the entire, not just the landing page, but also the dashboards and everything dashboard the buttons, the loading of the dashboards or litchy, everything and then you know how the tweaks tweaks bar to Yeah, to explore, to allow me to find tuna, had the variations and all that yeah, anyways, I think that's already written down, it just wanted to mention again.
+
+Speaker 1 (47:19)
+Okay, for a question 9.1.
+
+Speaker 1 (48:19)
+Okay, so for 9.1 I ran 3 at the same time. And how I set it up was basically I had A bash file. That I could run With a parameter, and this parameter would Would be the name of the new branch?
+
+Speaker 1 (48:44)
+So I run that in the terminal VS Code, and then that would Later, B. And then that would create a new work tree and open that automatically in another vehicle window. And then I was able to use the Claude.
+
+Speaker 1 (49:05)
+Chat panel in each VS Code to work on that. To start generating a new type of design And yeah, so basically it created a work tree officially using GitHub. And then it would open it separating VS Code And then are they able to just name it like, okay one is for cloud?
+
+Speaker 1 (49:29)
+Or like, one is for cloud design. One is for the parallelogram design. One is for more of a gradient design.
+
+Speaker 1 (49:36)
+Then from there, I was able to Just have them all, start on different variations. At the exact same time, could the issml at the exact same time? And then from there, too, like continue to expand into each work tree and create more variations of the similar design.
+
+Speaker 1 (49:59)
+And then after I was done I was just able to Remerge, wish work trial like the best, which designed. I like to Beth back into the original branch.
+
+Speaker 1 (50:21)
+Okay, for now question 9.2. Nothing really went wrong. It just took a while for me to figure out how to do it officially as I was looking for existing solutions online.
+
+Speaker 1 (50:41)
+But I really couldn't. So I just kind of made my own solution. Yeah, that's kind of what I do often I just, I don't really like, I'm really good at just finding Existing solutions.
+
+Speaker 1 (50:54)
+Online in terms of like keto, but also I know how to create my own solutions. If I can't find an existing solution, and I'm always able to create, like specific solutions for companies, because like, you know, I did find some existing solutions along to just like I couldn't use it because of company restrictions, so I'm really good at just using the tools I have, which is, yeah, it's a pretty good skill I have actually All right now I'm answering question. 10.1
+
+Speaker 1 (52:15)
+Okay? So basically Yeah, so Let's say like, what's Well, I think I was able to do was I mean, it's pretty simple, so one concrete example is that the elementary sentual of A Of a weather forecast that you, I And it was like 2 per simple, super clean, and then you know, I simply just took a screenshot and sent that to you. Claude, and then it remade it like basically perfectly well like in our context, but I guess that's not as impressive.
+
+Speaker 1 (53:05)
+So what's really impressive is that In obsidian. In obsidian canvas, I made, I found I went online, and I found a bunch of super interesting natural phenomenons on Wikipedia. And from there able to Great, visuals of each one, but I just copying the text from Wikipedia and sending those that text and formulas to Claude, so they have to resimulate it into a UI, and it made some really beautiful UI, so I'll say like, that is how I got existing.
+
+Speaker 1 (53:48)
+Concepts that you concrete UI spec So yeah, and I would just like I'll have it all visualized on canvas, and then I'll choose each one of them and then I'll like, write my own little ideas, take a little bit of points of how I might want to adapt it to be visual on a UI and yeah, maybe that's pretty cool. It's fun. And also I use dribble, of course, dribble.com to find existing Uis, and I would just scroll it and you know, screenshot some ideas that are really like and just click that also in upcoming canvas.
+
+Speaker 1 (54:25)
+So it had like a creative vision board.
+
+Speaker 1 (54:55)
+Okay, now I'm going to answer question 11.1.
+
+Speaker 1 (55:31)
+Okay, yeah, so okay, that's a good question for 11.1. Yeah, I was presented to partner directors and clients. So like actually all of them and So it had to be approved first by a partner.
+
+Speaker 1 (55:46)
+Which was And then, you know, thought to be approved by a director which was 2 directors actually. And of course have to be approved by an associate, the one who is hosting that project. So Yeah, and then it yeah and then the decision it followed was once again the acceptance of equipment Government of the equipment government so wanting to use it, which I'm not allowed not sure if I'm allowed to say the equipment government, but yeah, either way a big a big big governmental client took it.
+
+Speaker 1 (56:29)
+So All right now I'm going to answer a question 12.1.
+
+Speaker 1 (58:39)
+Yeah, there wasn't any other ones any other. Solutions, I thought of like on my own. All right, next question is 13.1.
+
+Speaker 1 (59:16)
+Yeah, okay. Well for 13.1 a concrete example is how me and 2 other interns we went to Toronto PwC office, so we went outside of Montreal, we went outside of the original office. We Associated, and we had a work, we had our own work trip which we paid for and to go to Other offices, such as Toronto and Ottawa And yeah, of course, we went there, we spoke got along with the Partners and Yeah, we spoke to a partner at Toronto, and we spoke to a partner at Ottawa, and we got what we're doing well long well, of course, and yeah, it just shows our dedication and how I was really integrated into the community at PwC, like I got along with everyone.
+
+Speaker 1 (01:00:19)
+In terms of Being a socially chill where, you know, I would have a group of other interns where we could go in. And present ourselves and expose ourselves to even more professionals confidently knowing that we would remain to have a good reputation, and I think that's I think that's really good. Plus I had a really good relationship with A With a senior associate where we go along and plus I went raw climbing with another associate, so had outings went to a lot 5-7 us in terms we made our own psychosettes as well.
+
+Speaker 1 (01:01:21)
+And yeah, it just really. So I was so s*****. Chill I was really social communicate, well presented to myself.
+
+Speaker 1 (01:01:27)
+Well how to get reputation. So yeah. Okay, now man's throwing 14.1.
+
+Speaker 1 (01:02:40)
+I mean, like, for 14.1. I mean, I guess nothing really came out of it. Just Play.
+
+Speaker 1 (01:02:52)
+In terms of the projects but like I love it was just like learning from them. We had a lot of coffee chats so yeah, that was the outcome having lots of coffee chats. So like we went outside of my like after having many coffee chats at Montreal, we went to Ottawa and Toronto to get even more so, yeah.
+
+Speaker 1 (01:03:36)
+You're now answering question 15.1
+
+Speaker 1 (01:03:54)
+Oh, no okay, yeah, okay, so for obsidian, this is pretty valuable, actually. So with obsidian, I was able to Keep track of all my task and have deadlines for each one. And priority, so I was able to keep track of all of the tasks, anything ahead, I'll just write in my daily note, and then there was a main note that would click go through my tiger city.
+
+Speaker 1 (01:04:23)
+And Yeah, go through my entire group city and then collect all the tasks and put in one spot. And also I kept track of all the coffee shops I had with everyone and also wrote all their advice as well. So after the coffee chat I would go I would make a note for everyone for each person and then Card it out, also, what was interesting was just I don't know for each person and you could reference other notes and obsidian, so they would reference other people to other people.
+
+Speaker 1 (01:04:59)
+And then I was able to in a graph that was made obsidian, I was able to see everyone and how they connected to each other. Which was interesting? But like, that's just more for fun.
+
+Speaker 1 (01:05:15)
+Yeah, really? It was just managing deadlines and task. Having documentation, keeping quick notes notes like a referee later, and it just I was like the most organized person and actually one result with that.
+
+Speaker 1 (01:05:29)
+Other interns and associates were actually interested in my workflow on how I organized my work, and this is something I did since day one since I do it, my personal life like for years before, like, I have years of experience in a subsidium, so I was able to help other Workers interns and associates to set up their own obsidian. Which was really cool. So they had their own local, secure, no taking system, and I had expertise to customize it in any way I wanted.
+
+Speaker 1 (01:06:00)
+So I was able to guide them in any way they wanted to cheat, use it for themselves. So since day one I already upskilled, everyone essentially
+
+Speaker 1 (00:06)
+All right now, I'm gonna answer a question 16. 16.1.
+
+Speaker 1 (00:30)
+Okay. Well When I use most daily with Stephanie skills or use the skill finding skill you know, we've tried to I'm sure I found a skill that matched what I had to get done. And in the end, you had to secure youth most with the met met Park skill I learned how to use that well with respect skill with the grillami skill and yeah, I'm just in the habit of finding skills for what I need, which is really nice.
+
+Speaker 1 (01:35)
+Yeah, I would just show you them. I'll just try to use skills that Would help. Me feel like I'm really engineering.
+
+Speaker 1 (01:46)
+Rather than vibe, coding The show for me what that means. Is first having a blueprint ready, so they get speck ready for what you want to get done constantly. You can get help to keep track.
+
+Speaker 1 (02:02)
+Ensuring that you that the AI has the context it needs. So grill me is good and just me being very specific on what I'd like to get done. And always showing that I have the right tools Before I deride, infrastructure before starting for like, doing my research before coding to finding what programs I want to use, I would also always make sure I look for existing solutions, so I don't re-engineer or reinvent the wheel as well.
+
+Speaker 1 (04:14)
+I don't know I can't really, for example, when called just something wrong. And I had to constrain it. And I don't feel random, don't know how to answer that.
+
+Speaker 1 (04:22)
+Okay, now mom question 17.1.
+
+Speaker 1 (04:47)
+I mean, for client facing, it was just like I would, they would give me task. I would verify Like what like very repeatedly, would they? They said, like, verify, understood, and ask any questions on any nuances.
+
+Speaker 1 (05:04)
+And then then I'll just start under work and after doing if it was like a big complex type of work, I would do, such as automating or doing repetitive task. I would ask a couple questions. I mean, I would do a couple examples first, and then after verify with them if it's good.
+
+Speaker 1 (05:24)
+Before continuing to ensure that Or do the rest of the work? I'm not doing it in the wrong direction. And often other thing I did was I would do like 20 minutes of trying something on my own.
+
+Speaker 1 (05:40)
+Before asking questions, and I feel like that's a good amount of time. Oh, communicate with. I tried as well.
+
+Speaker 1 (05:53)
+Yeah, so for the communication, it was just like verifying understood, and make sure not going the wrong path. Yeah, and hopefully being transparent. And what I tried, what tools I used, and yeah Okay, okay, now mind question 18.1.
+
+Speaker 1 (06:41)
+I mean, I would use this in, I would expect my stuff before. But I'll just use it in VS Code, of course. And yeah.
+
+Speaker 1 (06:55)
+And it was definitely useful for the UI, like that's when or not UI, I mean I used to for the For the buddy, intern I set up because I would have a spec file and I would plan. Make sure the spec file is perfect. And ensure that, in phases as well, and like, how to hedgehog boxes, as well to keep track of what was done or not done yet.
+
+Speaker 1 (07:25)
+And yeah, just you said And yeah, it's really nice, oh, by the way, just remembered for the UI project I use impeccable. I want to get specific. But I used to impeccable skill or very often.
+
+Speaker 1 (07:41)
+Yeah
+
+Speaker 1 (07:53)
+Yes, I think I already answered this before okay now. On question 18.2.
+
+Speaker 1 (08:51)
+Yeah, so The concrete concrete. Feedback given by my buddy lesusia. Was that it may be too similar like similar to Microsoft Teams, but they could just use Microsoft Teams.
+
+Speaker 1 (09:10)
+To communicate and to keep track of that, there was like other super simple solutions like Excel, so I had to like, think of how My solution was Not could not be replaced by a most simple solution Because it had features that were worth it, and features that were worth, it were like
+
+Speaker 1 (10:15)
+I mean, the features I made it worth. It was It would collect all student like it would like students would give feedback In late tips for future students and coaches would give feedback to the students, and then it would collect all that in a separate database like in one database and then an AI would go through it and find data. Let me find tips, let me that path interns have been through before based on the tasks that the new internet is doing, and it would hope that new internet by just letting it know.
+
+Speaker 1 (10:57)
+Some guidance from path interns or tips from path coaches. So it would just be centralized space instead of each intern experience being separate and lost. So that was like this stunning feature.
+
+Speaker 1 (11:12)
+And why stop? Which is because I had other projects to do That were more important. And you know yeah.
+
+Speaker 1 (11:28)
+Okay, now I'm on question 19.1.
+
+Speaker 1 (12:33)
+Okay, so for a 19.1. What was causing using high token usage was just How the PowerPoint would need to always recreate the PowerPoint from scratch and how to clod code worked. It would re-read.
+
+Speaker 1 (12:53)
+The PowerPoint. Take screenshots of each one and then regenerate it and keep iterating on itself over and over again, without any input from the user, and it'll do that like 3 times and so it has like a really nice result. And it would just keep adjusting your sheeps and elements, and all of that, so that's why it took a lot So Yeah, because it was imperfect on individual iterations, but through many iterations together, it was pretty good.
+
+Speaker 1 (13:28)
+And yeah, so it was really pretty good for creating a PowerPoint initially, and I've also had context of the PowerPoint, template. And then for editing, it would It recreating the entire PowerPoint with Creating an entire PowerPoint would take way too much. We take away too much tokens, just for small editors, so that's why I decided to use copilot.
+
+Speaker 1 (14:02)
+Microsoft Copilot, because it was on a different plan of tokens would do so it wouldn't cost a company as much, and also Copo, pollet, PowerPoint. Ability was way more optimized for just quick stuff, and It wasn't great at like ensuring that it was aligned with the PwC brand which is why we had cloud PowerPoint. But it was great for like, just doing general edits and the PowerPoint, so that's how I offloaded it and Yeah The variations I tested already were like.
+
+Speaker 1 (14:38)
+Trying to just edit the cloud PowerPoint skill itself to sure, it's able to edit powerpoints, well, that's using less tokens by just Um, U. I don't know creating like a sub skill in it, but that didn't work at all, because it still would have to recreate everything from scratch, so just wasn't worth it. So I try to keep it on the cloud skill, cloud skill PowerPoint, but I realize that now I have to eventually go into copay as well, copale had to be involved, and yeah.
+
+Speaker 1 (15:18)
+So I mean, like a custom copa other agent, just for editing. PowerPoint skills. And adjusting it, allowing there to be drawings, like allowing sketches to be into drawings, you know I also had context with PwC PowerPoint template and yeah, it just worked much better editing with existing PowerPoint.
+
+Speaker 1 (16:14)
+Okay? So For question 19.2.
+
+Speaker 1 (16:43)
+We've got a 19.2
+
+Speaker 1 (16:56)
+They will have a measured token usage, which is using sash usage and Claude, and then for a cool place since I didn't really have The token usage Yes, I didn't really have a token usage counter. I would just ask copellette to estimate how many tokens it used in that chat yeah. And for quality, it was just like, just based on my eye, just based on Ensuring there wasn't like random like misuse shapes or overlappings or anything.
+
+Speaker 1 (17:38)
+So yeah And yeah, a finger read to you, though, when workforce found, which was just Using PowerPoint to create the skill, create create the original PowerPoint, and then you think color 2 do to edit it, do more fine edits. For 19.3.
+
+Speaker 1 (18:17)
+For 19.3.
+
+Speaker 1 (18:33)
+So far, oh, who's going to use it? It's going to be the entire cloud data AI team? And no one really reviewed it yet as too in progress.
+
+Speaker 1 (18:43)
+But I'll update that soon. But let's just say, let's just assume as he's already going to be used. So let's just say it's used by the cloud data and AI team fwc.
+
+Speaker 1 (18:55)
+And definitely going to be used by future interns Because basically what could happen is that future interns, they would for them to easily get into projects safely, projects, other projects in the company would ask these interns to create powerpoints for them, so interns would have safe work to do and be exposed to what type of work is happening. PwC and different types. Of projects, so it's just like safe intern work, do you start them off with?
+
+Speaker 1 (19:28)
+So that's how it's going to be used. And that's how it's going to be framed. It's like, basically it's gonna allow interns are going to upskill, the PowerPoint skill after I show them the best workflow, and how to optimize it, and then they'll be able to continue to find ways to optimize it.
+
+Speaker 1 (19:42)
+And I'm going to like make a guided video on how I'm gonna make a guide a video on best way to use The skill and then they'll be able to watch it and see on when they enter and continue to improve it, fail. It's kind of the plan.
