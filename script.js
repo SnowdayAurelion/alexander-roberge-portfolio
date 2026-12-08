@@ -110,11 +110,20 @@ document.addEventListener("DOMContentLoaded", () => {
     const heroBox = document.getElementById("hero-frame");
     const pwcCard = document.getElementById("pwc-card");
     const rollingCard = document.getElementById("rollingcards-card");
+    const mobileMedia = window.matchMedia("(max-width: 768px)");
+
+    let wireRafId = 0;
+    let lastWireKey = "";
 
     const drawWires = () => {
+        wireRafId = 0;
         if (!stage || !wireSvg || !heroBox || !pwcCard || !rollingCard) return;
-        if (window.innerWidth <= 768) {
-            wireSvg.innerHTML = "";
+        if (mobileMedia.matches) {
+            if (lastWireKey !== "hidden") {
+                wireSvg.innerHTML = "";
+                wireSvg.removeAttribute("viewBox");
+                lastWireKey = "hidden";
+            }
             return;
         }
 
@@ -125,25 +134,44 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const w = Math.max(1, Math.round(sRect.width));
         const h = Math.max(1, Math.round(sRect.height));
-        wireSvg.setAttribute("viewBox", `0 0 ${w} ${h}`);
 
         const topEntryX = Math.round(hRect.left - sRect.left + hRect.width * 0.28);
         const heroTopY = Math.round(hRect.top - sRect.top);
         const heroBotY = Math.round(hRect.bottom - sRect.top);
         const busSplitX = Math.round(hRect.left - sRect.left + hRect.width * 0.5);
         const pwcTopY = Math.round(pRect.top - sRect.top);
+        const pwcBotY = Math.round(pRect.bottom - sRect.top);
         const pwcMidX = Math.round(pRect.left - sRect.left + pRect.width * 0.5);
         const rollTopY = Math.round(rRect.top - sRect.top);
         const rollMidX = Math.round(rRect.left - sRect.left + rRect.width * 0.5);
 
+        const isStacked = rRect.top >= pRect.bottom - 4;
         const midGapY = Math.round(heroBotY + (pwcTopY - heroBotY) * 0.5);
 
-        const paths = [
-            `M ${topEntryX} -28 V ${heroTopY}`,
-            `M ${busSplitX} ${heroBotY} V ${midGapY} H ${pwcMidX} V ${pwcTopY}`,
-            `M ${busSplitX} ${midGapY} H ${rollMidX} V ${rollTopY}`,
-        ];
+        const heroToPwc =
+            Math.abs(busSplitX - pwcMidX) <= 1
+                ? `M ${busSplitX} ${heroBotY} V ${pwcTopY}`
+                : `M ${busSplitX} ${heroBotY} V ${midGapY} H ${pwcMidX} V ${pwcTopY}`;
 
+        const paths = [`M ${topEntryX} -28 V ${heroTopY}`, heroToPwc];
+
+        if (isStacked) {
+            const stackGapY = Math.round(pwcBotY + (rollTopY - pwcBotY) * 0.5);
+            paths.push(
+                Math.abs(pwcMidX - rollMidX) <= 1
+                    ? `M ${pwcMidX} ${pwcBotY} V ${rollTopY}`
+                    : `M ${pwcMidX} ${pwcBotY} V ${stackGapY} H ${rollMidX} V ${rollTopY}`
+            );
+        } else {
+            paths.push(`M ${busSplitX} ${midGapY} H ${rollMidX} V ${rollTopY}`);
+        }
+
+        const wireKey = `${w}x${h}:${paths.join("|")}`;
+        if (wireKey === lastWireKey) return;
+        lastWireKey = wireKey;
+
+        wireSvg.setAttribute("preserveAspectRatio", "xMinYMin meet");
+        wireSvg.setAttribute("viewBox", `0 0 ${w} ${h}`);
         wireSvg.innerHTML = paths
             .map(
                 (d) =>
@@ -152,6 +180,28 @@ document.addEventListener("DOMContentLoaded", () => {
             .join("");
     };
 
+    const scheduleDrawWires = () => {
+        if (wireRafId) return;
+        wireRafId = window.requestAnimationFrame(drawWires);
+    };
+
     drawWires();
-    window.addEventListener("resize", () => window.requestAnimationFrame(drawWires));
+    window.addEventListener("resize", scheduleDrawWires);
+    window.addEventListener("load", scheduleDrawWires);
+    if (typeof mobileMedia.addEventListener === "function") {
+        mobileMedia.addEventListener("change", scheduleDrawWires);
+    }
+    if (window.visualViewport) {
+        window.visualViewport.addEventListener("resize", scheduleDrawWires);
+    }
+    if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(scheduleDrawWires);
+    }
+    if ("ResizeObserver" in window && stage && heroBox && pwcCard && rollingCard) {
+        const wireObserver = new ResizeObserver(scheduleDrawWires);
+        wireObserver.observe(stage);
+        wireObserver.observe(heroBox);
+        wireObserver.observe(pwcCard);
+        wireObserver.observe(rollingCard);
+    }
 });
