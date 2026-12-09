@@ -204,4 +204,70 @@ document.addEventListener("DOMContentLoaded", () => {
         wireObserver.observe(pwcCard);
         wireObserver.observe(rollingCard);
     }
+
+    // Lazy-render expandable Mermaid diagrams only when opened so SVG sizing is accurate
+    let mermaidInitialized = false;
+    const ensureMermaid = () => {
+        if (window.mermaid) {
+            if (!mermaidInitialized) {
+                window.mermaid.initialize({
+                    startOnLoad: false,
+                    theme: "base",
+                    themeVariables: {
+                        darkMode: true,
+                        background: "#0B0E11",
+                        primaryColor: "#14191F",
+                        primaryTextColor: "#E6EDF3",
+                        primaryBorderColor: "#00BCD4",
+                        lineColor: "#00BCD4",
+                        secondaryColor: "#1A2028",
+                        tertiaryColor: "#0B0E11",
+                        fontFamily: '"Work Sans", sans-serif',
+                    },
+                });
+                mermaidInitialized = true;
+            }
+            return Promise.resolve(window.mermaid);
+        }
+        return new Promise((resolve, reject) => {
+            const existing = document.querySelector('script[data-mermaid-cdn="true"]');
+            if (existing) {
+                existing.addEventListener("load", () => ensureMermaid().then(resolve, reject), { once: true });
+                existing.addEventListener("error", reject, { once: true });
+                return;
+            }
+            const s = document.createElement("script");
+            s.src = "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js";
+            s.dataset.mermaidCdn = "true";
+            s.onload = () => ensureMermaid().then(resolve, reject);
+            s.onerror = reject;
+            document.head.appendChild(s);
+        });
+    };
+
+    const renderMermaidDetails = async (details, idx) => {
+        if (!details.open || details.dataset.mermaidRendered) return;
+        const wrap = details.querySelector(".mermaid-wrap");
+        const source = details.querySelector(".mermaid-source");
+        if (!wrap || !source) return;
+        const code = source.textContent.trim();
+        if (!code) return;
+        try {
+            const mermaid = await ensureMermaid();
+            const { svg } = await mermaid.render(`mermaid-diagram-${idx}`, code);
+            wrap.innerHTML = svg;
+            details.dataset.mermaidRendered = "true";
+        } catch (err) {
+            console.error("Mermaid render failed:", err);
+        }
+    };
+
+    document.querySelectorAll("details[data-mermaid-diagram]").forEach((details, idx) => {
+        if (details.open) {
+            renderMermaidDetails(details, idx);
+        }
+        details.addEventListener("toggle", () => {
+            renderMermaidDetails(details, idx);
+        });
+    });
 });

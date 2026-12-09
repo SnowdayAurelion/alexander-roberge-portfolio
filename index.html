@@ -81,7 +81,8 @@
 
     <main id="main-content" class="page-shell">
         <div id="schematic-stage" class="schematic-stage">
-            <svg id="schematic-wires" class="schematic-wires" preserveAspectRatio="xMinYMin meet" aria-hidden="true"></svg>
+            <svg id="schematic-wires" class="schematic-wires" preserveAspectRatio="xMinYMin meet"
+                aria-hidden="true"></svg>
 
             <section id="hero" aria-label="Introduction">
                 <div id="hero-frame" class="pin-frame hero-frame">
@@ -105,9 +106,68 @@
                         <p class="hero-lead">The world of work is constantly changing. Therefore, adaptability is the
                             key
                             for 2026. And the A in my name does not stand for Alexander, it stands for Adaptability.</p>
-                        <div class="hero-actions">
-                            <a href="#contact" class="action-btn action-btn--primary">Let's connect</a>
-                            <a href="#bio" class="action-btn">Read full bio</a>
+                        <div class="hero-actions-stack">
+                            <div class="hero-primary-grid">
+                                <a href="#contact" class="action-btn action-btn--primary">
+                                    <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                        <path d="M2.5 3.5h11v8h-7l-3 2.5v-2.5h-1v-8z" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linejoin="round" />
+                                    </svg>
+                                    <span>Let's connect</span>
+                                </a>
+                                <a href="#bio" class="action-btn">
+                                    <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                        <path d="M3.5 3h9M3.5 6.5h9M3.5 10h6M3.5 13h4" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" />
+                                    </svg>
+                                    <span>Read full bio</span>
+                                </a>
+                            </div>
+
+                            <div class="social-grid-bracket">
+                                <div class="social-grid">
+                                    <button type="button" class="action-btn action-btn--grid action-btn--inert"
+                                        aria-disabled="true">
+                                        <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                            <path d="M8 2.5v7.5m0 0L5.2 7.2M8 10l2.8-2.8" stroke="currentColor"
+                                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M2.5 11.5v1.5a.5.5 0 0 0 .5.5h10a.5.5 0 0 0 .5-.5v-1.5"
+                                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                                        </svg>
+                                        <span>CV</span>
+                                    </button>
+                                    <a href="mailto:80alexanderr@gmail.com" class="action-btn action-btn--grid">
+                                        <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                            <rect x="2" y="3.5" width="12" height="9" rx="1" stroke="currentColor"
+                                                stroke-width="1.5" />
+                                            <path d="M2.5 4.5L8 8.8l5.5-4.3" stroke="currentColor" stroke-width="1.5"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                        <span>Gmail</span>
+                                    </a>
+                                    <a href="https://www.linkedin.com/in/alexander-roberge/"
+                                        class="action-btn action-btn--grid" target="_blank" rel="noopener noreferrer">
+                                        <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                            <rect x="2" y="2" width="12" height="12" rx="1.5" stroke="currentColor"
+                                                stroke-width="1.4" />
+                                            <path d="M5 7v4.5M5 4.75v.05M7.75 11.5V7m0 1.4c.4-.9 1.2-1.4 2-1.4 1.1 0 1.75.75 1.75 2v2.5"
+                                                stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg>
+                                        <span>LinkedIn</span>
+                                    </a>
+                                    <a href="https://github.com/SnowdayAurelion" class="action-btn action-btn--grid"
+                                        target="_blank" rel="noopener noreferrer">
+                                        <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                            <path
+                                                d="M6.2 13.5v-1.8c0-.5.2-.9.5-1.1-1.7-.2-3.4-.8-3.4-3.6 0-.8.3-1.5.8-2-.1-.2-.3-1 .1-2.1 0 0 .6-.2 2 .8.6-.2 1.2-.3 1.8-.3s1.2.1 1.8.3c1.4-1 2-.8 2-.8.4 1.1.2 1.9.1 2.1.5.5.8 1.2.8 2 0 2.8-1.7 3.4-3.4 3.6.3.3.5.7.5 1.3v1.6"
+                                                stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg>
+                                        <span>GitHub</span>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -210,7 +270,7 @@
                             <p class="experience-date">Montreal, QC | November 2026 – Present</p>
                             <div class="highlight-badges">
                                 <span class="gold-badge">5 Digitized Card Games</span>
-                                <span class="gold-badge">Stripe &amp; QR Ticketing</span>
+                                <span class="gold-badge">Vercel &amp; Supabase Hosting</span>
                             </div>
                         </div>
 
@@ -233,7 +293,7 @@
                                     ticket holds, retry-safe webhook handling, and refund voiding so seats cannot be
                                     oversold or double-scanned. Verified with a live $1 test event.</li>
                                 <li>Fixed mobile host views and mobile back-button handling the same night a bar
-                                    playtest with ~10 friends broke phone QR layouts and wiped lobbies in mobile Chrome.
+                                    playtest with ~10 testers broke phone QR layouts and wiped lobbies in mobile Chrome.
                                     Also split desktop modal and mobile new-tab PDF views after a mobile production
                                     break.
                                 </li>
@@ -346,22 +406,34 @@
                                 <div class="card-header">
                                     <h3 class="card-title"><span class="coord-prefix">04 //</span>Polytechnique Montréal
                                         University Club</h3>
-                                    <p class="card-role">PolyAI Vice President Operations</p>
+                                    <p class="card-role">PolyAI Vice President Operations &amp; Project Lead</p>
                                     <p class="experience-date">July 2024 – Present</p>
                                 </div>
                                 <ul class="bullet-list">
-                                    <li>Created a check-in app for 200+ members at a Hackathon in under a week (<a
-                                            href="http://codeml.ca/" target="_blank"
-                                            rel="noopener noreferrer">CodeML</a>)
+                                    <li>Led a 2-student engineering team and served as primary developer to replace a
+                                        single-event <strong>n8n</strong> tool with a reusable
+                                        <strong>FastAPI</strong> + <strong>Supabase PostgreSQL</strong> registration and
+                                        door check-in platform for <a href="http://codeml.ca/" target="_blank"
+                                            rel="noopener noreferrer">CodeML</a> 2026 (<strong>494</strong> registrants,
+                                        <strong>318</strong> checked in) after ~7 weeks of after-hours development.
+                                        <a href="#codeml-2026-checkin-project" class="action-btn--inline">View
+                                            Project</a>
+                                    </li>
+                                    <li>Aligned scope through an interactive <strong>HTML</strong> prototype
+                                        presentation
+                                        to PolyAI's President and VPs before writing production code, running 2
+                                        <strong>GitHub Projects</strong> sprints and weekly French team syncs.
+                                    </li>
+                                    <li>Built the initial <a href="http://codeml.ca/" target="_blank"
+                                            rel="noopener noreferrer">CodeML</a> 2025 check-in app for 200+ participants
+                                        in under a week using <strong>n8n</strong> and webhooks.
                                         <a href="#hackathon-checkin-app-project" class="action-btn--inline">View
                                             Project</a>
                                     </li>
-                                    <li>Weekly French update meeting with the team</li>
-                                    <li>Set up ClickUp organization to streamline workflows between club's departments
+                                    <li>Streamlined cross-department club operations with <strong>ClickUp</strong>,
+                                        <strong>n8n</strong> workflow automations, a member <strong>SQL</strong>
+                                        database, and dedicated Discord servers for workshops and hackathons.
                                     </li>
-                                    <li>Created automations using n8n to extend ClickUp's functionality</li>
-                                    <li>Created Discord servers for a workshop and Hackathon</li>
-                                    <li>Organized club members in a SQL database to streamline automations</li>
                                 </ul>
                                 <div class="action-group">
                                     <a href="https://polyai.ca/" class="action-btn" target="_blank"
@@ -376,6 +448,12 @@
                         </div>
 
                         <div class="tag-strip">
+                            <span class="skill-chip">Python</span>
+                            <span class="skill-chip">FastAPI</span>
+                            <span class="skill-chip">PostgreSQL</span>
+                            <span class="skill-chip">Supabase</span>
+                            <span class="skill-chip">GitHub Actions</span>
+                            <span class="skill-chip">n8n</span>
                             <span class="skill-chip">ClickUp</span>
                             <span class="skill-chip">Technical Communication</span>
                             <span class="skill-chip">Systems Optimization</span>
@@ -487,9 +565,11 @@
                 <span class="skill-chip">Data Analysis</span>
                 <span class="skill-chip">Data Visualization</span>
                 <span class="skill-chip">DAX</span>
+                <span class="skill-chip">Discord API</span>
                 <span class="skill-chip">Electron</span>
                 <span class="skill-chip">ETL</span>
                 <span class="skill-chip">Excel</span>
+                <span class="skill-chip">FastAPI</span>
                 <span class="skill-chip">Figma</span>
                 <span class="skill-chip">Flowcharts</span>
                 <span class="skill-chip">French</span>
@@ -515,6 +595,7 @@
                 <span class="skill-chip">PostgreSQL</span>
                 <span class="skill-chip">Power BI</span>
                 <span class="skill-chip">Project Management</span>
+                <span class="skill-chip">pytest</span>
                 <span class="skill-chip">Python</span>
                 <span class="skill-chip">python-pptx</span>
                 <span class="skill-chip">React</span>
@@ -763,6 +844,209 @@
             </h2>
 
             <div class="section-stack">
+                <article id="codeml-2026-checkin-project" class="pin-frame experience-card">
+                    <span class="pin-node pin-node--tl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--tr" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--bl" aria-hidden="true"></span>
+                    <span class="pin-node pin-node--br" aria-hidden="true"></span>
+
+                    <div class="card-main-split">
+                        <div class="card-body">
+                            <div class="card-header">
+                                <h3 class="card-title"><span class="coord-prefix">01 //</span>Event Registration &amp;
+                                    Check-In Platform (CodeML 2026)</h3>
+                                <p class="card-role">PolyAI — Project Lead &amp; Primary Developer</p>
+                                <p class="experience-date">August 2026 – October 2026</p>
+                            </div>
+                            <ul class="bullet-list">
+                                <li>Architected and delivered a multi-event <strong>Python</strong> /
+                                    <strong>FastAPI</strong> + <strong>Supabase PostgreSQL</strong> (17 SQL migrations)
+                                    check-in and registration platform in ~7 weeks alongside a full-time internship,
+                                    processing <strong>494 registrants</strong>, <strong>318 live check-ins</strong>,
+                                    and <strong>136 Discord verifications</strong> for
+                                    <a href="http://codeml.ca/" target="_blank" rel="noopener noreferrer">CodeML</a>
+                                    2026.
+                                </li>
+                                <li>Built a safe <strong>Gmail API</strong> invite and RSVP pipeline with small-batch
+                                    sending (~5 recipients at a time), default-on whitelist gating, local HTML
+                                    previews, and confirmation popups so emails are verified in controlled waves
+                                    without duplicate or accidental mass sends.
+                                </li>
+                                <li>Replaced shared event passwords with per-person 3-character access codes and
+                                    separate Volunteer, Staff, and Organizer permission levels for ~10 active door
+                                    volunteers, pairing mobile QR code scanning and append-only
+                                    <code>scan_logs</code> attribution with a staff-only live SQL stats dashboard.
+                                </li>
+                                <li>Built a 60-second background <strong>Google Sheets API</strong> sync, an automated
+                                    <strong>GitHub Actions</strong> n8n-to-<code>.env</code> credential sync,
+                                    <strong>Discord REST API</strong> verification (closing an upstream form gap across
+                                    100+ early signups), and post-event <strong>Pandas</strong>/<strong>Plotly</strong>
+                                    reporting.
+                                </li>
+                                <li>Chose plain <strong>HTML/CSS/JS</strong> over React for phone reliability; directed
+                                    interactive executive prototypes with <strong>Gemini</strong>, coordinated a
+                                    teammate on VPS CI/CD rollbacks and mobile UI polish, and routed bounded low-risk
+                                    tickets to an async AI PR agent (~57 reviewed PRs) while keeping DB, secrets, and
+                                    email dispatch under direct control by me.
+                                </li>
+                            </ul>
+
+                            <details class="skills-details diagram-details" data-mermaid-diagram>
+                                <summary><span>Database Schema (ER Diagram) — <strong>8 Tables</strong></span></summary>
+                                <div class="mermaid-wrap">
+                                    <pre class="mermaid-source">erDiagram
+    EVENTS ||--o{ REGISTRATIONS : "hosts"
+    USERS ||--o{ REGISTRATIONS : "attends"
+    ROLE ||--o{ REGISTRATIONS : "assigns"
+    REGISTRATIONS ||--o{ SCAN_LOGS : "records"
+    EVENTS ||--o{ ACCESS_CODES : "issues"
+    USERS ||--o{ ACCESS_CODES : "owns"
+    ROLE ||--o{ ACCESS_CODES : "grants"
+    USERS ||--o{ SCAN_LOGS : "scans_as_worker"
+    EVENTS ||--o{ EMAIL_WHITELIST : "filters"
+    EVENTS ||--o{ SPONSOR_TRACKERS : "tracks"
+
+    EVENTS {
+        serial id PK
+        text name
+        timestamptz date
+        text description
+        text location
+        int4 allowed_meals "Default 1"
+        text discord_invite_link
+        text discord_server_id
+        text discord_channel_id
+        text discord_role_participant_id
+        text discord_role_volunteer_id
+        text discord_role_partner_id
+        text discord_role_staff_id
+        text discord_role_organizer_id
+        boolean email_whitelist_enabled "Default TRUE"
+        text email_template_html
+        text discord_reminder_template_html
+        text rsvp_reminder_template_html
+        text feedback_template_html
+        timestamptz created_at
+    }
+
+    USERS {
+        serial id PK
+        text email UK "Sync lookup key"
+        text full_name
+        text discord_username
+        text school_level
+        text current_institution
+        text field_of_study
+        text technologies
+        text ai_ml_skill_level
+        text motivation
+        text referral_source
+        text dietary_pref
+        text dietary_restrictions
+        text tshirt_size
+        text linkedin_url
+        text github_url
+        text resume
+    }
+
+    ROLE {
+        serial id PK
+        text roleName "5=Participant, 6=Volunteer, 9=Staff, 10=Organizer"
+    }
+
+    REGISTRATIONS {
+        serial id PK
+        int4 event_id FK
+        int4 user_id FK
+        int4 role_id FK
+        char5 short_code "Unique per event"
+        text rsvp_status "pending | confirmed | declined"
+        boolean email_sent "Default FALSE"
+        timestamptz email_sent_at
+        boolean feedback_email_sent "Default FALSE"
+        timestamptz feedback_email_sent_at
+        text feedback_gmail_thread_id
+        timestamptz created_at
+    }
+
+    ACCESS_CODES {
+        serial id PK
+        int4 event_id FK
+        int4 user_id FK
+        char3 code "Unique per event"
+        int4 role_id FK
+        text label
+        boolean is_active "Default TRUE"
+        text rsvp_status "pending | confirmed | declined"
+        boolean rsvp_email_sent "Default FALSE"
+        timestamptz email_sent_at
+        boolean feedback_email_sent "Default FALSE"
+        timestamptz feedback_email_sent_at
+        text feedback_gmail_thread_id
+        timestamptz last_used_at
+        timestamptz created_at
+    }
+
+    SCAN_LOGS {
+        serial id PK
+        int4 registration_id FK
+        text scan_type "entry | meal"
+        timestamptz scanned_at
+        text scanned_by_role
+        int4 scanned_by_user_id FK
+    }
+
+    EMAIL_WHITELIST {
+        serial id PK
+        int4 event_id FK
+        text email "Unique per event"
+        timestamptz created_at
+    }
+
+    SPONSOR_TRACKERS {
+        serial id PK
+        int4 event_id FK
+        varchar company
+        varchar achievement_level
+        text gives_offer
+        text asks_requests
+        varchar email
+        text challenge
+        timestamptz updated_at
+    }</pre>
+                                </div>
+                            </details>
+
+                            <div class="action-group">
+                                <a href="https://lnkd.in/p/g5xCarmP" class="action-btn" target="_blank"
+                                    rel="noopener noreferrer">LinkedIn Post</a>
+                                <a href="https://lnkd.in/p/ggk2BtQY" class="action-btn" target="_blank"
+                                    rel="noopener noreferrer">LinkedIn Post for CodeML 2026</a>
+                            </div>
+                        </div>
+
+                        <div class="media-panel">
+                            <img src="codeml-2026-app.jpg" alt="CodeML 2026 Event Registration and Check-In Platform"
+                                width="2048" height="1362" class="media-img" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="tag-strip">
+                        <span class="skill-chip">Python</span>
+                        <span class="skill-chip">FastAPI</span>
+                        <span class="skill-chip">PostgreSQL</span>
+                        <span class="skill-chip">Supabase</span>
+                        <span class="skill-chip">HTML/CSS</span>
+                        <span class="skill-chip">JavaScript</span>
+                        <span class="skill-chip">Google APIs</span>
+                        <span class="skill-chip">Discord API</span>
+                        <span class="skill-chip">GitHub Actions</span>
+                        <span class="skill-chip">pytest</span>
+                        <span class="skill-chip">Pandas</span>
+                        <span class="skill-chip">Plotly</span>
+                    </div>
+                </article>
+
                 <article id="coverforge-project" class="pin-frame experience-card">
                     <span class="pin-node pin-node--tl" aria-hidden="true"></span>
                     <span class="pin-node pin-node--tr" aria-hidden="true"></span>
@@ -772,7 +1056,7 @@
                     <div class="card-main-split">
                         <div class="card-body">
                             <div class="card-header">
-                                <h3 class="card-title"><span class="coord-prefix">01 //</span>CoverForge</h3>
+                                <h3 class="card-title"><span class="coord-prefix">02 //</span>CoverForge</h3>
                                 <p class="experience-date">October 2025 – Present</p>
                             </div>
                             <ul class="bullet-list">
@@ -828,7 +1112,8 @@
                     <div class="card-main-split">
                         <div class="card-body">
                             <div class="card-header">
-                                <h3 class="card-title"><span class="coord-prefix">02 //</span>Hackathon Check-In App
+                                <h3 class="card-title"><span class="coord-prefix">03 //</span>Hackathon Check-In App
+                                    (v1 — n8n)
                                 </h3>
                                 <p class="card-role">PolyAI</p>
                                 <p class="experience-date">Fall 2025</p>
@@ -892,7 +1177,7 @@
                     <div class="card-main-split">
                         <div class="card-body">
                             <div class="card-header">
-                                <h3 class="card-title"><span class="coord-prefix">03 //</span>Yearly Data Visualization
+                                <h3 class="card-title"><span class="coord-prefix">04 //</span>Yearly Data Visualization
                                     Report</h3>
                                 <p class="card-role">Thrift store</p>
                                 <p class="experience-date">February 2026</p>
@@ -964,7 +1249,7 @@
                     <div class="card-main-split">
                         <div class="card-body">
                             <div class="card-header">
-                                <h3 class="card-title"><span class="coord-prefix">04 //</span>2D Maze-Solving Agent</h3>
+                                <h3 class="card-title"><span class="coord-prefix">05 //</span>2D Maze-Solving Agent</h3>
                                 <p class="experience-date">May – August 2023</p>
                             </div>
                             <ul class="bullet-list">
@@ -1016,7 +1301,7 @@
                     <div class="card-main-split">
                         <div class="card-body">
                             <div class="card-header">
-                                <h3 class="card-title"><span class="coord-prefix">05 //</span>Study Sessions Organizer
+                                <h3 class="card-title"><span class="coord-prefix">06 //</span>Study Sessions Organizer
                                     App</h3>
                                 <p class="experience-date">May 2024 – January 2025</p>
                             </div>
@@ -1221,11 +1506,48 @@
         <div class="site-footer-inner">
             <p class="footer-heading">Let's connect!</p>
             <a href="mailto:80alexanderr@gmail.com" class="contact-link">80alexanderr@gmail.com</a>
-            <div class="social-links">
-                <a href="https://linkedin.com/in/alexander-roberge" target="_blank" rel="noopener noreferrer"
-                    class="action-btn">LinkedIn</a>
-                <a href="https://github.com/SnowdayAurelion" target="_blank" rel="noopener noreferrer"
-                    class="action-btn">GitHub</a>
+            <div class="social-grid-bracket social-grid-bracket--footer">
+                <div class="social-grid">
+                    <button type="button" class="action-btn action-btn--grid action-btn--inert" aria-disabled="true">
+                        <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path d="M8 2.5v7.5m0 0L5.2 7.2M8 10l2.8-2.8" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M2.5 11.5v1.5a.5.5 0 0 0 .5.5h10a.5.5 0 0 0 .5-.5v-1.5" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" />
+                        </svg>
+                        <span>CV</span>
+                    </button>
+                    <a href="mailto:80alexanderr@gmail.com" class="action-btn action-btn--grid">
+                        <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <rect x="2" y="3.5" width="12" height="9" rx="1" stroke="currentColor"
+                                stroke-width="1.5" />
+                            <path d="M2.5 4.5L8 8.8l5.5-4.3" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>Gmail</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/alexander-roberge/" target="_blank" rel="noopener noreferrer"
+                        class="action-btn action-btn--grid">
+                        <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <rect x="2" y="2" width="12" height="12" rx="1.5" stroke="currentColor"
+                                stroke-width="1.4" />
+                            <path d="M5 7v4.5M5 4.75v.05M7.75 11.5V7m0 1.4c.4-.9 1.2-1.4 2-1.4 1.1 0 1.75.75 1.75 2v2.5"
+                                stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/SnowdayAurelion" target="_blank" rel="noopener noreferrer"
+                        class="action-btn action-btn--grid">
+                        <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path
+                                d="M6.2 13.5v-1.8c0-.5.2-.9.5-1.1-1.7-.2-3.4-.8-3.4-3.6 0-.8.3-1.5.8-2-.1-.2-.3-1 .1-2.1 0 0 .6-.2 2 .8.6-.2 1.2-.3 1.8-.3s1.2.1 1.8.3c1.4-1 2-.8 2-.8.4 1.1.2 1.9.1 2.1.5.5.8 1.2.8 2 0 2.8-1.7 3.4-3.4 3.6.3.3.5.7.5 1.3v1.6"
+                                stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                </div>
             </div>
         </div>
     </footer>
@@ -1243,6 +1565,7 @@
         </div>
     </dialog>
 
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
     <script src="script.js"></script>
 </body>
 
