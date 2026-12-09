@@ -945,6 +945,36 @@ code {
     gap: 0.45rem 0.55rem;
 }
 
+.skills-matrix-groups {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.skills-group {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 0.5rem 1.25rem;
+    align-items: start;
+    padding-bottom: 0.85rem;
+    border-bottom: 1px solid var(--cyan-line);
+}
+
+.skills-group:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.skills-group-label {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--gold);
+    padding-top: 0.25rem;
+}
+
 /* --- Evidence Button Triggers (Touch + Keyboard Safe Modal) --- */
 .evidence-trigger {
     display: inline-flex;
@@ -1296,6 +1326,11 @@ code {
     .bio-panel,
     .skills-band {
         padding: 1.25rem;
+    }
+
+    .skills-group {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.45rem;
     }
 
     .press-links-grid {
