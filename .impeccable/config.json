@@ -1,3 +1,18 @@
 {
-  "buildPath": "comp"
+  "buildPath": "comp",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-09T19:16:14.223Z",
+        "reason": "agent verified in Chromium: L477 .skills-group:last-child has border-bottom: 0 and transparent background inside .skills-band (24px 28px padding)"
+      }
+    ]
+  }
 }
