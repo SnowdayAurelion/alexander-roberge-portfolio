@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T20:38:00Z",
+  "generatedAt": "2026-12-09T19:55:00Z",
   "title": "Design System: Alexander Roberge Portfolio",
   "extensions": {
     "colorMeta": {
@@ -22,6 +22,12 @@
         "canonical": "#FFD700",
         "tonalRamp": ["#332B00", "#594B00", "#806C00", "#A68C00", "#CCA900", "#FFD700", "#FFE44D", "#FFF5B8"]
       },
+      "gold-hover": {
+        "role": "secondary",
+        "displayName": "Gold Hover",
+        "canonical": "#FFE44D",
+        "tonalRamp": ["#332D0A", "#594F12", "#80711A", "#A69322", "#CCB52A", "#FFE44D", "#FFEB7A", "#FFF8CC"]
+      },
       "ground-obsidian": {
         "role": "neutral",
         "displayName": "Ground Obsidian",
@@ -34,27 +40,49 @@
         "canonical": "#14191F",
         "tonalRamp": ["#0B0E11", "#14191F", "#1A2028", "#252E38", "#3B4754", "#617080", "#9AA8B2", "#E6ECEF"]
       },
+      "surface-raised": {
+        "role": "neutral",
+        "displayName": "Surface Raised",
+        "canonical": "#1A2028",
+        "tonalRamp": ["#0E1115", "#1A2028", "#252E38", "#34404D", "#495866", "#6B7C8C", "#9AA8B2", "#E6ECEF"]
+      },
       "ink-primary": {
         "role": "neutral",
         "displayName": "Primary Ink",
         "canonical": "#E6ECEF",
         "tonalRamp": ["#1C2226", "#364047", "#536069", "#74838E", "#9AA8B2", "#C2CCD3", "#E6ECEF", "#F5F8FA"]
+      },
+      "ink-strong": {
+        "role": "neutral",
+        "displayName": "Strong Ink",
+        "canonical": "#FFFFFF",
+        "tonalRamp": ["#1C2226", "#3B434A", "#5D6770", "#828D96", "#A9B3BC", "#CFD7DE", "#EAEFF2", "#FFFFFF"]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#9AA8B2",
+        "tonalRamp": ["#161B1E", "#2C353B", "#44515A", "#5E6F7B", "#7A8D9A", "#9AA8B2", "#BAC4CC", "#E6ECEF"]
       }
     },
     "typographyMeta": {
       "display": { "displayName": "Display Hero", "purpose": "Hero name headline only." },
-      "headline": { "displayName": "Section Headline", "purpose": "Numbered portfolio section headers." },
+      "headline": { "displayName": "Section Headline", "purpose": "Numbered portfolio section headers and footer heading." },
       "title": { "displayName": "Module Title", "purpose": "Role, degree, and project card headings." },
+      "subhead": { "displayName": "Subheading", "purpose": "Hero subtitle, coursework subheadings, modal title, and email link." },
       "body": { "displayName": "Body Copy", "purpose": "Bullets, paragraphs, and narrative descriptions." },
-      "label": { "displayName": "Coordinate Label", "purpose": "Prefixes, dates, skill chips, and code tokens." }
+      "ui": { "displayName": "UI Control", "purpose": "Navigation links, action buttons, and expanded details lists." },
+      "label": { "displayName": "Coordinate Label", "purpose": "Prefixes, dates, skill chips, captions, and code tokens." }
     },
     "shadows": [],
     "motion": [
-      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Snappy button, nav, and image hover transitions." },
-      { "name": "trace-pulse", "value": "6s linear infinite", "purpose": "Signal pulse traveling along hero-to-experience SVG wire traces (disabled under prefers-reduced-motion)." }
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Snappy button, nav, chip, and image hover transitions." },
+      { "name": "gsap-power4-out", "value": "power4.out (0.55s–0.72s)", "purpose": "Build-from-nothing intro sequence (replayable via header Boot button) and context-aware ScrollTrigger section reveals." },
+      { "name": "lenis-scrub", "value": "lerp 0.085 / scrub 0.85", "purpose": "Desktop smooth scroll synced with GSAP ScrollTrigger to drive the full-page SVG signal spine, header progress rail, and subtle card media parallax." },
+      { "name": "eq-bar", "value": "0.75s–1.25s ease-in-out infinite alternate", "purpose": "Music card 5-bar equalizer micro-motif (auto-paused offscreen and disabled under prefers-reduced-motion)." }
     ],
     "breakpoints": [
-      { "name": "mobile-narrow", "value": "420px" },
+      { "name": "mobile-narrow", "value": "480px" },
       { "name": "mobile", "value": "768px" },
       { "name": "tablet", "value": "960px" }
     ]
@@ -64,9 +92,9 @@
       "name": "Primary Action Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Primary gold CTA pill used for hero contact and high-priority actions.",
+      "description": "Primary gold CTA button used for hero contact and high-priority actions.",
       "html": "<a href=\"#contact\" class=\"ds-btn-primary\">Let's connect</a>",
-      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 9px 18px; border-radius: 999px; background: #FFD700; color: #0B0E11; border: 1px solid #FFD700; font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 0.92rem; text-decoration: none; transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: #FFE44D; border-color: #FFE44D; } .ds-btn-primary:focus-visible { outline: 2px solid #FFD700; outline-offset: 3px; }"
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 9px 18px; border-radius: 2px; background: #FFD700; color: #0B0E11; border: 1px solid #FFD700; font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 0.96rem; text-decoration: none; transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: #FFE44D; border-color: #FFE44D; } .ds-btn-primary:focus-visible { outline: 2px solid #FFD700; outline-offset: 3px; }"
     },
     {
       "name": "Secondary Action Button",
@@ -74,22 +102,22 @@
       "refersTo": "button-secondary",
       "description": "Secondary chassis button for external project, GitHub, and club links.",
       "html": "<a href=\"#bio\" class=\"ds-btn-secondary\">Read full bio</a>",
-      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 9px 18px; border-radius: 999px; background: #1A2028; color: #E6ECEF; border: 1px solid rgba(0, 188, 212, 0.78); font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 0.92rem; text-decoration: none; transition: background-color 0.18s, color 0.18s, border-color 0.18s; } .ds-btn-secondary:hover { background: #00BCD4; border-color: #00BCD4; color: #0B0E11; } .ds-btn-secondary:focus-visible { outline: 2px solid #FFD700; outline-offset: 3px; }"
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 9px 18px; border-radius: 2px; background: #1A2028; color: #E6ECEF; border: 1px solid rgba(0, 188, 212, 0.78); font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 0.96rem; text-decoration: none; transition: background-color 0.18s, color 0.18s, border-color 0.18s; } .ds-btn-secondary:hover { background: #00BCD4; border-color: #00BCD4; color: #0B0E11; } .ds-btn-secondary:focus-visible { outline: 2px solid #FFD700; outline-offset: 3px; }"
     },
     {
-      "name": "Coordinate Nav Pill",
+      "name": "Coordinate Nav Link",
       "kind": "nav",
       "refersTo": "nav-pill-active",
       "description": "Top coordinate bus navigation item with active gold highlight.",
-      "html": "<nav class=\"ds-nav\"><a href=\"#experience\" class=\"ds-nav-link is-active\"><span class=\"ds-num\">01</span><span>Experience</span></a><a href=\"#education\" class=\"ds-nav-link\"><span class=\"ds-num\">02</span><span>Education</span></a></nav>",
-      "css": ".ds-nav { display: flex; gap: 6px; background: #0B0E11; padding: 8px; } .ds-nav-link { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 7px 14px; border-radius: 999px; color: #E6ECEF; font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 0.9rem; text-transform: uppercase; text-decoration: none; border: 1px solid transparent; } .ds-nav-link .ds-num { font-family: 'Azeret Mono', monospace; font-size: 0.78rem; color: #00BCD4; } .ds-nav-link:hover { border-color: rgba(0, 188, 212, 0.78); background: rgba(0, 188, 212, 0.1); } .ds-nav-link.is-active { background: #FFD700; color: #0B0E11; border-color: #FFD700; } .ds-nav-link.is-active .ds-num { color: #0B0E11; }"
+      "html": "<nav class=\"ds-nav\"><a href=\"#experience\" class=\"ds-nav-link is-active\" aria-current=\"location\"><span class=\"ds-num\">01</span><span>Experience</span></a><a href=\"#projects\" class=\"ds-nav-link\"><span class=\"ds-num\">02</span><span>Projects</span></a></nav>",
+      "css": ".ds-nav { display: flex; gap: 6px; background: #0B0E11; padding: 8px; } .ds-nav-link { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 7px 14px; border-radius: 2px; color: #E6ECEF; font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 0.96rem; text-transform: uppercase; text-decoration: none; border: 1px solid transparent; } .ds-nav-link .ds-num { font-family: 'Azeret Mono', monospace; font-size: 0.875rem; color: #00BCD4; } .ds-nav-link:hover { border-color: rgba(0, 188, 212, 0.78); background: rgba(0, 188, 212, 0.1); } .ds-nav-link.is-active { background: #FFD700; color: #0B0E11; border-color: #FFD700; } .ds-nav-link.is-active .ds-num { color: #0B0E11; }"
     },
     {
       "name": "Skill Chip",
       "kind": "chip",
       "description": "Sharp monospace technical skill tag displayed in card footers and the skills band.",
       "html": "<span class=\"ds-chip\">TypeScript</span>",
-      "css": ".ds-chip { display: inline-block; font-family: 'Azeret Mono', monospace; font-size: 0.76rem; letter-spacing: 0.04em; text-transform: uppercase; color: #33D6EB; background: #0B0E11; border: 1px solid rgba(0, 188, 212, 0.36); padding: 4px 9px; border-radius: 2px; }"
+      "css": ".ds-chip { display: inline-block; font-family: 'Azeret Mono', monospace; font-size: 0.875rem; letter-spacing: 0.04em; text-transform: uppercase; color: #33D6EB; background: #0B0E11; border: 1px solid rgba(0, 188, 212, 0.36); padding: 4px 9px; border-radius: 2px; }"
     },
     {
       "name": "Pin-Terminated Schematic Card",
@@ -102,16 +130,16 @@
   ],
   "narrative": {
     "northStar": "Signal Grid Schematic",
-    "overview": "This portfolio pairs a deep obsidian engineering chassis with razor-thin cyan schematic traces and active gold telemetry markers. Every module sits inside a pin-terminated frame wired from a top coordinate bus, putting real engineering work and verifiable artifacts ahead of decorative chrome.\n\nInstead of soft rounded SaaS cards or glowing neon gradients, structure comes from strict 1px borders, square corner terminals, and crisp geometric display headings balanced by clean body prose across mobile and desktop screens.",
+    "overview": "This portfolio pairs a deep obsidian engineering chassis with razor-thin cyan schematic traces and active gold telemetry markers. Every module sits inside a pin-terminated frame wired from a top coordinate bus, putting real engineering work and verifiable artifacts ahead of decorative chrome.\n\nInstead of soft rounded SaaS cards or glowing neon gradients, structure comes from strict 1px borders, square corner terminals, and crisp geometric display headings balanced by clean body prose across mobile, desktop, and print surfaces.",
     "keyCharacteristics": [
       "Dark charcoal ground with subtle stepped slate chassis surfaces",
-      "Orthogonal 1px cyan wiring connecting the header bus, hero portrait frame, and lead experience modules",
+      "Orthogonal 1px cyan wiring connecting the header bus, hero portrait frame, lead experience modules, and full-page scroll-scrubbed signal spine on desktop/tablet viewports",
       "Active gold reserved strictly for primary actions, current navigation state, and key outcome badges",
-      "Zero horizontal overflow with fluid typography and touch-safe controls from 320px phones to 1440px desktops"
+      "Zero horizontal overflow with fluid typography, 44px minimum touch controls, and a light-ground @media print export from 320px phones to 1440px desktops"
     ],
     "rules": [
-      { "name": "The Dark-Ink-On-Gold Rule", "body": "Gold (#FFD700) carries high luminance; whenever gold fills a pill, button, or badge, text inside it must use Ground Obsidian (#0B0E11), never light ink or cyan.", "section": "colors" },
-      { "name": "The Trace Restraint Rule", "body": "Orthogonal cyan traces wire only the opening coordinate bus, hero frame, and lead experience modules on viewports wider than 768px so lower sections stay calm and scannable.", "section": "colors" },
+      { "name": "The Dark-Ink-On-Gold Rule", "body": "Gold (#FFD700) carries high luminance; whenever gold fills a button, nav link, or badge, text inside it must use Ground Obsidian (#0B0E11), never light ink or cyan.", "section": "colors" },
+      { "name": "The Signal Spine Rule", "body": "On viewports wider than 768px, a single scroll-scrubbed orthogonal cyan signal spine (#page-circuit-svg) descends along the left gutter of <main> with solder via nodes and stepped taps into each module, ending in a ground termination above Contact; lower cards stay calm while the spine tracks reading progress and branches highlight on hover/focus. On mobile (<= 768px) and prefers-reduced-motion: reduce, smooth scroll-jacking, build-from-nothing intro sequences, and desktop reticle cursors disable automatically.", "section": "colors" },
       { "name": "The Real-Metric Monospace Rule", "body": "Reserve Azeret Mono for coordinate indices, dates, technical skill tags, and inline code tokens rather than prose paragraphs.", "section": "typography" },
       { "name": "The Zero-Shadow Rule", "body": "Never add heavy blur shadows or hard offset block shadows (4px 4px 0) to cards or buttons; border brightness and surface step carry hierarchy.", "section": "elevation" }
     ],

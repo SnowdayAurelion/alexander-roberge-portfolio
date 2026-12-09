@@ -25,9 +25,9 @@ Plain static HTML, CSS, and JavaScript portfolio (`index.html`, `style.css`, `sc
 ## Capabilities and Constraints
 
 - **Stack:** Plain static `index.html`, `style.css`, and `script.js` with no bundler or framework.
-- **Section Order:** Experience first (leading with PwC Canada and Rollingcards), followed by Education, Projects, Interests, and Contact.
-- **Content Preservation:** Preserve all existing sections, copy, photos, YouTube/Figma embeds, coursework `<details>` accordions, and external links verbatim while fixing broken HTML markup.
-- **Mobile & Zoom Reliability:** Zero horizontal overflow across `320px` to `1440px+`, pinch-zoom always enabled, accessible touch replacements for desktop hover image popups, and mobile-accessible Figma prototype link.
+- **Section Order:** Experience first (leading with PwC Canada and Rollingcards), followed by Bio & Technical Skills Matrix, Projects, Education, Interests, and Contact.
+- **Content Preservation:** Preserve all existing sections, copy, photos, YouTube demo, expandable ER schema, coursework `<details>` accordions, and external links while keeping HTML semantic and accessible.
+- **Mobile & Zoom Reliability:** Zero horizontal overflow across `320px` to `1440px+`, pinch-zoom always enabled, accessible touch replacements for desktop hover image popups, and light-ground `@media print` resume support.
 
 ## Brand Commitments
 
@@ -36,9 +36,9 @@ Plain static HTML, CSS, and JavaScript portfolio (`index.html`, `style.css`, `sc
 
 ## Evidence on Hand
 
-- **Local Photos & Visuals:** `image.jpg`, `websiteicon.png`, `pwc-experience.jpg`, `nergicaphoto.png`, `polyai.JPG`, `charity.jpg`, `concordiaimage.jpg`, `gaspephoto.png`, `appphoto.JPG`, `church_profit_blurred.png`, `session.gif`, `homepagestudyapp.png`, `img1.JPG`, `img4.JPG`, `img6.JPG`, `img7.JPG`, `setup.jpg`.
-- **Detail Preview Images & PDFs:** `hovercraft-award-photo.jpg`, `calendar_example.png`, `mathreward.jpg`, `nergicaexample.png`, `googlesheets.png`, `obsidian1.png`, `AgentDocumentation.pdf`, `Project Journal.pdf`.
-- **Live Embeds & External Proof:** YouTube CoverForge demo (`V65PfkSadS4`), interactive Figma prototype (`Spacing-Table`), `rollingcards.ca`, `polyai.ca`, GitHub (`SnowdayAurelion`), and LinkedIn posts.
+- **Local Photos & Visuals:** `image.jpg`, `assets/img/favicon-64.png`, `assets/img/pwc-experience.webp`, `assets/img/rollingcards-experience.webp`, `assets/img/nergicaphoto.webp`, `assets/img/polyai.webp`, `assets/img/codeml-2026-app.webp`, `assets/img/appphoto.webp`, `assets/img/concordiaimage.webp`, `assets/img/gaspephoto.webp`, `session.gif` (+ `assets/img/session-static.png` reduced-motion fallback), `assets/img/img1-thumb.webp`, `assets/img/img4-thumb.webp`, `assets/img/img6-thumb.webp`, `assets/img/img7-thumb.webp`, `assets/img/setup.webp`.
+- **Detail Preview Images & PDFs:** `hovercraft-award-photo.jpg`, `calendar_example.png`, `mathreward.jpg`, `assets/img/nergicaexample.webp`, `img1.JPG`, `img4.JPG`, `img6.JPG`, `img7.JPG`, `AgentDocumentation.pdf`.
+- **Live Embeds & External Proof:** YouTube CoverForge demo (`V65PfkSadS4`), lazy-loaded Mermaid ER schema, `rollingcards.ca`, `polyai.ca`, `codeml.ca`, GitHub (`SnowdayAurelion`), and LinkedIn posts.
 
 ## Product Principles
 
