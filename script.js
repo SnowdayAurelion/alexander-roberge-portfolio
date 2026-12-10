@@ -919,6 +919,325 @@ document.addEventListener("DOMContentLoaded", () => {
         // Keep card visuals locked cleanly in-frame without compounding GSAP scroll transforms against CSS hover transitions
     };
 
+    // Velocity-scaled reverse-fade reveal across static blue PCB wires when sticky media panels hit top/bottom barriers
+    const initMediaBarrierRipples = () => {
+        if (prefersReducedMotion) return;
+
+        const svgNS = "http://www.w3.org/2000/svg";
+        let uidCounter = 0;
+
+        const createEl = (tag, attrs) => {
+            const el = document.createElementNS(svgNS, tag);
+            for (const [k, v] of Object.entries(attrs)) {
+                el.setAttribute(k, String(v));
+            }
+            return el;
+        };
+
+        const panels = Array.from(document.querySelectorAll(".card-main-split > .media-panel"))
+            .map((media) => {
+                const split = media.parentElement;
+                const card = media.closest(".experience-card");
+                if (!split || !card) return null;
+
+                const svg = createEl("svg", { class: "media-barrier-wires", "aria-hidden": "true" });
+                const defs = createEl("defs", {});
+                svg.appendChild(defs);
+                card.appendChild(svg);
+
+                const idBase = `barrier-${++uidCounter}`;
+                const buildZone = (zoneName) => {
+                    const gradId = `${idBase}-${zoneName}-grad`;
+                    const maskId = `${idBase}-${zoneName}-mask`;
+
+                    const grad = createEl("linearGradient", {
+                        id: gradId,
+                        x1: "0%",
+                        y1: "0%",
+                        x2: "0%",
+                        y2: "100%",
+                    });
+                    grad.appendChild(createEl("stop", { offset: "0%", "stop-color": "#ffffff", "stop-opacity": "0" }));
+                    grad.appendChild(createEl("stop", { offset: "35%", "stop-color": "#ffffff", "stop-opacity": "0.95" }));
+                    grad.appendChild(createEl("stop", { offset: "65%", "stop-color": "#ffffff", "stop-opacity": "0.95" }));
+                    grad.appendChild(createEl("stop", { offset: "100%", "stop-color": "#ffffff", "stop-opacity": "0" }));
+                    defs.appendChild(grad);
+
+                    const mask = createEl("mask", {
+                        id: maskId,
+                        maskUnits: "userSpaceOnUse",
+                    });
+                    const maskRect = createEl("rect", {
+                        x: "0",
+                        y: "0",
+                        width: "1",
+                        height: "1",
+                        fill: `url(#${gradId})`,
+                        opacity: "0",
+                    });
+                    mask.appendChild(maskRect);
+                    defs.appendChild(mask);
+
+                    const wireGroup = createEl("g", { mask: `url(#${maskId})` });
+                    svg.appendChild(wireGroup);
+
+                    return {
+                        maskRect,
+                        wireGroup,
+                        activeAnim: null,
+                        edgeY: 0,
+                        maxDist: 0,
+                        lastImpactAt: 0,
+                        seed: Math.floor(Math.random() * 2147483647) || 1,
+                    };
+                };
+
+                return {
+                    media,
+                    split,
+                    card,
+                    svg,
+                    topZone: buildZone("top"),
+                    bottomZone: buildZone("bottom"),
+                    prevRelTop: null,
+                    prevZone: null,
+                    prevTime: performance.now(),
+                    smoothVel: 0,
+                    lastImpactAt: 0,
+                };
+            })
+            .filter(Boolean);
+
+        if (panels.length === 0) return;
+
+        // Build static connected orthogonal PCB wires in the top and bottom barrier zones of each card
+        const rebuildPanelWires = (state) => {
+            const cardRect = state.card.getBoundingClientRect();
+            const splitRect = state.split.getBoundingClientRect();
+            const mediaRect = state.media.getBoundingClientRect();
+
+            const w = cardRect.width;
+            const h = cardRect.height;
+            state.svg.setAttribute("viewBox", `0 0 ${w.toFixed(1)} ${h.toFixed(1)}`);
+
+            const left = mediaRect.left - cardRect.left;
+            const mw = mediaRect.width;
+            const splitTopInCard = splitRect.top - cardRect.top;
+            const splitBottomInCard = splitRect.bottom - cardRect.top;
+
+            const makeRng = (seed) => {
+                let s = seed % 2147483647;
+                if (s <= 0) s += 2147483646;
+                return () => {
+                    s = (s * 16807) % 2147483647;
+                    return (s - 1) / 2147483646;
+                };
+            };
+
+            const populateZone = (zoneObj, isBottom) => {
+                zoneObj.wireGroup.replaceChildren();
+
+                const edgeY = isBottom ? splitBottomInCard - 1 : splitTopInCard;
+                const boundY = isBottom ? h - 2 : 2;
+                const rawDist = isBottom ? boundY - edgeY : edgeY - boundY;
+                const maxDist = Math.max(12, rawDist);
+                const dir = isBottom ? 1 : -1;
+
+                zoneObj.edgeY = edgeY;
+                zoneObj.maxDist = maxDist;
+
+                const rng = makeRng(zoneObj.seed);
+                const randRange = (min, max) => min + rng() * (max - min);
+
+                const paths = [`M ${left.toFixed(1)} ${edgeY.toFixed(1)} H ${(left + mw).toFixed(1)}`];
+                const vias = [];
+
+                const count = 3 + Math.floor(rng() * 3); // 3 to 5 branches per zone
+                const anchors = [];
+                for (let i = 0; i < count; i++) {
+                    const slotStart = (i + 0.15) / count;
+                    const slotEnd = (i + 0.85) / count;
+                    anchors.push(left + mw * randRange(slotStart, slotEnd));
+                }
+
+                const branchEnds = [];
+                for (let i = 0; i < anchors.length; i++) {
+                    const x0 = anchors[i];
+                    const d1 = maxDist * randRange(0.24, 0.52);
+                    const d2 = maxDist * randRange(0.58, 0.94);
+                    const jog = (rng() < 0.5 ? -1 : 1) * randRange(10, 26);
+                    const y1 = edgeY + dir * d1;
+                    const y2 = edgeY + dir * d2;
+
+                    if (rng() < 0.55) {
+                        // 45-degree PCB chamfer bend
+                        const diagY = y1 + dir * Math.min(Math.abs(jog) * 0.45, maxDist - d1);
+                        const xEnd = x0 + jog;
+                        paths.push(
+                            `M ${x0.toFixed(1)} ${edgeY.toFixed(1)} V ${y1.toFixed(1)} L ${xEnd.toFixed(1)} ${diagY.toFixed(1)} V ${y2.toFixed(1)}`
+                        );
+                        vias.push([x0, y1], [xEnd, y2]);
+                        branchEnds.push({ x: xEnd, y: y2, yMid: diagY });
+                    } else {
+                        // 90-degree orthogonal jog
+                        const xEnd = x0 + jog;
+                        paths.push(
+                            `M ${x0.toFixed(1)} ${edgeY.toFixed(1)} V ${y1.toFixed(1)} H ${xEnd.toFixed(1)} V ${y2.toFixed(1)}`
+                        );
+                        vias.push([x0, y1], [xEnd, y2]);
+                        branchEnds.push({ x: xEnd, y: y2, yMid: y1 });
+                    }
+                }
+
+                // Connect 1-2 random neighboring branches horizontally like a bus
+                for (let i = 0; i < branchEnds.length - 1; i++) {
+                    if (rng() < 0.6) {
+                        const a = branchEnds[i];
+                        const b = branchEnds[i + 1];
+                        const bridgeY = rng() < 0.5 ? a.yMid : b.y;
+                        paths.push(`M ${a.x.toFixed(1)} ${bridgeY.toFixed(1)} H ${b.x.toFixed(1)}`);
+                        vias.push([a.x, bridgeY], [b.x, bridgeY]);
+                    }
+                }
+
+                for (const d of paths) {
+                    zoneObj.wireGroup.appendChild(createEl("path", { d, class: "media-barrier-wire" }));
+                }
+
+                for (const [vx, vy] of vias) {
+                    zoneObj.wireGroup.appendChild(
+                        createEl("rect", {
+                            x: (vx - 2.5).toFixed(1),
+                            y: (vy - 2.5).toFixed(1),
+                            width: "5",
+                            height: "5",
+                            class: "media-barrier-via",
+                        })
+                    );
+                }
+
+                zoneObj.maskRect.setAttribute("x", String((left - 28).toFixed(1)));
+                zoneObj.maskRect.setAttribute("width", String((mw + 56).toFixed(1)));
+            };
+
+            populateZone(state.topZone, false);
+            populateZone(state.bottomZone, true);
+        };
+
+        const rebuildAllWires = () => {
+            for (const state of panels) {
+                rebuildPanelWires(state);
+            }
+        };
+
+        // Pass a soft transparency-removing fade band over the static blue wires
+        const triggerRevealWave = (state, zone, impactVel) => {
+            const isBottom = zone === "bottom";
+            const zoneObj = isBottom ? state.bottomZone : state.topZone;
+            if (!zoneObj || zoneObj.maxDist <= 0) return;
+
+            if (zoneObj.activeAnim) {
+                zoneObj.activeAnim.cancel();
+            }
+
+            const intensity = Math.min(1, Math.max(0.24, (impactVel - 45) / 1400));
+            const travel = zoneObj.maxDist * intensity;
+            const bandH = Math.max(26, zoneObj.maxDist * 0.72);
+            const startY = isBottom ? zoneObj.edgeY - bandH * 0.6 : zoneObj.edgeY - bandH * 0.4;
+            const shiftY = (isBottom ? 1 : -1) * (travel + bandH * 0.35);
+
+            zoneObj.maskRect.setAttribute("y", startY.toFixed(1));
+            zoneObj.maskRect.setAttribute("height", bandH.toFixed(1));
+
+            const duration = Math.round(1450 + intensity * 750);
+            const anim = zoneObj.maskRect.animate(
+                [
+                    { transform: "translateY(0px)", opacity: 0 },
+                    { opacity: 1, offset: 0.16 },
+                    { opacity: 0.9, offset: 0.62 },
+                    { transform: `translateY(${shiftY.toFixed(1)}px)`, opacity: 0 },
+                ],
+                {
+                    duration,
+                    easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+                    fill: "forwards",
+                }
+            );
+            zoneObj.activeAnim = anim;
+            anim.onfinish = () => {
+                if (zoneObj.activeAnim === anim) zoneObj.activeAnim = null;
+            };
+        };
+
+        let rafPending = false;
+        const checkPanels = () => {
+            rafPending = false;
+            const now = performance.now();
+
+            for (const state of panels) {
+                if (getComputedStyle(state.media).position !== "sticky") {
+                    state.prevRelTop = null;
+                    state.prevZone = null;
+                    state.smoothVel = 0;
+                    continue;
+                }
+
+                const splitRect = state.split.getBoundingClientRect();
+                const mediaRect = state.media.getBoundingClientRect();
+                const maxRelTop = Math.max(0, splitRect.height - mediaRect.height);
+
+                if (maxRelTop < 12) {
+                    state.prevRelTop = null;
+                    state.prevZone = null;
+                    state.smoothVel = 0;
+                    continue;
+                }
+
+                const relTop = mediaRect.top - splitRect.top;
+                const zone = relTop <= 1.5 ? "top" : relTop >= maxRelTop - 1.5 ? "bottom" : "middle";
+
+                if (state.prevRelTop !== null) {
+                    const dt = Math.max(8, now - state.prevTime);
+                    const vel = Math.abs(relTop - state.prevRelTop) / (dt / 1000);
+
+                    if (zone === "middle") {
+                        state.smoothVel = state.smoothVel * 0.55 + vel * 0.45;
+                    } else if (state.prevZone === "middle") {
+                        const impactVel = Math.max(vel, state.smoothVel);
+                        const zoneObj = zone === "bottom" ? state.bottomZone : state.topZone;
+                        if (impactVel > 45 && now - zoneObj.lastImpactAt > 220) {
+                            triggerRevealWave(state, zone, impactVel);
+                            zoneObj.lastImpactAt = now;
+                        }
+                        state.smoothVel = 0;
+                    }
+                }
+
+                state.prevRelTop = relTop;
+                state.prevZone = zone;
+                state.prevTime = now;
+            }
+        };
+
+        const scheduleCheck = () => {
+            if (rafPending) return;
+            rafPending = true;
+            window.requestAnimationFrame(checkPanels);
+        };
+
+        rebuildAllWires();
+        if (lenis) {
+            lenis.on("scroll", scheduleCheck);
+        }
+        window.addEventListener("scroll", scheduleCheck, { passive: true });
+        window.addEventListener("resize", () => {
+            rebuildAllWires();
+            scheduleCheck();
+        }, { passive: true });
+        window.addEventListener("load", rebuildAllWires);
+        checkPanels();
+    };
+
     // Pause Music equalizer when offscreen
     const musicEq = document.querySelector(".music-eq");
     if (musicEq && "IntersectionObserver" in window) {
@@ -1163,6 +1482,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     playIntroTimeline(false);
     initContextChoreography();
+    initMediaBarrierRipples();
     initDepthParallax();
     initMicroInteractions();
     if (hasGsap) {
