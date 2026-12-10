@@ -1,0 +1,115 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[top=0.38in, bottom=0.38in, left=0.5in, right=0.5in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.02}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\sloppy
+
+\setlist[itemize]{leftmargin=1.2em, itemsep=0.8pt, topsep=1pt, parsep=0pt, partopsep=0pt}
+
+\newcommand{\atsSec}[1]{%
+  \vspace{4pt}
+  \noindent{\fontsize{10.5}{11.5}\selectfont\textbf{#1}}\par
+  \vspace{1pt}
+  \hrule height 0.7pt
+  \vspace{2pt}
+}
+
+\newcommand{\expRole}[4]{%
+  \vspace{4pt}
+  \noindent\textbf{#1} \hfill \textit{#3}\\
+  #2\if\relax\detokenize{#4}\relax\else \hfill \textit{#4}\fi\par
+}
+
+\begin{document}
+\fontsize{8.5}{9.8}\selectfont
+
+% ==================== HEADER ====================
+\begin{center}
+  {\fontsize{19}{22}\selectfont\textbf{ALEXANDER ROBERGE}}\\[3pt]
+  \makebox[0pt][c]{\rule[0.55pt]{10cm}{0.5pt}}%
+  \makebox[0pt][c]{\rule{4.4cm}{1.8pt}}\\[-3.5pt]
+  \makebox[0pt][c]{\rule{2.2cm}{0.6pt}}\\[4pt]
+  {\fontsize{9.2}{11.2}\selectfont
+    Montreal, QC \textbar\ 418-616-4909 \textbar\ \href{mailto:80alexanderr@gmail.com}{80alexanderr@gmail.com}\\
+    \href{https://www.linkedin.com/in/alexander-roberge/}{linkedin.com/in/alexander-roberge} \textbar\
+    \href{https://snowdayaurelion.github.io/alexander-roberge-portfolio/}{\textbf{\underline{snowdayaurelion.github.io/alexander-roberge-portfolio/}}} \textbar\
+    \href{https://github.com/SnowdayAurelion}{github.com/SnowdayAurelion}
+  }
+\end{center}
+
+% ==================== SUMMARY ====================
+\atsSec{SUMMARY}
+Past PwC Cloud, Data, \& AI intern with entrepreneurial energy, starting their own card game company. Learns extremely fast after 2 years in a learning science course during university. Looking for Summer 2027 internships in areas such as FDE, software development, and cloud, data, \& AI. Would love to continue developing skills to use AI responsibly and strategically, rather than blindly, following industry best standards.
+
+% ==================== EXPERIENCE ====================
+\atsSec{EXPERIENCE}
+
+\expRole{PwC Canada}{Cloud, Data, \& AI Contractor Intern}{May 2026 -- Dec 2026}{}
+\begin{itemize}
+  \item Cut manual PowerPoint reporting from \textbf{15 minutes to 1 minute} per deck with a local Python GUI (Tkinter, python-pptx, JSON, Regex) and Microsoft Copilot, built in \textbf{2 days} when client security blocked external LLM APIs.
+  \item Delivered a full login and dashboard UI redesign in $\sim$15 hours by prototyping in plain HTML before React and writing a Bash and Git worktree script to run \textbf{3 parallel Claude AI agents} in separate VS Code windows.
+  \item Improved the node visualizer's user experience on a 4-person team by adding node pinning, dependency views, and image export, and recorded my part for a \textbf{2-minute team demo approved by 2 directors and a partner} that led a major public-sector client to request customization.
+  \item Reduced multi-workbook data mapping from \textbf{4 hours to 30 minutes} on same-day deadlines by building reusable multi-sheet Excel lookup formulas with Microsoft Copilot that passed client spot-checks.
+\end{itemize}
+
+\expRole{Rollingcards}{Technical Co-Founder}{Nov 2026 -- Present}{\href{https://www.rollingcards.ca/}{rollingcards.ca}}
+\begin{itemize}
+  \item Built and deployed \textbf{5 digitized card games} accessible from the React/Vite \href{https://www.rollingcards.ca/}{rollingcards.ca} homepage, using Supabase Realtime multiplayer lobbies, Three.js WebGL animations, or plain HTML/CSS/JS depending on what each game needed.
+  \item Built custom Stripe Checkout, PDF/QR ticketing, and mobile door check-in on Supabase PostgreSQL with 30-minute ticket holds, retry-safe webhook handling, and refund voiding so seats cannot be oversold or double-scanned. Verified with a \textbf{live \$1 test event}.
+  \item Fixed mobile host views and mobile back-button handling the same night a bar playtest with \textbf{10 testers} broke phone QR layouts and wiped lobbies in mobile Chrome. Also split desktop modal and mobile new-tab PDF views after a mobile production break.
+\end{itemize}
+
+\expRole{Hackathon Participant Register (v2) --- PolyAI}{Project Lead \& Primary Developer}{Aug 2026 -- Oct 2026}{\href{https://lnkd.in/p/g5xCarmP}{lnkd.in/p/g5xCarmP}}
+\begin{itemize}
+  \item Architected and delivered a multi-event Python / FastAPI + Supabase PostgreSQL (\textbf{17 SQL migrations}) check-in and registration platform in \textbf{$\sim$7 weeks} alongside a full-time internship, processing \textbf{494 registrants}, \textbf{318 live check-ins}, and \textbf{136 Discord verifications} for \href{https://codeml.ca/}{CodeML} 2026.
+  \item Built a safe Gmail API invite and RSVP pipeline with small-batch sending (\textbf{$\sim$5 recipients at a time}), default-on whitelist gating, local HTML previews, and confirmation popups so emails are verified in controlled waves without duplicate or accidental mass sends.
+  \item Replaced shared event passwords with per-person \textbf{3-character access codes} and separate Volunteer, Staff, and Organizer permission levels for \textbf{$\sim$10 active door volunteers}, pairing mobile QR code scanning and append-only \texttt{scan\_logs} attribution with a staff-only live SQL stats dashboard.
+  \item Built a \textbf{60-second} background Google Sheets API sync, an automated GitHub Actions n8n-to-\texttt{.env} credential sync, Discord REST API verification (closing an upstream form gap across \textbf{100+ early signups}), and post-event Pandas/Plotly reporting.
+\end{itemize}
+
+\expRole{PolyAI (Polytechnique Montr\'eal)}{VP Operations \& Project Lead}{Jul 2024 -- Present}{\href{https://polyai.ca/}{polyai.ca}}
+\begin{itemize}
+  \item Aligned scope through an interactive HTML prototype presentation to PolyAI's President and VPs before writing production code, running \textbf{2 GitHub Projects sprints} and weekly team syncs.
+\end{itemize}
+
+\expRole{Nergica}{Data Analyst Intern \textbar\ Gasp\'e, QC}{Sep 2022 -- May 2023}{}
+\begin{itemize}
+  \item Translated structured text code from PLC systems into detailed flowcharts using Microsoft Visio.
+  \item Developed Python scripts to process data from large CSV datasets (\textbf{2-3 GBs}) for solar/diesel/battery hybrid systems using Pandas.
+  \item Awarded the \textbf{\$500 Nergica Research Bursary}.
+\end{itemize}
+
+% ==================== SOFT SKILLS ====================
+\atsSec{SOFT SKILLS}
+\textbf{Stakeholder Alignment:} Validate scope early with HTML prototypes and sample runs before building (PolyAI execs, PwC clients, and mentors).\\
+\textbf{Incident Ownership:} Own production mistakes directly, notify affected users, and add checks so they do not repeat.\\
+\textbf{Scope Discipline:} Cut non-urgent features or pause side projects to hit launch deadlines and focus on what the team needs first.\\
+\textbf{Team Coordination:} Run weekly team syncs and GitHub Projects boards, and share Obsidian task setups with teammates.
+
+% ==================== TECHNICAL SKILLS ====================
+\atsSec{TECHNICAL SKILLS}
+\textbf{Languages:} Python, JavaScript, C++, SQL, HTML/CSS\\
+\textbf{Frameworks \& Web:} FastAPI, React, Vite, Node.js, Three.js, Tkinter, Playwright, ChromeDev MCP\\
+\textbf{Data, Cloud \& DevOps:} PostgreSQL, Supabase, Azure, Vercel, Git, Git Worktrees, GitHub Actions, Stripe API, Pandas, Plotly\\
+\textbf{AI \& Automation:} Claude Code, Antigravity, Microsoft Copilot, OpenAI/ChatGPT APIs, n8n, Google APIs, Discord REST API, Webhooks
+
+% ==================== EDUCATION ====================
+\atsSec{EDUCATION}
+\noindent\textbf{Concordia University} \hfill \textit{Sep 2023 -- May 2028 (Expected)}\\
+B.Eng. in Computer Engineering (3rd Year)
+\begin{itemize}
+  \item \textbf{Awards:} 3rd Place, Autonomous Hovercraft Design Competition.
+  \item \textbf{Coursework:} Data Structures \& Algorithms (A), Basic Circuit Analysis (A-), Applied Advanced Calculus (A-), C++ Programming I \& II (B+), Microprocessor-Based Systems, Control Systems, Signals \& Systems, Probability \& Statistics.
+\end{itemize}
+
+\end{document}
