@@ -1,0 +1,232 @@
+\documentclass[9.5pt,letterpaper]{article}
+
+\usepackage[top=0.32in, bottom=0.32in, left=0.36in, right=0.36in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{paracol}
+\usepackage{fontspec}
+
+\usetikzlibrary{calc, positioning, shapes.geometric}
+
+% Typography
+\setmainfont{Calibri}[
+  BoldFont={Calibri Bold},
+  ItalicFont={Calibri Italic},
+  BoldItalicFont={Calibri Bold Italic}
+]
+
+% Color Palette: Deep Navy + Warm Amber/Gold + Slate
+\definecolor{navy}{RGB}{17, 34, 64}
+\definecolor{slatecard}{RGB}{243, 246, 250}
+\definecolor{accent}{RGB}{30, 64, 124}
+\definecolor{gold}{RGB}{194, 134, 28}
+\definecolor{muted}{RGB}{82, 92, 108}
+\definecolor{rulegray}{RGB}{214, 222, 232}
+\definecolor{ink}{RGB}{25, 32, 44}
+
+\pagestyle{empty}
+\color{ink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.03}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\sloppy
+
+% Section header for Main Column
+\newcommand{\mainsec}[2]{%
+  \vspace{4pt}
+  {\fontsize{9.5}{11}\selectfont\bfseries\color{gold}#1\;\color{navy}#2}\\[-5pt]
+  {\color{navy}\rule{\linewidth}{0.7pt}}\par
+  \vspace{2.5pt}
+}
+
+% Section header for Sidebar
+\newcommand{\sidesec}[1]{%
+  \vspace{5.5pt}
+  {\fontsize{8.8}{10}\selectfont\bfseries\color{navy}#1}\\[-5.5pt]
+  {\color{gold}\rule{\linewidth}{0.65pt}}\par
+  \vspace{2.5pt}
+}
+
+% Role header in Main Column
+\newcommand{\expentry}[4]{%
+  \vspace{3pt}
+  \begin{tikzpicture}[baseline=(title.base)]
+    \node[circle, fill=gold, inner sep=1.6pt] (dot) at (0,0) {};
+    \node[anchor=west, inner sep=0pt] (title) at (0.22,0) {\bfseries\fontsize{9.6}{11}\selectfont\color{navy}#1\;\color{muted}{\fontsize{8.8}{10}\selectfont\textbar\;#2}};
+  \end{tikzpicture} \hfill {\fontsize{8.5}{10}\selectfont\color{muted}#3}\\[-1pt]
+  \hspace*{0.22cm}{\itshape\fontsize{8.4}{10}\selectfont\color{muted}#4}\par
+  \vspace{1.5pt}
+}
+
+% Bullet list styling
+\setlist[itemize]{
+  leftmargin=1.05em,
+  itemsep=1.4pt,
+  parsep=0pt,
+  topsep=0.5pt,
+  partopsep=0pt,
+  label={\color{gold}\textbullet},
+  before=\raggedright\fontsize{8.8}{10.2}\selectfont
+}
+
+\begin{document}
+
+% ==================== CLEAN HERO BANNER WITH PORTRAIT ====================
+\noindent
+\begin{tikzpicture}
+  % Background dark navy card
+  \fill[navy, rounded corners=4pt] (0,0) rectangle (\textwidth, 2.48cm);
+
+  % Left text block (no distracting wires behind text)
+  \node[anchor=north west, text width=\textwidth-3.1cm, inner sep=0pt] at (0.45cm, 2.16cm) {
+    {\fontsize{19}{21}\selectfont\bfseries\color{white} ALEXANDER ROBERGE}\\[3pt]
+    {\fontsize{9.2}{11}\selectfont\color{gold!90}\bfseries Past PwC Cloud, Data, \& AI Intern \;\color{white!55}\textbar\;\color{white!90} Computer Engineering (B.Eng., 3rd Year) \;\color{white!55}\textbar\;\color{white!90} Software \& FDE}\\[5pt]
+    {\fontsize{8.4}{10}\selectfont\color{white!90}
+      Montreal, QC \;\textbar\;
+      \href{mailto:80alexanderr@gmail.com}{\color{white!95}80alexanderr@gmail.com} \;\textbar\;
+      \href{https://www.linkedin.com/in/alexander-roberge/}{\color{white!95}linkedin.com/in/alexander-roberge} \;\textbar\;
+      \href{https://github.com/SnowdayAurelion}{\color{white!95}github.com/SnowdayAurelion}\\[1.5pt]
+      \href{https://snowdayaurelion.github.io/alexander-roberge-portfolio/}{\color{gold!85}Portfolio: \color{white!95}snowdayaurelion.github.io/alexander-roberge-portfolio/}
+    }
+  };
+
+  % Right portrait in circular/viewfinder frame
+  \node[circle, minimum size=1.90cm, draw=gold, line width=1.4pt, path picture={
+    \node[inner sep=0pt] at (path picture bounding box.center) {\includegraphics[height=1.98cm]{C:/Users/light/.gemini/antigravity/brain/8e4805df-62b8-444f-a0ac-726c46e1aef5/scratch/portrait_srgb.png}};
+  }] at (\textwidth - 1.32cm, 1.24cm) {};
+  % Viewfinder corner ticks around portrait
+  \draw[white!70, line width=0.6pt] (\textwidth - 2.36cm, 2.13cm) -- (\textwidth - 2.36cm, 2.27cm) -- (\textwidth - 2.22cm, 2.27cm);
+  \draw[white!70, line width=0.6pt] (\textwidth - 0.28cm, 2.13cm) -- (\textwidth - 0.28cm, 2.27cm) -- (\textwidth - 0.42cm, 2.27cm);
+  \draw[white!70, line width=0.6pt] (\textwidth - 2.36cm, 0.35cm) -- (\textwidth - 2.36cm, 0.21cm) -- (\textwidth - 2.22cm, 0.21cm);
+  \draw[white!70, line width=0.6pt] (\textwidth - 0.28cm, 0.35cm) -- (\textwidth - 0.28cm, 0.21cm) -- (\textwidth - 0.42cm, 0.21cm);
+\end{tikzpicture}
+
+\vspace{3pt}
+
+% ==================== IMPACT HIGHLIGHTS STRIP ====================
+\noindent
+\begin{tikzpicture}
+  \def\cardw{0.237\textwidth}
+  \def\gap{0.017\textwidth}
+  % Card 1
+  \fill[slatecard, rounded corners=2.5pt] (0,0) rectangle (\cardw, 0.86cm);
+  \draw[rulegray, rounded corners=2.5pt] (0,0) rectangle (\cardw, 0.86cm);
+  \node[anchor=center, text width=\cardw-6pt, align=center] at (0.5*\cardw, 0.43cm) {
+    {\fontsize{10}{11}\selectfont\bfseries\color{navy} 10--15m $\rightarrow$ $\sim$1m}\\[-1pt]
+    {\fontsize{7.5}{8.5}\selectfont\color{muted} Local Python GUI (PwC)}
+  };
+  % Card 2
+  \pgfmathsetmacro{\xtwo}{\cardw + \gap}
+  \fill[slatecard, rounded corners=2.5pt] (\xtwo pt,0) rectangle (\xtwo pt + \cardw, 0.86cm);
+  \draw[rulegray, rounded corners=2.5pt] (\xtwo pt,0) rectangle (\xtwo pt + \cardw, 0.86cm);
+  \node[anchor=center, text width=\cardw-6pt, align=center] at (\xtwo pt + 0.5*\cardw, 0.43cm) {
+    {\fontsize{10}{11}\selectfont\bfseries\color{navy} 3--4 hrs $\rightarrow$ 30--60m}\\[-1pt]
+    {\fontsize{7.5}{8.5}\selectfont\color{muted} Schema Mapping (PwC)}
+  };
+  % Card 3
+  \pgfmathsetmacro{\xthree}{2*(\cardw + \gap)}
+  \fill[slatecard, rounded corners=2.5pt] (\xthree pt,0) rectangle (\xthree pt + \cardw, 0.86cm);
+  \draw[rulegray, rounded corners=2.5pt] (\xthree pt,0) rectangle (\xthree pt + \cardw, 0.86cm);
+  \node[anchor=center, text width=\cardw-6pt, align=center] at (\xthree pt + 0.5*\cardw, 0.43cm) {
+    {\fontsize{10}{11}\selectfont\bfseries\color{navy} 318 Scanned}\\[-1pt]
+    {\fontsize{7.5}{8.5}\selectfont\color{muted} CodeML 2026 Check-In}
+  };
+  % Card 4
+  \pgfmathsetmacro{\xfour}{3*(\cardw + \gap)}
+  \fill[slatecard, rounded corners=2.5pt] (\xfour pt,0) rectangle (\xfour pt + \cardw, 0.86cm);
+  \draw[rulegray, rounded corners=2.5pt] (\xfour pt,0) rectangle (\xfour pt + \cardw, 0.86cm);
+  \node[anchor=center, text width=\cardw-6pt, align=center] at (\xfour pt + 0.5*\cardw, 0.43cm) {
+    {\fontsize{10}{11}\selectfont\bfseries\color{navy} 5 Live Web Apps}\\[-1pt]
+    {\fontsize{7.5}{8.5}\selectfont\color{muted} Rollingcards Store \& Games}
+  };
+\end{tikzpicture}
+
+\vspace{4pt}
+
+% ==================== TWO-COLUMN ASYMMETRIC DOSSIER ====================
+\setlength{\columnsep}{11pt}
+\setlength{\columnseprule}{0.6pt}
+\colseprulecolor{rulegray}
+\setcolumnwidth{0.31\textwidth, 0.67\textwidth}
+
+\begin{paracol}{2}
+
+% -------------------- LEFT SIDEBAR --------------------
+\sidesec{// PROFILE}
+{\fontsize{8.6}{10.2}\selectfont\raggedright
+Third-year Computer Engineering student (B.Eng.) seeking Forward-Deployed Engineer (FDE), Software Developer, or Computer Engineering internships. Built production software and AI tools under client security locks at PwC Canada and for live users at Rollingcards and PolyAI.\par}
+
+\sidesec{// TECHNICAL SKILLS}
+{\raggedright\fontsize{8.4}{10}\selectfont
+\textbf{\color{accent}Languages}\\[0.5pt]
+Python, TypeScript, JavaScript, C++, SQL, HTML/CSS, Bash, Regex\\[3.5pt]
+\textbf{\color{accent}Frameworks \& Web}\\[0.5pt]
+FastAPI, React, Vite, Node.js, Three.js, Tkinter, Playwright, pytest\\[3.5pt]
+\textbf{\color{accent}Data, Cloud \& DevOps}\\[0.5pt]
+PostgreSQL, Supabase, Azure, Vercel, Git, Git Worktrees, GitHub Actions, Stripe API, Pandas, HDF5, Plotly\\[3.5pt]
+\textbf{\color{accent}AI \& Automation}\\[0.5pt]
+Claude Code, Microsoft Copilot, OpenAI/ChatGPT APIs, n8n, Google APIs, Discord REST API, Webhooks
+\par}
+
+\sidesec{// SOFT SKILLS}
+{\raggedright\fontsize{8.3}{9.8}\selectfont
+\begin{itemize}[leftmargin=0.9em, itemsep=1.2pt, before=\raggedright\fontsize{8.3}{9.7}\selectfont]
+  \item \textbf{Stakeholder Alignment:} Validate scope early with HTML prototypes and sample runs before building (PolyAI execs, PwC clients, senior mentors).
+  \item \textbf{Incident Ownership:} Own production mistakes directly, notify affected users, and add guardrails so they do not repeat.
+  \item \textbf{Scope Discipline:} Cut non-urgent features or pause side projects to hit launch deadlines and focus on high-impact team work.
+  \item \textbf{Team \& Peer Enablement:} Run weekly sprints and GitHub Projects boards, and help teammates adopt local task workflows.
+\end{itemize}
+\par}
+
+\sidesec{// EDUCATION}
+{\raggedright\fontsize{8.5}{10}\selectfont
+\textbf{\color{navy}Concordia University}\\
+{\itshape\fontsize{8.3}{9.6}\selectfont\color{accent}B.Eng. in Computer Engineering (3rd Year)}\\
+{\fontsize{8}{9.4}\selectfont\color{muted}Montreal, QC \textbar\ 2023 -- 2027 (Expected)}\\[2pt]
+\begin{itemize}[leftmargin=0.9em, itemsep=1.2pt, before=\raggedright\fontsize{8.3}{9.7}\selectfont]
+  \item \textbf{Honors:} 3rd Place, Autonomous Hovercraft Design Competition; \$500 Nergica Research Bursary; Effort \& Determination in Mathematics Award.
+  \item \textbf{Coursework:} Data Structures \& Algorithms (A), Basic Circuit Analysis (A-), Applied Advanced Calculus (A-), C++ Programming I \& II (B+), Microprocessor-Based Systems, Control Systems, Signals \& Systems, Probability \& Statistics.
+\end{itemize}
+\par}
+
+% -------------------- RIGHT MAIN COLUMN --------------------
+\switchcolumn
+
+\mainsec{01 //}{EXPERIENCE}
+
+\expentry{PwC Canada}{Cloud, Data, \& AI Contractor Intern}{Montreal, QC}{May 2026 -- Dec 2026}
+\begin{itemize}
+  \item Cut recurring PowerPoint reporting from \textbf{10--15 min to $\sim$1 min/deck} by building a local \textbf{Python} GUI (\textbf{Tkinter}, \textbf{python-pptx}, \textbf{JSON}, \textbf{Regex}) + \textbf{Microsoft Copilot} workflow in \textbf{2 days} when client security blocked external LLM APIs.
+  \item Wrote a \textbf{Bash} and \textbf{Git worktree} script to run \textbf{3 parallel Claude Code agents} in separate VS Code windows, prototyping in plain \textbf{HTML} before \textbf{React} to finish a cloud cost-management login and dashboard redesign in \textbf{$\sim$15 hours}.
+  \item Fixed graph lag and added node pinning, dependency views, and image export to an internal codebase visualizer on a \textbf{4-person team}; resolved a live \textbf{Azure} upload-size deploy failure in \textbf{$\sim$20 minutes} and recorded part of a \textbf{2-minute} demo approved by \textbf{2 directors and a partner} for a public-sector client.
+  \item Eliminated \textbf{$\sim$3$\times$ full-deck regeneration loops} in an internal \textbf{Claude Code} slide skill by proving a Claude editing sub-skill failed and splitting generation (\textbf{Claude}) from targeted edits (custom \textbf{Microsoft Copilot} agent on a separate token plan).
+  \item Cut multi-workbook schema mapping from \textbf{$\sim$3--4 hours to 30--60 minutes} on same-day deadlines using reusable multi-sheet \textbf{Excel} lookup formulas built with \textbf{Microsoft Copilot} that passed client spot-checks.
+\end{itemize}
+
+\expentry{Rollingcards}{Technical Co-Founder}{Montreal, QC}{Nov 2026 -- Present}
+\begin{itemize}
+  \item Built and deployed \textbf{5 web apps} under \href{https://www.rollingcards.ca/}{rollingcards.ca}: a \textbf{React}/\textbf{Vite} storefront and \textbf{4 live card games} using \textbf{Supabase Realtime} multiplayer lobbies, \textbf{Three.js} WebGL animations, and plain \textbf{HTML/CSS/JS}.
+  \item Built \textbf{Stripe Checkout}, \textbf{PDF/QR} ticketing, and door check-in on \textbf{Supabase PostgreSQL} with \textbf{30-minute} holds, retry-safe webhooks, and refund voiding so seats cannot be oversold or double-scanned; verified with a live \textbf{\$1} test event.
+  \item Fixed mobile Chrome host QR layouts and back-button lobby wipes the same night a \textbf{$\sim$10-tester} bar playtest uncovered them, and built an authenticated \texttt{/admin} and \texttt{/scan} staff portal with \textbf{GitHub Actions} CI/CD.
+\end{itemize}
+
+\expentry{PolyAI --- Polytechnique Montr\'eal}{VP Operations \& Project Lead}{Montreal, QC}{Jul 2024 -- Present}
+\begin{itemize}
+  \item Led a \textbf{2-student team} as primary developer to replace an \textbf{n8n} tool with a \textbf{FastAPI} and \textbf{Supabase PostgreSQL} platform (\textbf{17 SQL migrations}) in \textbf{$\sim$7 weeks} for CodeML 2026, handling \textbf{494 registrants}, \textbf{318 live check-ins}, and \textbf{136 Discord verifications}.
+  \item Built a small-batch \textbf{Gmail API} invite/RSVP pipeline with whitelist gating, per-person \textbf{3-character} role codes (\textbf{$\sim$10} door volunteers) backed by append-only \texttt{scan\_logs}, a \textbf{60-second Google Sheets API} sync, and \textbf{GitHub Actions} secret sync.
+\end{itemize}
+
+\expentry{Nergica}{Data Analyst Intern}{Gasp\'e, QC}{Sep 2022 -- May 2023}
+\begin{itemize}
+  \item Wrote \textbf{Python} (\textbf{Pandas}, \textbf{HDF5}) scripts to clean, sort, compute interval metrics, and gap-fill \textbf{2--3 GB} CSV datasets for solar/diesel/battery hybrid systems, then plotted client report charts in \textbf{Matplotlib} and \textbf{Plotly}.
+  \item Translated industrial \textbf{PLC} structured-text code into \textbf{Microsoft Visio} flowcharts across concurrent projects in a French-speaking engineering team.
+\end{itemize}
+
+\end{paracol}
+
+\end{document}
