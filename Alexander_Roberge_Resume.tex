@@ -1,6 +1,6 @@
 \documentclass[9.5pt,letterpaper]{article}
 
-\usepackage[top=0.32in, bottom=0.32in, left=0.36in, right=0.36in]{geometry}
+\usepackage[top=0.28in, bottom=0.28in, left=0.36in, right=0.36in]{geometry}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xcolor}
@@ -85,19 +85,20 @@
   % Left text block (no distracting wires behind text)
   \node[anchor=north west, text width=\textwidth-3.1cm, inner sep=0pt] at (0.45cm, 2.16cm) {
     {\fontsize{19}{21}\selectfont\bfseries\color{white} ALEXANDER ROBERGE}\\[3pt]
-    {\fontsize{9.2}{11}\selectfont\color{gold!90}\bfseries Past PwC Cloud, Data, \& AI Intern \;\color{white!55}\textbar\;\color{white!90} Computer Engineering (B.Eng., 3rd Year) \;\color{white!55}\textbar\;\color{white!90} Software \& FDE}\\[5pt]
+    {\fontsize{9.2}{11}\selectfont\color{gold!90}\bfseries Past PwC Cloud, Data, \& AI Intern \;\color{white!55}\textbar\;\color{white!90} Computer Engineering (B.Eng., 3rd Year)}\\[5pt]
     {\fontsize{8.4}{10}\selectfont\color{white!90}
       Montreal, QC \;\textbar\;
+      418-616-4909 \;\textbar\;
       \href{mailto:80alexanderr@gmail.com}{\color{white!95}80alexanderr@gmail.com} \;\textbar\;
-      \href{https://www.linkedin.com/in/alexander-roberge/}{\color{white!95}linkedin.com/in/alexander-roberge} \;\textbar\;
-      \href{https://github.com/SnowdayAurelion}{\color{white!95}github.com/SnowdayAurelion}\\[1.5pt]
+      \href{https://www.linkedin.com/in/alexander-roberge/}{\color{white!95}linkedin.com/in/alexander-roberge}\\[1.5pt]
+      \href{https://github.com/SnowdayAurelion}{\color{white!95}github.com/SnowdayAurelion} \;\textbar\;
       \href{https://snowdayaurelion.github.io/alexander-roberge-portfolio/}{\color{gold!85}Portfolio: \color{white!95}snowdayaurelion.github.io/alexander-roberge-portfolio/}
     }
   };
 
   % Right portrait in circular/viewfinder frame
   \node[circle, minimum size=1.90cm, draw=gold, line width=1.4pt, path picture={
-    \node[inner sep=0pt] at (path picture bounding box.center) {\includegraphics[height=1.98cm]{C:/Users/light/.gemini/antigravity/brain/8e4805df-62b8-444f-a0ac-726c46e1aef5/scratch/portrait_srgb.png}};
+    \node[inner sep=0pt] at (path picture bounding box.center) {\includegraphics[height=1.98cm]{image.jpg}};
   }] at (\textwidth - 1.32cm, 1.24cm) {};
   % Viewfinder corner ticks around portrait
   \draw[white!70, line width=0.6pt] (\textwidth - 2.36cm, 2.13cm) -- (\textwidth - 2.36cm, 2.27cm) -- (\textwidth - 2.22cm, 2.27cm);
@@ -113,36 +114,37 @@
 \begin{tikzpicture}
   \def\cardw{0.237\textwidth}
   \def\gap{0.017\textwidth}
-  % Card 1
-  \fill[slatecard, rounded corners=2.5pt] (0,0) rectangle (\cardw, 0.86cm);
-  \draw[rulegray, rounded corners=2.5pt] (0,0) rectangle (\cardw, 0.86cm);
-  \node[anchor=center, text width=\cardw-6pt, align=center] at (0.5*\cardw, 0.43cm) {
-    {\fontsize{10}{11}\selectfont\bfseries\color{navy} 10--15m $\rightarrow$ $\sim$1m}\\[-1pt]
-    {\fontsize{7.5}{8.5}\selectfont\color{muted} Local Python GUI (PwC)}
+  \def\cardh{0.98cm}
+  % Card 1: CodeML
+  \fill[slatecard, rounded corners=2.5pt] (0,0) rectangle (\cardw, \cardh);
+  \draw[rulegray, rounded corners=2.5pt] (0,0) rectangle (\cardw, \cardh);
+  \node[anchor=center, text width=\cardw-6pt, align=center] at (0.5*\cardw, 0.5*\cardh) {
+    {\fontsize{9.6}{10.5}\selectfont\bfseries\color{navy} 318 Scanned}\\[1pt]
+    {\fontsize{7.1}{8.1}\selectfont\color{muted} Hackathon Participant Register v2}
   };
-  % Card 2
+  % Card 2: Rollingcards
   \pgfmathsetmacro{\xtwo}{\cardw + \gap}
-  \fill[slatecard, rounded corners=2.5pt] (\xtwo pt,0) rectangle (\xtwo pt + \cardw, 0.86cm);
-  \draw[rulegray, rounded corners=2.5pt] (\xtwo pt,0) rectangle (\xtwo pt + \cardw, 0.86cm);
-  \node[anchor=center, text width=\cardw-6pt, align=center] at (\xtwo pt + 0.5*\cardw, 0.43cm) {
-    {\fontsize{10}{11}\selectfont\bfseries\color{navy} 3--4 hrs $\rightarrow$ 30--60m}\\[-1pt]
-    {\fontsize{7.5}{8.5}\selectfont\color{muted} Schema Mapping (PwC)}
+  \fill[slatecard, rounded corners=2.5pt] (\xtwo pt,0) rectangle (\xtwo pt + \cardw, \cardh);
+  \draw[rulegray, rounded corners=2.5pt] (\xtwo pt,0) rectangle (\xtwo pt + \cardw, \cardh);
+  \node[anchor=center, text width=\cardw-6pt, align=center] at (\xtwo pt + 0.5*\cardw, 0.5*\cardh) {
+    {\fontsize{8.9}{10}\selectfont\bfseries\color{navy} 5 Digitized Card Games}\\[1pt]
+    {\fontsize{7.1}{8.1}\selectfont\color{muted} Rollingcards}
   };
-  % Card 3
+  % Card 3: Data Mapping
   \pgfmathsetmacro{\xthree}{2*(\cardw + \gap)}
-  \fill[slatecard, rounded corners=2.5pt] (\xthree pt,0) rectangle (\xthree pt + \cardw, 0.86cm);
-  \draw[rulegray, rounded corners=2.5pt] (\xthree pt,0) rectangle (\xthree pt + \cardw, 0.86cm);
-  \node[anchor=center, text width=\cardw-6pt, align=center] at (\xthree pt + 0.5*\cardw, 0.43cm) {
-    {\fontsize{10}{11}\selectfont\bfseries\color{navy} 318 Scanned}\\[-1pt]
-    {\fontsize{7.5}{8.5}\selectfont\color{muted} CodeML 2026 Check-In}
+  \fill[slatecard, rounded corners=2.5pt] (\xthree pt,0) rectangle (\xthree pt + \cardw, \cardh);
+  \draw[rulegray, rounded corners=2.5pt] (\xthree pt,0) rectangle (\xthree pt + \cardw, \cardh);
+  \node[anchor=center, text width=\cardw-6pt, align=center] at (\xthree pt + 0.5*\cardw, 0.5*\cardh) {
+    {\fontsize{9.4}{10.5}\selectfont\bfseries\color{navy} 4 hours $\rightarrow$ 30 mins}\\[1pt]
+    {\fontsize{7.1}{8.1}\selectfont\color{muted} Data Mapping Formulas, PwC Canada}
   };
-  % Card 4
+  % Card 4: PowerPoint Template Filler
   \pgfmathsetmacro{\xfour}{3*(\cardw + \gap)}
-  \fill[slatecard, rounded corners=2.5pt] (\xfour pt,0) rectangle (\xfour pt + \cardw, 0.86cm);
-  \draw[rulegray, rounded corners=2.5pt] (\xfour pt,0) rectangle (\xfour pt + \cardw, 0.86cm);
-  \node[anchor=center, text width=\cardw-6pt, align=center] at (\xfour pt + 0.5*\cardw, 0.43cm) {
-    {\fontsize{10}{11}\selectfont\bfseries\color{navy} 5 Live Web Apps}\\[-1pt]
-    {\fontsize{7.5}{8.5}\selectfont\color{muted} Rollingcards Store \& Games}
+  \fill[slatecard, rounded corners=2.5pt] (\xfour pt,0) rectangle (\xfour pt + \cardw, \cardh);
+  \draw[rulegray, rounded corners=2.5pt] (\xfour pt,0) rectangle (\xfour pt + \cardw, \cardh);
+  \node[anchor=center, text width=\cardw-6pt, align=center] at (\xfour pt + 0.5*\cardw, 0.5*\cardh) {
+    {\fontsize{9.6}{10.5}\selectfont\bfseries\color{navy} 15m $\rightarrow$ 1m}\\[1pt]
+    {\fontsize{7.1}{8.1}\selectfont\color{muted} PowerPoint Template Filler, PwC Canada}
   };
 \end{tikzpicture}
 
@@ -159,19 +161,7 @@
 % -------------------- LEFT SIDEBAR --------------------
 \sidesec{// PROFILE}
 {\fontsize{8.6}{10.2}\selectfont\raggedright
-Third-year Computer Engineering student (B.Eng.) seeking Forward-Deployed Engineer (FDE), Software Developer, or Computer Engineering internships. Built production software and AI tools under client security locks at PwC Canada and for live users at Rollingcards and PolyAI.\par}
-
-\sidesec{// TECHNICAL SKILLS}
-{\raggedright\fontsize{8.4}{10}\selectfont
-\textbf{\color{accent}Languages}\\[0.5pt]
-Python, TypeScript, JavaScript, C++, SQL, HTML/CSS, Bash, Regex\\[3.5pt]
-\textbf{\color{accent}Frameworks \& Web}\\[0.5pt]
-FastAPI, React, Vite, Node.js, Three.js, Tkinter, Playwright, pytest\\[3.5pt]
-\textbf{\color{accent}Data, Cloud \& DevOps}\\[0.5pt]
-PostgreSQL, Supabase, Azure, Vercel, Git, Git Worktrees, GitHub Actions, Stripe API, Pandas, HDF5, Plotly\\[3.5pt]
-\textbf{\color{accent}AI \& Automation}\\[0.5pt]
-Claude Code, Microsoft Copilot, OpenAI/ChatGPT APIs, n8n, Google APIs, Discord REST API, Webhooks
-\par}
+Past PwC Cloud, Data, \& AI intern with entrepreneurial energy, starting their own card game company. Learns extremely fast after 2 years in a learning science course during university. Looking for Summer 2027 internships in areas such as FDE, software development, and cloud, data, \& AI. Would love to continue developing skills to use AI responsibly and strategically, rather than blindly, following industry best standards.\par}
 
 \sidesec{// SOFT SKILLS}
 {\raggedright\fontsize{8.3}{9.8}\selectfont
@@ -183,11 +173,23 @@ Claude Code, Microsoft Copilot, OpenAI/ChatGPT APIs, n8n, Google APIs, Discord R
 \end{itemize}
 \par}
 
+\sidesec{// TECHNICAL SKILLS}
+{\raggedright\fontsize{8.4}{10}\selectfont
+\textbf{\color{accent}Languages}\\[0.5pt]
+Python, TypeScript, JavaScript, C++, SQL, HTML/CSS, Bash, Regex\\[3.5pt]
+\textbf{\color{accent}Frameworks \& Web}\\[0.5pt]
+FastAPI, React, Vite, Node.js, Three.js, Tkinter, Playwright, ChromeDev MCP, pytest\\[3.5pt]
+\textbf{\color{accent}Data, Cloud \& DevOps}\\[0.5pt]
+PostgreSQL, Supabase, Azure, Vercel, Git, Git Worktrees, GitHub Actions, Stripe API, Pandas, Plotly\\[3.5pt]
+\textbf{\color{accent}AI \& Automation}\\[0.5pt]
+Claude Code, Antigravity, Microsoft Copilot, OpenAI/ChatGPT APIs, n8n, Google APIs, Discord REST API, Webhooks
+\par}
+
 \sidesec{// EDUCATION}
 {\raggedright\fontsize{8.5}{10}\selectfont
 \textbf{\color{navy}Concordia University}\\
 {\itshape\fontsize{8.3}{9.6}\selectfont\color{accent}B.Eng. in Computer Engineering (3rd Year)}\\
-{\fontsize{8}{9.4}\selectfont\color{muted}Montreal, QC \textbar\ 2023 -- 2027 (Expected)}\\[2pt]
+{\fontsize{8}{9.4}\selectfont\color{muted}Montreal, QC \textbar\ 2023 -- 2028 (Expected)}\\[2pt]
 \begin{itemize}[leftmargin=0.9em, itemsep=1.2pt, before=\raggedright\fontsize{8.3}{9.7}\selectfont]
   \item \textbf{Honors:} 3rd Place, Autonomous Hovercraft Design Competition; \$500 Nergica Research Bursary; Effort \& Determination in Mathematics Award.
   \item \textbf{Coursework:} Data Structures \& Algorithms (A), Basic Circuit Analysis (A-), Applied Advanced Calculus (A-), C++ Programming I \& II (B+), Microprocessor-Based Systems, Control Systems, Signals \& Systems, Probability \& Statistics.
@@ -201,32 +203,56 @@ Claude Code, Microsoft Copilot, OpenAI/ChatGPT APIs, n8n, Google APIs, Discord R
 
 \expentry{PwC Canada}{Cloud, Data, \& AI Contractor Intern}{Montreal, QC}{May 2026 -- Dec 2026}
 \begin{itemize}
-  \item Cut recurring PowerPoint reporting from \textbf{10--15 min to $\sim$1 min/deck} by building a local \textbf{Python} GUI (\textbf{Tkinter}, \textbf{python-pptx}, \textbf{JSON}, \textbf{Regex}) + \textbf{Microsoft Copilot} workflow in \textbf{2 days} when client security blocked external LLM APIs.
-  \item Wrote a \textbf{Bash} and \textbf{Git worktree} script to run \textbf{3 parallel Claude Code agents} in separate VS Code windows, prototyping in plain \textbf{HTML} before \textbf{React} to finish a cloud cost-management login and dashboard redesign in \textbf{$\sim$15 hours}.
-  \item Fixed graph lag and added node pinning, dependency views, and image export to an internal codebase visualizer on a \textbf{4-person team}; resolved a live \textbf{Azure} upload-size deploy failure in \textbf{$\sim$20 minutes} and recorded part of a \textbf{2-minute} demo approved by \textbf{2 directors and a partner} for a public-sector client.
-  \item Eliminated \textbf{$\sim$3$\times$ full-deck regeneration loops} in an internal \textbf{Claude Code} slide skill by proving a Claude editing sub-skill failed and splitting generation (\textbf{Claude}) from targeted edits (custom \textbf{Microsoft Copilot} agent on a separate token plan).
-  \item Cut multi-workbook schema mapping from \textbf{$\sim$3--4 hours to 30--60 minutes} on same-day deadlines using reusable multi-sheet \textbf{Excel} lookup formulas built with \textbf{Microsoft Copilot} that passed client spot-checks.
+  \item Cut manual PowerPoint reporting from 15 minutes to 1 minute per deck with a local \textbf{Python} GUI (\textbf{Tkinter}, \textbf{python-pptx}, \textbf{JSON}, \textbf{Regex}) and \textbf{Microsoft Copilot}, built in 2 days when client security blocked external LLM APIs.
+  \item Delivered a full login and dashboard UI redesign in $\sim$15 hours by prototyping in plain \textbf{HTML} before \textbf{React} and writing a \textbf{Bash} and \textbf{Git worktree} script to run 3 parallel \textbf{Claude AI} agents in separate \textbf{VS Code} windows.
+  \item Improved the node visualizer's user experience on a 4-person team by adding node pinning, dependency views, and image export, and recorded my part for a 2-minute team demo approved by 2 directors and a partner that led a major public-sector client to request customization.
+  \item Reduced multi-workbook data mapping from 4 hours to 30 minutes on same-day deadlines by building reusable multi-sheet \textbf{Excel} lookup formulas with \textbf{Microsoft Copilot} that passed client spot-checks.
 \end{itemize}
 
 \expentry{Rollingcards}{Technical Co-Founder}{Montreal, QC}{Nov 2026 -- Present}
 \begin{itemize}
-  \item Built and deployed \textbf{5 web apps} under \href{https://www.rollingcards.ca/}{rollingcards.ca}: a \textbf{React}/\textbf{Vite} storefront and \textbf{4 live card games} using \textbf{Supabase Realtime} multiplayer lobbies, \textbf{Three.js} WebGL animations, and plain \textbf{HTML/CSS/JS}.
-  \item Built \textbf{Stripe Checkout}, \textbf{PDF/QR} ticketing, and door check-in on \textbf{Supabase PostgreSQL} with \textbf{30-minute} holds, retry-safe webhooks, and refund voiding so seats cannot be oversold or double-scanned; verified with a live \textbf{\$1} test event.
-  \item Fixed mobile Chrome host QR layouts and back-button lobby wipes the same night a \textbf{$\sim$10-tester} bar playtest uncovered them, and built an authenticated \texttt{/admin} and \texttt{/scan} staff portal with \textbf{GitHub Actions} CI/CD.
+  \item Built and deployed 5 bilingual web apps under \href{https://www.rollingcards.ca/}{rollingcards.ca}: a \textbf{React}/\textbf{Vite} storefront and 4 live card games using \textbf{Supabase Realtime} multiplayer lobbies, \textbf{Three.js} WebGL animations, or plain \textbf{HTML/CSS/JS} depending on what each game needed.
+  \item Built custom \textbf{Stripe Checkout}, \textbf{PDF/QR} ticketing, and mobile door check-in on \textbf{Supabase PostgreSQL} with 30-minute ticket holds, retry-safe webhook handling, and refund voiding so seats cannot be oversold or double-scanned. Verified with a live \$1 test event.
+  \item Fixed mobile host views and mobile back-button handling the same night a bar playtest with $\sim$10 testers broke phone QR layouts and wiped lobbies in mobile Chrome. Also split desktop modal and mobile new-tab PDF views after a mobile production break.
+\end{itemize}
+
+\expentry{Hackathon Participant Register (v2)}{PolyAI --- Project Lead \& Primary Developer}{Montreal, QC}{Aug 2026 -- Oct 2026}
+\begin{itemize}
+  \item Architected and delivered a multi-event \textbf{Python} / \textbf{FastAPI} + \textbf{Supabase PostgreSQL} (17 SQL migrations) check-in and registration platform in $\sim$7 weeks alongside a full-time internship, processing \textbf{494 registrants}, \textbf{318 live check-ins}, and \textbf{136 Discord verifications} for \href{https://codeml.ca/}{CodeML} 2026.
+  \item Built a safe \textbf{Gmail API} invite and RSVP pipeline with small-batch sending ($\sim$5 recipients at a time), default-on whitelist gating, local HTML previews, and confirmation popups so emails are verified in controlled waves without duplicate or accidental mass sends.
+  \item Replaced shared event passwords with per-person 3-character access codes and separate Volunteer, Staff, and Organizer permission levels for $\sim$10 active door volunteers, pairing mobile QR code scanning and append-only \texttt{scan\_logs} attribution with a staff-only live SQL stats dashboard.
+  \item Built a 60-second background \textbf{Google Sheets API} sync, an automated \textbf{GitHub Actions} n8n-to-\texttt{.env} credential sync, \textbf{Discord REST API} verification (closing an upstream form gap across 100+ early signups), and post-event \textbf{Pandas}/\textbf{Plotly} reporting.
 \end{itemize}
 
 \expentry{PolyAI --- Polytechnique Montr\'eal}{VP Operations \& Project Lead}{Montreal, QC}{Jul 2024 -- Present}
 \begin{itemize}
-  \item Led a \textbf{2-student team} as primary developer to replace an \textbf{n8n} tool with a \textbf{FastAPI} and \textbf{Supabase PostgreSQL} platform (\textbf{17 SQL migrations}) in \textbf{$\sim$7 weeks} for CodeML 2026, handling \textbf{494 registrants}, \textbf{318 live check-ins}, and \textbf{136 Discord verifications}.
-  \item Built a small-batch \textbf{Gmail API} invite/RSVP pipeline with whitelist gating, per-person \textbf{3-character} role codes (\textbf{$\sim$10} door volunteers) backed by append-only \texttt{scan\_logs}, a \textbf{60-second Google Sheets API} sync, and \textbf{GitHub Actions} secret sync.
+  \item Aligned scope through an interactive \textbf{HTML} prototype presentation to PolyAI's President and VPs before writing production code, running 2 \textbf{GitHub Projects} sprints and weekly French team syncs.
 \end{itemize}
 
 \expentry{Nergica}{Data Analyst Intern}{Gasp\'e, QC}{Sep 2022 -- May 2023}
 \begin{itemize}
-  \item Wrote \textbf{Python} (\textbf{Pandas}, \textbf{HDF5}) scripts to clean, sort, compute interval metrics, and gap-fill \textbf{2--3 GB} CSV datasets for solar/diesel/battery hybrid systems, then plotted client report charts in \textbf{Matplotlib} and \textbf{Plotly}.
-  \item Translated industrial \textbf{PLC} structured-text code into \textbf{Microsoft Visio} flowcharts across concurrent projects in a French-speaking engineering team.
+  \item Translated structured text code from \textbf{PLC} systems into detailed flowcharts using \textbf{Microsoft Visio}.
+  \item Developed \textbf{Python} scripts to process data from large \textbf{CSV} datasets (2-3 GBs) for solar/diesel/battery hybrid systems using \textbf{Pandas}.
 \end{itemize}
 
 \end{paracol}
+
+% ==================== SCHEMATIC FOOTER BAR ====================
+\vfill
+\noindent
+\begin{tikzpicture}
+  \fill[slatecard, rounded corners=2pt] (0,0) rectangle (\textwidth, 0.48cm);
+  \draw[rulegray, rounded corners=2pt] (0,0) rectangle (\textwidth, 0.48cm);
+  % Left & right schematic trace accents
+  \draw[navy, line width=0.9pt] (0.28cm, 0.24cm) -- (1.15cm, 0.24cm);
+  \fill[gold] (0.28cm, 0.24cm) circle (1.6pt);
+  \fill[navy] (1.15cm, 0.24cm) circle (1.4pt);
+  \draw[navy, line width=0.9pt] (\textwidth - 1.15cm, 0.24cm) -- (\textwidth - 0.28cm, 0.24cm);
+  \fill[navy] (\textwidth - 1.15cm, 0.24cm) circle (1.4pt);
+  \fill[gold] (\textwidth - 0.28cm, 0.24cm) circle (1.6pt);
+  \node[anchor=center] at (0.5*\textwidth, 0.24cm) {
+    {\fontsize{7.4}{8.5}\selectfont\color{muted} \textbf{\color{navy}Alexander Roberge} \;\textbar\; \href{mailto:80alexanderr@gmail.com}{\color{accent}80alexanderr@gmail.com} \;\textbar\; \href{https://snowdayaurelion.github.io/alexander-roberge-portfolio/}{\color{accent}snowdayaurelion.github.io/alexander-roberge-portfolio}}
+  };
+\end{tikzpicture}
 
 \end{document}
