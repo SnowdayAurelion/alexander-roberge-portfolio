@@ -321,7 +321,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const circuitSvg = document.getElementById("page-circuit-svg");
     const heroBox = document.getElementById("hero-frame");
     const pwcCard = document.getElementById("pwc-card");
-    const rollingCard = document.getElementById("rollingcards-card");
+    const rollingCard = document.querySelector(".lead-experience-grid .experience-card:nth-child(2)");
+    const leadSecondKey = rollingCard ? rollingCard.getAttribute("data-circuit-node") : "rolling";
     const circuitNodes = Array.from(document.querySelectorAll("[data-circuit-node]"));
 
     let circuitRafId = 0;
@@ -430,7 +431,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (hasGutter) {
             for (const nodeEl of circuitNodes) {
                 const key = nodeEl.getAttribute("data-circuit-node");
-                if (!key || key === "pwc" || key === "rolling") continue;
+                if (!key || key === "pwc" || key === leadSecondKey) continue;
                 const nRect = nodeEl.getBoundingClientRect();
                 const nodeLeft = Math.round(nRect.left - mRect.left);
                 const tapY = Math.round(nRect.top - mRect.top + Math.min(42, Math.max(24, nRect.height * 0.14)));
@@ -471,7 +472,7 @@ document.addEventListener("DOMContentLoaded", () => {
             `<path id="circuit-spine-energy" class="circuit-energy" d="${spineD}" />` +
             `<path class="circuit-branch" data-branch="entry" d="M ${topEntryX} -28 V ${heroTopY}" />` +
             `<path class="circuit-branch" data-branch="pwc" d="${heroToPwc}" />` +
-            `<path class="circuit-branch" data-branch="rolling" d="${heroToRoll}" />` +
+            `<path class="circuit-branch" data-branch="${leadSecondKey}" d="${heroToRoll}" />` +
             `<rect class="circuit-via" data-via="pwc" x="${busSplitX - 3.5}" y="${midGapY - 3.5}" width="7" height="7" />` +
             stubSvg +
             termSvg +
@@ -496,10 +497,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 hovered: false,
             },
             {
-                key: "rolling",
+                key: leadSecondKey,
                 threshold: 0.02,
                 viaEl: null,
-                branchEl: circuitSvg.querySelector('[data-branch="rolling"]'),
+                branchEl: circuitSvg.querySelector(`[data-branch="${leadSecondKey}"]`),
                 hovered: false,
             },
             ...stubs.map(({ key, tapY }) => ({
@@ -538,8 +539,8 @@ document.addEventListener("DOMContentLoaded", () => {
             const metaItem = circuitNodeMeta.find((item) => item.key === key);
             if (metaItem) metaItem.hovered = active;
 
-            if (key === "pwc" || key === "rolling") {
-                const siblingKey = key === "pwc" ? "rolling" : "pwc";
+            if (key === "pwc" || key === leadSecondKey) {
+                const siblingKey = key === "pwc" ? leadSecondKey : "pwc";
                 const siblingBranch = circuitSvg.querySelector(`.circuit-branch[data-branch="${siblingKey}"]`);
                 if (siblingBranch) siblingBranch.classList.toggle("is-dimmed", active);
             }
@@ -655,7 +656,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const leadBadges = gsap.utils.toArray(".lead-experience-grid .gold-badge");
         const entryBranch = circuitSvg ? circuitSvg.querySelector('[data-branch="entry"]') : null;
         const pwcBranch = circuitSvg ? circuitSvg.querySelector('[data-branch="pwc"]') : null;
-        const rollBranch = circuitSvg ? circuitSvg.querySelector('[data-branch="rolling"]') : null;
+        const rollBranch = circuitSvg ? circuitSvg.querySelector(`[data-branch="${leadSecondKey}"]`) : null;
 
         const wirePrep = [];
         [entryBranch, pwcBranch, rollBranch].forEach((path) => {
